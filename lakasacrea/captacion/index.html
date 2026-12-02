@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Kasa Crea × We Rock · Plan de captación orgánica</title>
+<meta name="description" content="Plan de 13 semanas para captar clientes de forma orgánica para La Kasa Crea: canales, cuotas semanales, KPIs, mensajes listos y códigos de trazabilidad del 10%.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E8000A;--dk:#0A0A0A;--dk2:#111;--dk3:#161616;--lt:#F5F2EB;--lt2:#EDE9DF;--lt3:#E4DFD4;--gray:#888;--gray2:#555;--text-dk:#E8E4DC;--text-dk2:#AAAAAA;--kasa:#C8D400;--line:#262626}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overflow-x:clip}
+body{font-family:'Barlow',sans-serif;background:var(--dk);color:var(--text-dk);-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--red);z-index:1000;width:0}
+#nav{position:fixed;inset:0 0 auto;z-index:900;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px clamp(16px,4vw,40px);background:rgba(10,10,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.nav-logo img{height:30px;width:auto}
+.nav-logo .kl{height:36px;width:36px}
+.nav-logo .x{font-weight:300;opacity:.6}
+.nav-links{display:flex;gap:4px;list-style:none;overflow-x:auto;scrollbar-width:none}
+.nav-links a{display:block;padding:8px 10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--text-dk2);white-space:nowrap}
+.nav-links a:hover{color:var(--kasa)}
+@media(max-width:900px){.nav-links{display:none}}
+section{padding:clamp(72px,9vw,120px) clamp(16px,6vw,7vw);position:relative;overflow:hidden}
+.wrap{max-width:1180px;margin:0 auto;position:relative;z-index:2}
+.dk{background:var(--dk)}.dk2{background:var(--dk2)}
+.lt{background:var(--lt);color:#1a1a1a}.lt2{background:var(--lt2);color:#1a1a1a}
+.wm{position:absolute;right:-3vw;bottom:-4vw;font-weight:900;font-size:20vw;line-height:.8;letter-spacing:-.04em;opacity:.035;pointer-events:none;white-space:nowrap}
+.dots{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,rgba(200,212,0,.13) 1.2px,transparent 1.6px) 0 0/22px 22px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent);mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent)}
+.sec-label{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.sec-label::before{content:"";width:28px;height:2px;background:var(--red)}
+.sec-title{font-size:clamp(32px,4.4vw,60px);font-weight:800;line-height:1.02;letter-spacing:-.02em;margin-bottom:18px}
+.sec-title em{font-style:normal;color:var(--red)}
+.sec-title .k{color:var(--kasa)}
+.lt .sec-title .k{color:#8a9200}
+.sec-lead{font-size:clamp(17px,1.5vw,20px);line-height:1.5;max-width:780px;opacity:.86;margin-bottom:34px}
+.badge{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:5px 12px;margin-bottom:14px}
+.badge.k{background:var(--kasa);color:#111}
+
+/* portada */
+.cover{min-height:100svh;display:flex;align-items:flex-end;background:#000;padding-top:120px}
+.cover::before{content:"";position:absolute;inset:0;background:url(../hero.jpg) center/cover;opacity:.35;filter:grayscale(.3)}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),#000 92%)}
+.cover .wrap{z-index:3}
+.cover h1{font-size:clamp(44px,7.4vw,108px);font-weight:900;line-height:.92;letter-spacing:-.035em;max-width:13ch}
+.cover h1 em{font-style:normal;color:var(--kasa)}
+.cover p{font-size:clamp(17px,1.6vw,21px);max-width:62ch;margin:26px 0 30px;color:#d8d4cb}
+.cover-meta{display:flex;flex-wrap:wrap;gap:10px 28px;padding-top:20px;border-top:1px solid #333;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gray)}
+.cover-meta b{color:#fff}
+
+/* tarjetas */
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.g4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--dk3);border:1px solid var(--line);padding:26px 24px;position:relative;transition:border-color .3s,transform .3s}
+.card:hover{border-color:var(--kasa);transform:translateY(-3px)}
+.lt .card,.lt2 .card{background:#fff;border-color:var(--lt3)}
+.card h3{font-size:21px;font-weight:700;line-height:1.15;margin-bottom:10px}
+.card p,.card li{font-size:15.5px;color:var(--text-dk2)}
+.lt .card p,.lt .card li,.lt2 .card p,.lt2 .card li{color:#4a4a4a}
+.card ul{list-style:none;display:grid;gap:7px}
+.card li{display:grid;grid-template-columns:12px 1fr;gap:10px}
+.card li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);margin-top:9px}
+.ico{width:40px;height:40px;color:var(--kasa);margin-bottom:16px}
+.lt .ico,.lt2 .ico{color:var(--red)}
+.num{font-size:64px;font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:1px #3a3a3a;margin-bottom:14px}
+
+/* regla del 10% */
+.rule{display:grid;gap:2px;grid-template-columns:1fr;background:var(--lt3);border:1px solid var(--lt3)}
+@media(min-width:760px){.rule{grid-template-columns:repeat(3,1fr)}}
+.rule div{background:#fff;padding:26px 22px}
+.rule b{display:block;font-size:44px;font-weight:900;line-height:.9;color:var(--red);margin-bottom:10px}
+.rule p{color:#444;font-size:15.5px}
+
+/* tablas */
+.tw{overflow-x:auto;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.lt .tw,.lt2 .tw{border-color:var(--lt3)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:720px}
+th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.lt th,.lt td,.lt2 th,.lt2 td{border-color:var(--lt3)}
+th{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);background:var(--dk3)}
+.lt th,.lt2 th{background:#fff}
+tr:last-child td{border-bottom:0}
+td b{color:#fff}
+.lt td b,.lt2 td b{color:#111}
+.pill{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.p-hi{background:var(--kasa);color:#111}.p-md{background:#333;color:#ddd}.p-lo{background:transparent;border:1px solid #444;color:#999}
+.lt .p-md,.lt2 .p-md{background:var(--lt3);color:#333}
+
+/* plan semanal: tarjetas en celular, tabla en escritorio */
+.weeks{display:grid;gap:10px}
+.wk{display:grid;grid-template-columns:1fr;gap:6px 22px;background:var(--dk3);border:1px solid var(--line);padding:18px 20px;border-left:3px solid var(--line)}
+.wk.hot{border-left-color:var(--kasa)}
+@media(min-width:900px){.wk{grid-template-columns:120px 210px 1fr}}
+.wk .w{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--kasa)}
+.wk .d{font-size:13px;color:var(--gray)}
+.wk h4{font-size:18px;font-weight:700}
+.wk p{font-size:15px;color:var(--text-dk2)}
+
+/* cuotas y KPIs */
+.quota{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+@media(min-width:900px){.quota{grid-template-columns:repeat(4,1fr)}}
+.quota div{background:var(--dk);padding:24px 20px}
+.quota b{display:block;font-size:clamp(40px,5vw,64px);font-weight:900;line-height:.9;color:var(--kasa)}
+.quota span{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-top:10px}
+
+/* plantillas */
+.tpl{background:#fff;border:1px solid var(--lt3);padding:24px;position:relative}
+.tpl h3{font-size:18px;font-weight:800;margin-bottom:4px}
+.tpl .when{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.tpl pre{white-space:pre-wrap;font-family:'Barlow',sans-serif;font-size:15.5px;line-height:1.55;color:#2a2a2a;background:var(--lt);padding:16px;border-left:3px solid var(--kasa)}
+.copy{position:absolute;top:18px;right:18px;font:700 11px 'Barlow';letter-spacing:.14em;text-transform:uppercase;background:var(--dk);color:#fff;border:0;padding:8px 12px;cursor:pointer;min-height:36px}
+.copy:hover{background:var(--red)}
+
+/* códigos */
+.codes{display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:700px){.codes{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.codes{grid-template-columns:repeat(3,1fr)}}
+.code{display:flex;gap:14px;align-items:center;background:var(--dk3);border:1px solid var(--line);padding:14px 16px}
+.code code{font:800 14px ui-monospace,Menlo,monospace;background:var(--kasa);color:#111;padding:4px 8px;white-space:nowrap}
+.code span{font-size:15px;color:var(--text-dk2)}
+.example{margin-top:22px;background:var(--dk3);border:1px dashed #444;padding:16px 18px;font:14px ui-monospace,Menlo,monospace;word-break:break-all;color:#ccc}
+
+.note{border-left:3px solid var(--red);background:rgba(232,0,10,.07);padding:16px 18px;font-size:15.5px;margin-top:24px}
+.lt .note,.lt2 .note{background:#fff}
+
+/* cierre */
+.close{background:var(--red);color:#fff;text-align:left}
+.close .sec-title{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--dk);color:#fff;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:17px 24px;min-height:48px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+footer{padding:30px clamp(16px,6vw,7vw);font-size:13px;color:var(--gray);background:#000;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.src{font-size:13px;color:var(--gray);margin-top:22px}
+.src a{color:var(--gray)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+@media(max-width:600px){.btn{width:100%;justify-content:center}.copy{position:static;margin-bottom:12px}}
+</style>
+</head>
+<body>
+<div id="prog" aria-hidden="true"></div>
+<nav id="nav" aria-label="Secciones">
+  <a class="nav-logo" href="../" aria-label="Volver a la alianza La Kasa Crea × We Rock">
+    <img class="kl" src="../kasa-logo.svg" alt="La Kasa Crea" width="36" height="36">
+    <span class="x">×</span>
+    <img src="../we-rock.png" alt="We Rock" height="30">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#regla">La regla del 10%</a></li>
+    <li><a href="#canales">Canales</a></li>
+    <li><a href="#plan">13 semanas</a></li>
+    <li><a href="#kpis">KPIs</a></li>
+    <li><a href="#mensajes">Mensajes</a></li>
+    <li><a href="#codigos">Códigos</a></li>
+  </ul>
+</nav>
+
+<main>
+<!-- PORTADA -->
+<section class="cover">
+  <div class="wrap">
+    <span class="badge k">Alianza La Kasa Crea × We Rock · Plan de captación</span>
+    <h1>Eventos que llegan <em>sin pagar pauta.</em></h1>
+    <p>Plan de 13 semanas, del 1 de diciembre de 2026 al 28 de febrero de 2027, para llenar la agenda de La Kasa Crea con clientes que llegan por relaciones, búsquedas y recomendaciones. Cada lead queda marcado desde el primer mensaje para que la alianza sea clara y medible.</p>
+    <div class="cover-meta"><span><b>13</b> semanas</span><span><b>8</b> canales priorizados</span><span>Meta: <b>6 a 10</b> eventos ganados</span><span><b>40 a 60</b> leads registrados</span></div>
+  </div>
+</section>
+
+<!-- POR QUÉ ORGÁNICO -->
+<section class="dk2" id="por-que">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="sec-label">Por qué primero orgánico</p>
+    <h2 class="sec-title reveal">Antes de pagar por clics, <span class="k">activamos lo que ya tienen.</span></h2>
+    <p class="sec-lead reveal">La Kasa tiene diez años de festival, una red de artistas, clientes pasados y una base en la Sabana. Eso vale más que cualquier anuncio cuando se activa con método. La pauta llega después, sobre un sitio que convierte y una historia probada.</p>
+    <div class="grid g3">
+      <article class="card reveal">
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M20 12v8l5 4"/></svg>
+        <h3>Más rápido de lo que parece</h3>
+        <p>Clientes pasados, venues y planners responden en días. Un anuncio necesita semanas de prueba y presupuesto para aprender.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 30l8-10 6 6 10-14"/><path d="M26 12h6v6"/></svg>
+        <h3>Se acumula</h3>
+        <p>Cada reseña, cada aliado y cada página del sitio nuevo sigue trayendo eventos meses después. La pauta se apaga el día que dejas de pagar.</p>
+      </article>
+      <article class="card reveal">
+        <svg class="ico" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="8" y="10" width="24" height="22" rx="2"/><path d="M8 17h24M14 6v8M26 6v8"/></svg>
+        <h3>Llega en buen momento</h3>
+        <p>Enero es cuando las empresas aprueban presupuestos y las parejas definen proveedores para 2027. Si arrancamos ya, llegamos primero.</p>
+      </article>
+    </div>
+    <p class="note reveal"><strong>Ojo con diciembre:</strong> la Circular 10 de 2026 de Presidencia pide a las entidades públicas recortar celebraciones de fin de año. Este diciembre no perseguimos eventos del gobierno; nos enfocamos en empresas privadas, clientes pasados y bodas.</p>
+  </div>
+</section>
+
+<!-- REGLA DEL 10% -->
+<section class="lt" id="regla">
+  <div class="wm" aria-hidden="true">10%</div>
+  <div class="wrap">
+    <p class="sec-label">La base de la alianza</p>
+    <h2 class="sec-title reveal">La regla del 10%, <em>clara desde el día uno.</em></h2>
+    <p class="sec-lead reveal">Para que nadie tenga que adivinar de dónde vino un evento, todo lead que traiga We Rock se registra en una hoja compartida. Lo firmamos en una página antes de salir a prospectar.</p>
+    <div class="rule reveal">
+      <div><b>24 h</b><p>We Rock registra cada lead en la hoja compartida en menos de 24 horas: fecha y hora, empresa, contacto, código de fuente y responsable.</p></div>
+      <div><b>12 meses</b><p>El lead registrado queda acreditado a We Rock por 12 meses, incluidos los eventos repetidos de esa misma empresa o persona en ese periodo.</p></div>
+      <div><b>1 vez al mes</b><p>Conciliación mensual contra las facturas de La Kasa. La comisión se calcula sobre el valor pagado antes de IVA. Si hay duda, gana el primer registro con fecha.</p></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card reveal"><h3>Lo que hace La Kasa</h3><ul><li>Marca el estado de cada lead cada semana: Nuevo, Cotizado, Visita técnica, Ganado o Perdido.</li><li>Pregunta "¿cómo nos conociste?" en la primera respuesta de WhatsApp.</li><li>Responde en menos de 15 minutos en horario laboral.</li></ul></div>
+      <div class="card reveal"><h3>Lo que hace We Rock</h3><ul><li>Genera los leads con los canales de este plan.</li><li>Registra cada lead con su código y su fuente.</li><li>Entrega el reporte mensual de leads, cotizaciones y eventos ganados.</li></ul></div>
+    </div>
+    <p class="note reveal">Comisiones a aliados (venues, planners): se definen por escrito antes de ofrecerlas, incluido si salen del margen de La Kasa o se comparten con el 10% de We Rock.</p>
+  </div>
+</section>
+
+<!-- CANALES -->
+<section class="dk" id="canales">
+  <div class="wrap">
+    <p class="sec-label">Canales priorizados</p>
+    <h2 class="sec-title reveal">Ocho canales, <span class="k">en orden de retorno.</span></h2>
+    <p class="sec-lead reveal">Ordenados por qué tan rápido traen el primer evento y qué tan bueno es ese evento. Los primeros cinco arrancan ya.</p>
+    <div class="tw reveal">
+      <table>
+        <thead><tr><th>#</th><th>Canal</th><th>Esfuerzo</th><th>Primer lead</th><th>Calidad del lead</th><th>Prioridad</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td><b>Reactivar clientes pasados y red del festival</b><br>WhatsApp y correo a clientes, aliados y artistas</td><td>Bajo</td><td>1 a 2 semanas</td><td>Alta: cálidos y repiten</td><td><span class="pill p-hi">Ya</span></td></tr>
+          <tr><td>2</td><td><b>Venues de la Sabana</b><br>Haciendas, hoteles boutique, rooftops y restaurantes con salón</td><td>Medio alto</td><td>3 a 6 semanas</td><td>Alta y recurrente</td><td><span class="pill p-hi">Ya</span></td></tr>
+          <tr><td>3</td><td><b>Wedding planners y fotógrafos</b></td><td>Medio</td><td>4 a 8 semanas</td><td>Alta: bodas de alto valor</td><td><span class="pill p-hi">Ya</span></td></tr>
+          <tr><td>4</td><td><b>LinkedIn con la voz de Juano</b><br>Empresas y agencias BTL</td><td>Medio (45 min al día)</td><td>3 a 8 semanas</td><td>Alta: tickets grandes</td><td><span class="pill p-hi">Fuerte desde el 12 ene</span></td></tr>
+          <tr><td>5</td><td><b>Google Business Profile y reseñas</b></td><td>Bajo y constante</td><td>2 a 6 semanas</td><td>Media alta</td><td><span class="pill p-hi">Ya</span></td></tr>
+          <tr><td>6</td><td><b>Subcontratación con agencias BTL y operadores que ganan en SECOP</b></td><td>Medio</td><td>4 a 10 semanas</td><td>Media alta y recurrente</td><td><span class="pill p-md">Mes 2</span></td></tr>
+          <tr><td>7</td><td><b>Showcase La Kasa x La Ventana</b><br>Para planners, venues y productores</td><td>Alto, una vez</td><td>2 a 6 semanas después</td><td>Muy alta: siembra aliados</td><td><span class="pill p-md">Semana 10 y 11</span></td></tr>
+          <tr><td>8</td><td><b>Directorios y contenido</b><br>Visit Bogotá Conecta, Clutch, Cueup, Reels</td><td>Bajo a medio</td><td>1 a 3 meses</td><td>Media</td><td><span class="pill p-lo">Constante</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note reveal">No licitamos directo en SECOP por ahora: exige papeleo, garantías y caja, y el margen es bajo. Mejor ser el proveedor técnico de quienes ganan esos contratos.</p>
+  </div>
+</section>
+
+<!-- CÓMO FUNCIONA CADA CANAL -->
+<section class="lt2" id="como">
+  <div class="wrap">
+    <p class="sec-label">Cómo trabaja cada canal</p>
+    <h2 class="sec-title reveal">Lo que hacemos, <em>canal por canal.</em></h2>
+    <div class="grid g2">
+      <article class="card reveal"><div class="num">01</div><h3>Clientes pasados y festival</h3><ul><li>Lista de todos los clientes y aliados de los últimos años, incluidos Dislicores, José Cuervo y Territorio.</li><li>Mensaje personal de reactivación y pedido de reseña en Google.</li><li>Oferta de última hora para novenas, fin de año y Año Nuevo.</li></ul></article>
+      <article class="card reveal"><div class="num">02</div><h3>Venues de la Sabana</h3><ul><li>Mapa de 30 haciendas y hoteles en Chía, Cajicá, Tabio, Tenjo, Sopó, La Calera y Guasca.</li><li>Visita técnica gratis: energía, acústica y puntos de montaje.</li><li>Les dejamos una ficha "qué funciona en este espacio" y fotos del lugar iluminado.</li><li>A cambio: proveedor recomendado y un porcentaje por evento referido y pagado.</li></ul></article>
+      <article class="card reveal"><div class="num">03</div><h3>Wedding planners y fotógrafos</h3><ul><li>Lista de 30 planners y fotógrafos de bodas en Bogotá y la Sabana.</li><li>Promesa: llegamos a tiempo, respetamos el cronograma y un coordinador técnico habla solo con la planner.</li><li>Las bodas de 2027 se reservan con unos 12 meses de anticipación: lo que sembramos ahora cosecha en el segundo semestre.</li></ul></article>
+      <article class="card reveal"><div class="num">04</div><h3>LinkedIn con la voz de Juano</h3><ul><li>Perfil de Juano y página de empresa optimizados.</li><li>15 solicitudes de conexión al día hábil a jefes de mercadeo, trade marketing, bienestar, gestión humana y productores de agencias BTL.</li><li>3 publicaciones por semana: rider técnico explicado, antes y después de un montaje, guía de precios.</li><li>Los eventos de bienestar se venden como cultura y retención, no como obligación legal.</li></ul></article>
+      <article class="card reveal"><div class="num">05</div><h3>Google Business Profile</h3><ul><li>Perfil verificado con categorías, 20 municipios de cobertura y servicios con descripción.</li><li>Botón de WhatsApp con código de fuente.</li><li>5 a 10 fotos reales por semana y una publicación semanal.</li><li>Pedido de reseña de 24 a 72 horas después de cada evento, con QR en los flight cases.</li></ul></article>
+      <article class="card reveal"><div class="num">06</div><h3>Agencias BTL y operadores</h3><ul><li>Lista de 20 operadores que han ganado contratos de eventos en SECOP y de agencias BTL en Bogotá.</li><li>Oferta: equipo técnico propio o marca blanca con tarifa de agencia.</li><li>Alertas de SECOP para festivales y semanas culturales en municipios de la Sabana.</li></ul></article>
+      <article class="card reveal"><div class="num">07</div><h3>Showcase La Kasa x La Ventana</h3><ul><li>Una tarde para 40 a 60 invitados: planners, venues y productores.</li><li>Demo en vivo de sonido, luces y LED, set de artistas del roster y recorrido técnico.</li><li>Registro en la puerta con el código WR-SHOW y seguimiento en 72 horas.</li></ul></article>
+      <article class="card reveal"><div class="num">08</div><h3>Directorios y contenido</h3><ul><li>Registro en Visit Bogotá Conecta, Clutch y Cueup.</li><li>3 a 4 Reels por semana: montajes, pruebas de sonido, momentos de pista.</li><li>BOmm 2027 para el roster de artistas cuando abra la convocatoria.</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- CUOTAS SEMANALES -->
+<section class="dk2" id="cuotas">
+  <div class="wrap">
+    <p class="sec-label">Cuotas fijas cada semana</p>
+    <h2 class="sec-title reveal">El ritmo que <span class="k">sostiene el plan.</span></h2>
+    <div class="quota reveal">
+      <div><b>75</b><span>Solicitudes en LinkedIn por semana desde el 12 de enero</span></div>
+      <div><b>3</b><span>Publicaciones de Juano en LinkedIn</span></div>
+      <div><b>3 a 4</b><span>Reels en Instagram</span></div>
+      <div><b>2</b><span>Visitas a venues desde la semana 4</span></div>
+      <div><b>5 a 10</b><span>Fotos reales en Google</span></div>
+      <div><b>1</b><span>Publicación en Google Business Profile</span></div>
+      <div><b>10</b><span>Comentarios de valor en publicaciones de compradores</span></div>
+      <div><b>24 h</b><span>Para escribirle a cada conexión nueva</span></div>
+    </div>
+    <p class="src">Durante diciembre la cuota de LinkedIn baja a 5 solicitudes al día por temporada.</p>
+  </div>
+</section>
+
+<!-- PLAN 13 SEMANAS -->
+<section class="dk" id="plan">
+  <div class="wrap">
+    <p class="sec-label">Plan semana a semana</p>
+    <h2 class="sec-title reveal">13 semanas, <span class="k">del 1 de diciembre al 28 de febrero.</span></h2>
+    <p class="sec-lead reveal">Diciembre es para reactivar y documentar. Enero es para lanzar el sitio nuevo y prospectar empresas. Febrero es para el showcase y cerrar aliados.</p>
+    <div class="weeks">
+      <div class="wk hot reveal"><div><div class="w">Semana 1</div><div class="d">1 al 6 de dic</div></div><h4>Bases</h4><p>Firmar la regla del 10%. Crear la hoja de leads, los códigos y los links. Reclamar y verificar Google Business Profile. Etiquetas y catálogo en WhatsApp Business. Lista de clientes pasados.</p></div>
+      <div class="wk hot reveal"><div><div class="w">Semana 2</div><div class="d">7 al 13 de dic</div></div><h4>Reactivación y demanda de última hora</h4><p>Escribirle al 100% de los clientes pasados y pedir reseñas. Ofrecer paquetes de última hora para novenas, fin de año y Año Nuevo. Meta: 10 reseñas.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 3</div><div class="d">14 al 20 de dic</div></div><h4>Documentar los eventos</h4><p>Fotos, timelapses y frases de clientes en cada evento de diciembre. 5 reseñas más. Borrador de la arquitectura del sitio y de la guía de precios.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 4</div><div class="d">21 al 27 de dic</div></div><h4>Semana suave</h4><p>Mapa de 30 venues y 30 planners en la hoja: nombre, Instagram, encargado de eventos y link. Plantilla de la ficha técnica del espacio.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 5</div><div class="d">28 de dic al 3 de ene</div></div><h4>Activos</h4><p>Textos de páginas de servicio, preguntas frecuentes y guía de precios. Perfil de Juano y página de empresa en LinkedIn optimizados. Registro en Visit Bogotá Conecta, Clutch y Cueup.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 6</div><div class="d">4 al 10 de ene</div></div><h4>Lanzamiento del sitio</h4><p>Sitio nuevo publicado con datos estructurados y páginas con UTM. 6 carruseles de LinkedIn planeados. 10 mensajes a planners y venues por Instagram.</p></div>
+      <div class="wk hot reveal"><div><div class="w">Semana 7</div><div class="d">11 al 17 de ene</div></div><h4>Arranca el empuje corporativo</h4><p>75 solicitudes en LinkedIn y 3 publicaciones. Mensajes a 15 agencias BTL. 2 visitas a venues. 10 mensajes a wedding planners.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 8</div><div class="d">18 al 24 de ene</div></div><h4>Presupuestos del primer trimestre</h4><p>75 solicitudes en LinkedIn y seguimientos. 2 visitas a venues y 1 visita técnica gratis. Invitación al showcase. 5 reseñas.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 9</div><div class="d">25 al 31 de ene</div></div><h4>Agencias y SECOP</h4><p>75 solicitudes en LinkedIn. Lista de 20 operadores que ganaron contratos de eventos y propuesta de subcontratación. 2 visitas a venues. Evaluar Sales Navigator si la tasa de respuesta es de 8% o más.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 10</div><div class="d">1 al 7 de feb</div></div><h4>Preparar el showcase</h4><p>Cerrar lugar, invitados (40 a 60) y montaje del showcase La Kasa x La Ventana. 75 solicitudes en LinkedIn. Propuestas para kickoffs y convenciones.</p></div>
+      <div class="wk hot reveal"><div><div class="w">Semana 11</div><div class="d">8 al 14 de feb</div></div><h4>Showcase y San Valentín</h4><p>El showcase: demo en vivo, set del roster y recorrido técnico. Registro en la puerta con WR-SHOW. Resumen en LinkedIn e Instagram.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 12</div><div class="d">15 al 21 de feb</div></div><h4>Seguimiento</h4><p>Seguimiento a todos los asistentes en 72 horas. Formalizar 5 acuerdos con aliados. 75 solicitudes en LinkedIn. Propuestas para el 8 de marzo y los días de la familia del primer semestre.</p></div>
+      <div class="wk reveal"><div><div class="w">Semana 13</div><div class="d">22 al 28 de feb</div></div><h4>Revisión</h4><p>Revisión de KPIs y recorte de canales que no funcionan. Actualizar la guía de precios. Pruebas en ChatGPT y Google. Plan del segundo trimestre: día del padre, días de la familia, bodas de mitad de año y festival 2027.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- KPIs -->
+<section class="lt" id="kpis">
+  <div class="wrap">
+    <p class="sec-label">Cómo medimos</p>
+    <h2 class="sec-title reveal">Metas a 90 días, <em>con números.</em></h2>
+    <div class="tw reveal">
+      <table>
+        <thead><tr><th>Etapa</th><th>Indicador</th><th>Meta a 90 días</th></tr></thead>
+        <tbody>
+          <tr><td>Esfuerzo</td><td>Solicitudes en LinkedIn, aceptación y respuesta</td><td><b>700 a 800</b> · 30% o más · 8% o más</td></tr>
+          <tr><td>Esfuerzo</td><td>Visitas a venues y planners contactados</td><td><b>14</b> visitas · <b>40</b> planners</td></tr>
+          <tr><td>Esfuerzo</td><td>Reels, publicaciones en LinkedIn, fotos en Google</td><td><b>40</b> · <b>30</b> · <b>80</b></td></tr>
+          <tr><td>Aliados</td><td>Acuerdos firmados con venues y planners</td><td><b>5 a 8</b> (mínimo 3 venues y 2 planners)</td></tr>
+          <tr><td>Visibilidad</td><td>Reseñas en Google</td><td><b>25 o más</b> con promedio de 4,8 o más</td></tr>
+          <tr><td>Visibilidad</td><td>Acciones en Google Business Profile al mes</td><td><b>+50%</b> del mes 1 al mes 3</td></tr>
+          <tr><td>Visibilidad</td><td>Preguntas de prueba en IA donde aparece La Kasa</td><td><b>2 de 10</b> o más</td></tr>
+          <tr><td>Leads</td><td>Leads registrados con código de We Rock</td><td><b>40 a 60</b>, la mitad calificados</td></tr>
+          <tr><td>Ventas</td><td>Cotizaciones enviadas y eventos ganados</td><td><b>20 a 25</b> · <b>6 a 10</b></td></tr>
+          <tr><td>Velocidad</td><td>Primera respuesta en WhatsApp</td><td>Menos de <b>15 minutos</b> en horario laboral</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="src reveal">Referencias de LinkedIn: aceptación promedio cercana al 28,5% y respuesta cercana al 10% tras conectar (<a href="https://expandi.io/industry-benchmarks/industry-benchmarks/" rel="noopener">Expandi</a>, <a href="https://overloop.com/blog/linkedin-outreach-benchmarks" rel="noopener">Overloop</a>). Son datos de proveedores, los ajustamos con nuestras cifras reales.</p>
+  </div>
+</section>
+
+<!-- MENSAJES -->
+<section class="lt2" id="mensajes">
+  <div class="wrap">
+    <p class="sec-label">Mensajes listos</p>
+    <h2 class="sec-title reveal">Plantillas para <em>copiar y enviar.</em></h2>
+    <p class="sec-lead reveal">Escritas en tono cercano. Se personalizan con el nombre, la empresa o el evento antes de enviarlas.</p>
+    <div class="grid g2">
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>A. LinkedIn, primer mensaje</h3><p class="when">24 horas después de que acepte</p><pre>Gracias por conectar, [Nombre]. Una pregunta corta: ¿en [Empresa] ya tienen definido cómo van a hacer los eventos del primer semestre (kickoff, Día de la Mujer, día de la familia)?
+
+Te pregunto porque hacemos la parte técnica y artística completa: llegamos, montamos, operamos y nos vamos sin que tu equipo se preocupe por nada. Si te sirve, te paso una guía de una página con lo que se necesita según el número de personas. ¿Te la mando?</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>A2. LinkedIn, seguimiento</h3><p class="when">Día 4 o 5</p><pre>[Nombre], te dejo la guía por aquí [link con UTM]. Incluye rangos de precio para 50, 150 y 300 personas en Bogotá. Si tienen algo en el radar, con 15 minutos te armo una propuesta sin compromiso.</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>A3. LinkedIn, despedida amable</h3><p class="when">Día 20, si no hubo respuesta</p><pre>No te escribo más por ahora para no llenarte el inbox. Si en algún momento necesitas sonido, luces o un DJ o banda para un evento de [Empresa], aquí estoy. ¡Éxitos con el semestre!</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>A4. Productor de agencia BTL</h3><p class="when">LinkedIn o correo</p><pre>Hola [Nombre], soy [Nombre] de La Kasa Crea. Somos productores técnicos en Bogotá y Cundinamarca: sonido, luces, pantallas, tarimas, backline y booking de artistas. Trabajamos de la mano con agencias como equipo propio o marca blanca, con tarifa de agencia. ¿Te puedo mandar nuestro listado de equipos y tarifas para que nos tengas en el banco de proveedores?</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>B. Venue de la Sabana</h3><p class="when">WhatsApp o correo, luego visita</p><pre>Hola [Nombre], soy [Nombre] de La Kasa Crea, la productora detrás del festival La Kasa x La Ventana. Hacemos sonido, iluminación, pantallas y DJ o bandas para bodas y eventos en la Sabana.
+
+Me encantaría proponerles algo sencillo: vamos a [Venue], hacemos sin costo una visita técnica (energía, acústica, puntos de montaje) y les dejamos una ficha de "qué funciona en este espacio" para que la compartan con sus clientes. Además les hacemos fotos y video del lugar iluminado.
+
+Si les gusta cómo trabajamos, nos incluyen como proveedor recomendado y les reconocemos un [X]% por cada evento que nos refieran y se pague. ¿Les queda bien una visita el [día] o el [día]?</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>B2. Wedding planner</h3><p class="when">Instagram o WhatsApp</p><pre>Hola [Nombre], ¡qué lindo el trabajo que vi de la boda en [lugar]! Soy [Nombre] de La Kasa Crea. Nos encargamos del sonido, la iluminación y la música (DJ y bandas en vivo) de principio a fin.
+
+Sabemos que lo que más le importa a una planner es que el proveedor llegue a tiempo, respete el cronograma y no le dé dolores de cabeza. Por eso trabajamos con un coordinador técnico por evento que habla solo contigo.
+
+Te propongo un café o una visita a nuestra bodega para que veas los equipos. Si referimos juntos, te reconocemos un [X]% o te damos tarifa preferencial, como te funcione mejor. ¿Te parece la otra semana?</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>C. Invitación al showcase</h3><p class="when">Semanas 8 a 10</p><pre>[Nombre], el [fecha] vamos a hacer el La Kasa x La Ventana Showcase: una tarde para planners, venues y productores con demo en vivo de sonido, luces y pantallas, un set de nuestros artistas y algo de comer y tomar. Son cupos limitados (40 personas). ¿Te reservo uno? Confírmame por aquí: [link de WhatsApp con WR-SHOW]</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>E. Reseña después del evento</h3><p class="when">24 a 72 horas después</p><pre>¡Hola [Nombre]! Gracias otra vez por confiar en La Kasa Crea para [evento]. Esperamos que lo hayan disfrutado tanto como nosotros.
+
+Nos ayudaría muchísimo que nos dejes una reseña corta en Google contando cómo te fue. Toma un minuto: [link de reseña]
+
+Y si conoces a alguien que esté organizando un evento o una boda, con gusto lo atendemos. Que nos escriba diciendo que va de tu parte.</pre></article>
+      <article class="tpl reveal"><button class="copy" type="button">Copiar</button><h3>F. Reactivar un cliente pasado</h3><p class="when">Semana 2</p><pre>Hola [Nombre], ¿cómo vas? Te escribe [Nombre] de La Kasa Crea. Hicimos juntos [evento] en [año] y nos quedó muy bonito. Estamos armando agenda para el primer semestre de 2027. Si en [Empresa] o en tu círculo tienen algo en el radar (lanzamiento, fiesta, boda, día de la familia), te separo fecha y te mando una propuesta. ¿Tienes algo en mente?</pre></article>
+    </div>
+  </div>
+</section>
+
+<!-- CÓDIGOS -->
+<section class="dk2" id="codigos">
+  <div class="dots" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="sec-label">Trazabilidad</p>
+    <h2 class="sec-title reveal">Cada lead llega <span class="k">con su código.</span></h2>
+    <p class="sec-lead reveal">Cada canal tiene un link de WhatsApp con un código al final del mensaje. Cuando el cliente escribe, ya sabemos de dónde vino. Si borra el texto, la primera pregunta es "¿cómo nos conociste?".</p>
+    <div class="codes reveal">
+      <div class="code"><code>WR-LI</code><span>LinkedIn</span></div>
+      <div class="code"><code>WR-IG</code><span>Instagram</span></div>
+      <div class="code"><code>WR-GBP</code><span>Google Business Profile</span></div>
+      <div class="code"><code>WR-WEB</code><span>Sitio web</span></div>
+      <div class="code"><code>WR-VEN-[venue]</code><span>Venue aliado</span></div>
+      <div class="code"><code>WR-WP-[planner]</code><span>Wedding planner aliada</span></div>
+      <div class="code"><code>WR-REF-[cliente]</code><span>Referido de un cliente</span></div>
+      <div class="code"><code>WR-SHOW</code><span>Showcase de febrero</span></div>
+      <div class="code"><code>WR-BTL-[agencia]</code><span>Agencia u operador</span></div>
+    </div>
+    <div class="example reveal">wa.me/573168732945?text=Hola La Kasa, quiero cotizar un evento [WR-LI]</div>
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card reveal"><h3>En WhatsApp Business</h3><ul><li>Etiquetas por fuente y por etapa: Nuevo, Cotizado, Visita técnica, Ganado, Perdido.</li><li>Catálogo con los 4 paquetes Kasa.</li><li>Respuestas rápidas y mensaje de bienvenida.</li></ul></div>
+      <div class="card reveal"><h3>En la web y los links</h3><ul><li>UTM en cada link: fuente, medio, campaña y contenido.</li><li>El formulario guarda la fuente en una hoja de Google.</li><li>El sitio nuevo cambia el código solo según de dónde llegó la visita.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<section class="close" id="arranque">
+  <div class="wrap">
+    <p class="sec-label" style="color:#fff">Para arrancar esta semana</p>
+    <h2 class="sec-title">Tres cosas y arrancamos.</h2>
+    <div class="grid g3" style="margin:10px 0 32px">
+      <div class="card" style="background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.25)"><div class="num" style="-webkit-text-stroke-color:rgba(255,255,255,.5)">01</div><h3>Firmar la regla del 10%</h3><p style="color:#ffe">Una página: registro en 24 horas, 12 meses de vigencia y conciliación mensual.</p></div>
+      <div class="card" style="background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.25)"><div class="num" style="-webkit-text-stroke-color:rgba(255,255,255,.5)">02</div><h3>Lista de clientes pasados</h3><p style="color:#ffe">Nombre, empresa, contacto y evento que hicieron, para escribirles la semana 2.</p></div>
+      <div class="card" style="background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.25)"><div class="num" style="-webkit-text-stroke-color:rgba(255,255,255,.5)">03</div><h3>Accesos</h3><p style="color:#ffe">Google Business Profile, LinkedIn de Juano y de la empresa, y WhatsApp Business.</p></div>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://wa.me/573125766056?text=Hola%20David%2C%20vi%20el%20plan%20de%20captaci%C3%B3n%20de%20La%20Kasa%20y%20arrancamos" target="_blank" rel="noopener">Arrancamos</a>
+      <a class="btn ghost" href="../">Ver la alianza completa</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><span>La Kasa Crea × We Rock · Plan de captación orgánica · Diciembre de 2026</span><span>We Rock · Bogotá · werock.space</span></footer>
+
+<script>
+(()=>{
+  const prog=document.getElementById('prog');
+  addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+    const t=b.parentElement.querySelector('pre').innerText;
+    try{await navigator.clipboard.writeText(t);b.textContent='Copiado';}catch{b.textContent='Selecciona y copia';}
+    setTimeout(()=>b.textContent='Copiar',1800);
+  }));
+})();
+</script>
+</body>
+</html>
