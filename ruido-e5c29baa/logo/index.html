@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>RUIDO · 3 propuestas de logo · We Rock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--k:#0D0D0D;--o:#FF4F1A;--b:#2F45FF;--g:#B9BBB6;--w:#F3F4F1;--line:#262626;--tx2:#A9A9A4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--k);color:#EDEDEA;font:400 16px/1.6 'Barlow',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(13,13,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;gap:22px;align-items:center;height:54px;overflow-x:auto;scrollbar-width:none}
+.nav b{font-weight:900;white-space:nowrap}.nav b i{color:var(--o);font-style:normal}
+.nav a{color:var(--tx2);text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.nav a:hover{color:#fff}
+.lab{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--o);margin:0 0 14px}
+.h2{font:800 clamp(34px,4.6vw,62px)/1.02 'Barlow';letter-spacing:-.015em;margin:0 0 20px}
+.lead{font-size:19px;color:var(--tx2);max-width:780px;margin:0 0 28px}
+section{padding:110px 0 90px;border-top:1px solid var(--line)}
+/* portada */
+.cover{min-height:100vh;display:flex;align-items:center;border:0;padding-top:90px}
+.cover .wrap{width:100%}
+.cover-logo{width:min(760px,90%);margin:0 0 40px}
+.cover h1{font:800 clamp(30px,3.4vw,46px)/1.1 'Barlow';margin:0 0 16px;max-width:22ch}
+.cmeta{display:flex;gap:30px;flex-wrap:wrap;font-size:13px;color:#777;letter-spacing:.08em;text-transform:uppercase;margin-top:34px}
+.cmeta b{display:block;color:#fff;font-size:15px;letter-spacing:0;text-transform:none}
+/* tres de un vistazo */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.three a{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);background:#121212;padding:22px;transition:border-color .2s,transform .2s}
+.three a:hover{border-color:var(--o);transform:translateY(-3px)}
+.three .pv{aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;margin-bottom:16px;overflow:hidden}
+.three .pv img{max-height:100%}
+.three b{font:800 22px 'Barlow';display:block}
+.three span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--o);font-weight:700}
+.three p{margin:6px 0 0;font-size:15px;color:var(--tx2)}
+/* propuesta */
+.prop-head{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:56px}
+.hero-tile{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:8%}
+.hero-tile img{width:100%}
+.num{font:900 120px/.8 'Barlow';color:#1d1d1d;margin:0 0 10px;letter-spacing:-.04em}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;background:var(--o);color:var(--k);padding:5px 10px;margin-bottom:14px}
+.tag.alt{background:var(--g)}
+.pname{font:900 clamp(40px,5vw,72px)/.95 'Barlow';margin:0 0 18px;letter-spacing:-.02em}
+dl{margin:0}dt{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#888;margin:20px 0 6px}dd{margin:0;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
+.grid figure{margin:0;background:#151515;border:1px solid var(--line)}
+.grid figure img{width:100%;aspect-ratio:auto}
+.grid figcaption{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#777;padding:8px 10px}
+.grid .wide{grid-column:span 2}
+.sub{font:700 13px 'Barlow';letter-spacing:.2em;text-transform:uppercase;color:#888;margin:46px 0 14px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.pc div{padding:20px 22px;background:#121212;border-left:3px solid var(--o)}
+.pc div.r{border-color:#FFB020}
+.pc b{display:block;margin-bottom:6px;color:#fff}
+.pc ul{margin:0;padding-left:18px;font-size:15px;color:#cfcfca}
+/* aplicaciones */
+.apps{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:16px;align-items:stretch}
+.app{background:#1a1a1a;border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;min-height:340px}
+.app small{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#777;align-self:flex-start}
+.bag{position:relative;width:200px;aspect-ratio:3/4.2;background:linear-gradient(90deg,#121212,#1f1f1f 45%,#101010);border-radius:6px 6px 14px 14px;box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 0 0 1px #2a2a2a;display:flex;flex-direction:column;align-items:center;padding-top:44px}
+.bag::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;border-bottom:2px dashed #2b2b2b}
+.bag img.l{width:72%}
+.bag .poster{width:78%;margin-top:16px;aspect-ratio:1/1.05;background:var(--b);transform:rotate(-3deg);display:flex;align-items:flex-end;padding:8px;overflow:hidden;position:relative}
+.bag .poster::after{content:"";position:absolute;inset:18% 10% 30% 10%;background:radial-gradient(circle at 30% 60%,var(--o) 0 22%,transparent 23%),radial-gradient(circle at 70% 40%,var(--k) 0 18%,transparent 19%)}
+.bag .poster i{font:800 8px 'Barlow';letter-spacing:.14em;color:var(--w);font-style:normal;position:relative;z-index:1}
+.bag .tape{position:absolute;bottom:12%;left:-8px;background:var(--g);color:var(--k);font:800 9px 'Barlow';letter-spacing:.14em;padding:5px 12px;transform:rotate(2deg)}
+.phone{width:210px;background:#000;border-radius:28px;padding:16px 14px;border:1px solid #333}
+.phone .top{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.phone .av{width:58px;height:58px;border-radius:50%;overflow:hidden;flex:none;border:2px solid #333}
+.phone .av img{width:100%;height:100%;object-fit:cover}
+.phone b{font-size:13px}.phone p{margin:0;font-size:10.5px;color:#999;line-height:1.35}
+.phone .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.phone .feed i{aspect-ratio:1;display:block}
+.sticker{width:170px;transform:rotate(-6deg);filter:drop-shadow(0 12px 18px rgba(0,0,0,.5))}
+/* exploracion gpt */
+.gpt{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gpt figure{margin:0}.gpt img{width:100%;border:1px solid var(--line)}
+.gpt figcaption{font-size:14px;color:var(--tx2);margin-top:8px}
+.gpt .full{grid-column:span 2}
+.descart{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.descart figure{margin:0;background:#151515;border:1px solid var(--line);padding:10px}
+.descart figcaption{font-size:13px;color:var(--tx2);margin-top:6px}
+/* decision */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:12px;background:#121212;border:1px solid var(--line);padding:18px 20px}
+.steps li::before{content:counter(s);font:900 32px/1 'Barlow';color:var(--o)}
+.steps b{color:#fff}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;font-size:13px;color:#777}
+footer a{color:#fff}
+@media (max-width:900px){.three,.prop-head,.apps,.pc,.gpt{grid-template-columns:1fr}.gpt .full{grid-column:auto}.grid{grid-template-columns:repeat(2,1fr)}.descart{grid-template-columns:1fr}}
+@media (max-width:520px){.wrap{padding:0 20px}section{padding:80px 0 60px}.grid{grid-template-columns:1fr}.grid .wide{grid-column:auto}.num{font-size:80px}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Secciones"><div class="wrap">
+  <b>RUIDO<i>.</i> logo</b>
+  <a href="#tres">Las 3</a><a href="#p1">01 RU¡DO</a><a href="#p2">02 Crescendo</a><a href="#p3">03 Runout</a><a href="#exploracion">Exploración</a><a href="#decision">Decisión</a>
+  <a href="../index.html">← Benchmark</a>
+</div></nav>
+
+<header class="cover" id="top"><div class="wrap">
+  <p class="lab">Para David, Juank y Kathe · para aprobación · 12 dic 2026</p>
+  <img class="cover-logo" src="svg/lockups/E/E-apilado-principal-negro-punto-naranja.svg" alt="Logo RU¡DO, propuesta recomendada">
+  <h1>Tres propuestas de logo para RUIDO, la marca de café de David, Juank y Kathe con Doña Lú.</h1>
+  <p class="lead">Mezcla de las dos rutas elegidas: RUIDO como marca, con el arte al frente, y el sistema de lanzamientos numerados de Lado B. Todos los logos están dibujados a mano en vector, no salen de una fuente tecleada. ChatGPT sirvió para explorar ideas; el dibujo final es propio.</p>
+  <div class="cmeta"><span>Estado<b>Propuesta para revisión</b></span><span>Recomendada<b>01 · RU¡DO</b></span><span>Pendiente<b>Búsqueda de marca en IP Australia</b></span></div>
+</div></header>
+
+<section id="tres"><div class="wrap">
+  <p class="lab">De un vistazo</p>
+  <h2 class="h2">Tres caminos, uno recomendado.</h2>
+  <div class="three">
+    <a href="#p1"><div class="pv" style="background:var(--k)"><img src="svg/lockups/E/E-horizontal-principal-negro-punto-naranja.svg" alt=""></div><span>Recomendada</span><b>01 · RU¡DO</b><p>La I se vuelve el ¡ del español. Un punto naranja que es luz de grabación, cereza y feedback.</p></a>
+    <a href="#p2"><div class="pv" style="background:var(--k)"><img src="svg/lockups/AB/AB-apilado-color-principal.svg" alt=""></div><span>Alternativa</span><b>02 · Crescendo</b><p>Letras que crecen como un volumen y una señal de sonido que dibuja las lomas de Risaralda.</p></a>
+    <a href="#p3"><div class="pv" style="background:var(--b)"><img src="svg/lockups/C/C-horizontal-color-azul.svg" alt=""></div><span>Coleccionable</span><b>03 · Runout</b><p>El centro de un disco con el número de catálogo. Es el sello de cada edición de Lado B.</p></a>
+  </div>
+</div></section>
+
+<!-- 01 -->
+<section id="p1"><div class="wrap">
+  <div class="prop-head">
+    <div class="hero-tile" style="background:var(--k);border:1px solid var(--line)"><img src="svg/lockups/E/E-apilado-principal-negro-punto-naranja.svg" alt="RU¡DO apilado"></div>
+    <div>
+      <p class="num">01</p><span class="tag">Recomendada</span>
+      <h2 class="pname">RU¡DO</h2>
+      <dl>
+        <dt>La idea</dt><dd>La I de RUIDO se cambia por el <b>¡</b>, el signo de apertura que solo existe en español: en nuestro idioma se avisa antes de gritar. En Australia es exótico y se explica en una línea, sin un solo cliché colombiano.</dd>
+        <dt>El punto naranja</dt><dd>Es tres cosas a la vez: la luz roja de REC, una cereza madura sin dibujar la cereza, y el feedback del amplificador. Es el elemento que más se reconoce de la marca.</dd>
+        <dt>Construcción</dt><dd>Letras de esquinas suaves y radio constante, y contraste óptico entre las verticales y las horizontales. El ¡ es una cuña con punta afilada, para que no se lea como una «i» común. El kerning está ajustado a mano.</dd>
+        <dt>Ancho = volumen</dt><dd>La misma palabra se estrecha o se ensancha según el café: Washed angosto, Honey medio, Natural ancho. Así cada proceso tiene su propio logo sin perder la marca.</dd>
+      </dl>
+    </div>
+  </div>
+  <p class="sub">Versiones</p>
+  <div class="grid">
+    <figure class="wide"><img src="png/lockups/E/E-horizontal-principal-negro-punto-naranja.png" alt=""><figcaption>Horizontal · principal</figcaption></figure>
+    <figure><img src="png/lockups/E/E-avatar-principal-negro-punto-naranja.png" alt=""><figcaption>Avatar</figcaption></figure>
+    <figure><img src="png/lockups/E/E-avatar-color-naranja.png" alt=""><figcaption>Avatar naranja</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/E/E-apilado-negro-sobre-blanco.png" alt=""><figcaption>Apilado · negro sobre blanco</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/E/E-apilado-color-naranja.png" alt=""><figcaption>Apilado · naranja</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/E/E-insignia-RD-001-principal-negro-punto-naranja.png" alt=""><figcaption>Insignia de catálogo RD-001 · Washed</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/E/E-insignia-RD-003-principal-negro-punto-naranja.png" alt=""><figcaption>RD-003 · Natural</figcaption></figure>
+  </div>
+  <p class="sub">Ancho = volumen</p>
+  <div style="border:1px solid var(--line)"><img src="svg/E-sistema-ancho-volumen.svg" alt="Sistema de ancho por proceso" style="width:100%"></div>
+
+  <p class="sub">En uso</p>
+  <div class="apps">
+    <div class="app"><small>Bolsa 250 g · Edición 001</small>
+      <div class="bag"><img class="l" src="svg/lockups/E/E-horizontal-blanco-sobre-negro.svg" alt="" style="width:80%"><div class="poster"><i>EDITION 001 · ARTIST TBC</i></div><div class="tape">WASHED · RD-001 · Nº 027/300</div></div>
+    </div>
+    <div class="app"><small>Instagram</small>
+      <div class="phone"><div class="top"><div class="av"><img src="svg/lockups/E/E-avatar-principal-negro-punto-naranja.svg" alt=""></div><div><b>ruido.coffee</b><p>Good noise from the mountains. Coffee from Doña Lú, Risaralda 🇨🇴→🇦🇺</p></div></div>
+        <div class="feed"><i style="background:var(--o)"></i><i style="background:var(--b)"></i><i style="background:#1d1d1d"></i><i style="background:#1d1d1d"></i><i style="background:var(--g)"></i><i style="background:var(--o)"></i></div></div>
+    </div>
+    <div class="app"><small>Sticker</small><img class="sticker" src="svg/lockups/E/E-avatar-color-naranja.svg" alt=""></div>
+  </div>
+  <p style="font-size:12.5px;color:#777;margin-top:10px">La cuenta @ruido.coffee es un ejemplo: no está verificada.</p>
+
+  <div class="pc">
+    <div><b>Por qué la recomendamos</b><ul><li>Es la más propia: nadie en el café australiano usa un signo del español como marca.</li><li>Es ruidosa, con humor y bilingüe, como los socios.</li><li>El punto naranja sobre una bolsa negra lisa le deja todo el protagonismo al afiche del artista.</li><li>Se lee como avatar a 16 y 32 px.</li></ul></div>
+    <div class="r"><b>Riesgos</b><ul><li>El ¡ solo puede confundirse con el ícono de «información». Al principio hay que usarlo siempre junto al nombre y en naranja.</li><li>Falta confirmar que «RUIDO» esté libre como marca en Australia (clase 30).</li><li>Antes de entregar los archivos hay que unir las formas en Illustrator.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 02 -->
+<section id="p2"><div class="wrap">
+  <div class="prop-head">
+    <div class="hero-tile" style="background:var(--k);border:1px solid var(--line)"><img src="svg/lockups/AB/AB-apilado-color-principal.svg" alt="RUIDO crescendo"></div>
+    <div>
+      <p class="num">02</p><span class="tag alt">Alternativa</span>
+      <h2 class="pname">Crescendo</h2>
+      <dl>
+        <dt>La idea</dt><dd>Es el claim dibujado: «Good noise from the mountains». Cada letra crece de la R a la O en proporciones 1,00 · 1,20 · 1,45 · 1,75 · 2,10, como un volumen que se sube, y la línea superior sube como un fader.</dd>
+        <dt>La señal</dt><dd>Encima, barras de sonido cuya silueta es una suma de curvas suaves: las lomas verdes de Risaralda, no picos nevados. Evitamos a propósito las cumbres alpinas, la letra itálica deportiva y las franjas de carrera que salieron en ChatGPT.</dd>
+        <dt>Por qué funciona</dt><dd>Es la más literal y se entiende de inmediato en una góndola o en un anuncio: sonido y montaña.</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="wide"><img src="png/lockups/AB/AB-horizontal-color-principal.png" alt=""><figcaption>Horizontal · principal</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/AB/AB-horizontal-color-azul.png" alt=""><figcaption>Horizontal · azul</figcaption></figure>
+    <figure><img src="png/lockups/AB/AB-avatar-color-principal.png" alt=""><figcaption>Avatar</figcaption></figure>
+    <figure><img src="png/lockups/AB/AB-apilado-negro-sobre-blanco.png" alt=""><figcaption>Apilado</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/AB/AB-insignia-RD-001-color-principal.png" alt=""><figcaption>Insignia RD-001</figcaption></figure>
+  </div>
+  <div class="pc">
+    <div><b>A favor</b><ul><li>Cuenta el origen y la música en una sola imagen.</li><li>El sistema de volumen es visible incluso en el logo fijo.</li></ul></div>
+    <div class="r"><b>Riesgos</b><ul><li>El símbolo solo todavía se lee como ecualizador o gráfica de barras: es la pieza más débil del paquete.</li><li>Las barras de audio son un recurso conocido; cuesta que sean solo de RUIDO.</li><li>La línea que sube puede leerse como perspectiva.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- 03 -->
+<section id="p3"><div class="wrap">
+  <div class="prop-head">
+    <div class="hero-tile" style="background:var(--b)"><img src="svg/lockups/C/C-insignia-RD-001-color-azul.svg" alt="Sello runout"></div>
+    <div>
+      <p class="num">03</p><span class="tag alt">Coleccionable</span>
+      <h2 class="pname">Runout</h2>
+      <dl>
+        <dt>La idea</dt><dd>El centro de un disco: surcos, etiqueta y el texto de matriz alrededor («RUIDO · LADO B · RD-001 · GOOD NOISE FROM THE MOUNTAINS»). El agujero del eje es el punto del ¡, así que comparte el mismo gesto que la propuesta 01.</dd>
+        <dt>Para qué</dt><dd>Es el mecanismo de Lado B: el sello de cada edición, el sticker del club y la numeración. Cada lote cambia el número de catálogo.</dd>
+        <dt>Construcción</dt><dd>El texto circular son letras propias rotadas una por una. Hay versión sin texto para tamaños pequeños.</dd>
+      </dl>
+    </div>
+  </div>
+  <div class="grid">
+    <figure class="wide"><img src="png/lockups/C/C-horizontal-negro-sobre-blanco.png" alt=""><figcaption>Horizontal</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/C/C-horizontal-blanco-sobre-negro.png" alt=""><figcaption>Horizontal · negativo</figcaption></figure>
+    <figure><img src="png/lockups/C/C-insignia-RD-001-negro-sobre-blanco.png" alt=""><figcaption>Sello RD-001</figcaption></figure>
+    <figure><img src="png/lockups/C/C-avatar-color-azul.png" alt=""><figcaption>Avatar</figcaption></figure>
+    <figure class="wide"><img src="png/lockups/C/C-apilado-color-azul.png" alt=""><figcaption>Apilado · azul</figcaption></figure>
+  </div>
+  <div class="pc">
+    <div><b>A favor</b><ul><li>Es el objeto coleccionable perfecto para el club y las ediciones.</li><li>Combina con la 01 sin competir con ella.</li></ul></div>
+    <div class="r"><b>Riesgos</b><ul><li>El disco de vinilo es un ícono común; lo que lo hace propio es el ¡ del centro.</li><li>A 32 px solo se ve «disco naranja»: como avatar es mejor el de la 01.</li><li>El texto alrededor necesita unos 300 px o más.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- EXPLORACION -->
+<section id="exploracion"><div class="wrap">
+  <p class="lab">Cómo llegamos</p>
+  <h2 class="h2">Exploración con ChatGPT y bocetos descartados.</h2>
+  <p class="lead">Hicimos tres rondas en ChatGPT para abrir ideas rápido. De ahí salió la mejor pareja: el crescendo con una cresta. También salió lo que no queremos: picos nevados, itálicas deportivas y franjas de carrera, que hacían ver la marca como de snowboard. Estas imágenes no son logos utilizables, porque GPT no es dueño de la forma y deforma letras.</p>
+  <div class="gpt">
+    <figure class="full"><img src="../gpt/gpt-03-empaque.png" alt="Mockup de bolsa RUIDO generado con ChatGPT"><figcaption>Mood de empaque (ChatGPT): bolsa negra, afiche azul y naranja, cinta de edición, vinilo y flat white en un callejón de Melbourne. Sirve de referencia de ambiente, no de logo final.</figcaption></figure>
+    <figure><img src="../gpt/gpt-01-exploracion.png" alt=""><figcaption>Ronda 1: seis direcciones abiertas.</figcaption></figure>
+    <figure><img src="../gpt/gpt-02-imagotipos.png" alt=""><figcaption>Ronda 2: la mezcla del crescendo con la cresta. De aquí salen las proporciones de la propuesta 02.</figcaption></figure>
+  </div>
+  <p class="sub">Bocetos vectoriales descartados</p>
+  <div class="descart">
+    <figure><img src="svg/A-crescendo.svg" alt="" style="background:var(--w)"><figcaption>A · Crescendo puro: la O ancha se vuelve una píldora. Vive dentro de la 02.</figcaption></figure>
+    <figure><img src="svg/B-senal-montana.svg" alt="" style="background:var(--w)"><figcaption>B · Señal escalonada: parece arte de píxeles.</figcaption></figure>
+    <figure><img src="svg/D-monograma-R.svg" alt="" style="background:var(--w)"><figcaption>D · R de barras: se parece demasiado al logo de IBM.</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- DECISION -->
+<section id="decision"><div class="wrap">
+  <p class="lab">Para decidir</p>
+  <h2 class="h2">Recomendación: la 01 como marca y la 03 como sello de Lado B.</h2>
+  <p class="lead">Comparten el mismo círculo: el punto del ¡ es el agujero del disco. Con un solo gesto hay marca, avatar y sello coleccionable para cada edición.</p>
+  <ol class="steps">
+    <li><div><b>Elegir propuesta.</b> David, Juank y Kathe escogen entre la 01, la 02 y la 03, o una mezcla.</div></li>
+    <li><div><b>Búsqueda de marca.</b> Revisar «RUIDO» en IP Australia (clase 30), además del dominio y el usuario de Instagram, antes de invertir más en el logo.</div></li>
+    <li><div><b>Afinado final.</b> Unir formas en Illustrator, ajustar a mano la pierna de la R y el espacio R–U, y armar el manual de uso.</div></li>
+    <li><div><b>Primera aplicación.</b> El sticker de la Edición 000 para las bolsas de Doña Lú que viajan ahora en diciembre, con la etiqueta en inglés.</div></li>
+  </ol>
+</div></section>
+
+<footer><div class="wrap">Documento privado de los socios · No compartir · Hecho por <a href="https://werock.space" target="_blank" rel="noopener">werock.space</a></div></footer>
+</body>
+</html>

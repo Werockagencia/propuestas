@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Café para Australia · Benchmark y rutas de marca · We Rock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Anybody:wdth,wght@50..150,400..900&family=Archivo:wdth,wght@62..125,400..900&family=Doto:wght@500..900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E8000A;--dk:#0A0A0A;--dk2:#111;--dk3:#161616;--lt:#F5F2EB;--tx:#E8E4DC;--tx2:#AAA;--g:#888;--line:#2a2a2a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--dk);color:var(--tx);font:400 16px/1.6 'Barlow',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+/* nav fija */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.nav b{font-weight:900;letter-spacing:.02em;white-space:nowrap}
+.nav b i{color:var(--red);font-style:normal}
+.nav a{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);text-decoration:none;white-space:nowrap}
+.nav a:hover,.nav a.on{color:#fff}
+/* portada */
+.cover{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px;position:relative;overflow:hidden}
+.clock{position:absolute;right:-4vw;top:50%;transform:translateY(-50%);font:900 clamp(160px,30vw,440px)/.8 'Barlow';letter-spacing:-.06em;color:#151515;white-space:nowrap;user-select:none}
+.clock span{color:var(--red);opacity:.9}
+.cover .wrap{position:relative;z-index:2;width:100%}
+.kick{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin:0 0 18px}
+.ctitle{font:900 clamp(44px,6.4vw,96px)/.95 'Barlow';letter-spacing:-.02em;margin:0 0 26px;max-width:12ch}
+.clead{font-size:20px;max-width:620px;color:var(--tx2);margin:0 0 34px}
+.cmeta{display:flex;gap:34px;flex-wrap:wrap;font-size:13px;color:var(--g);letter-spacing:.06em;text-transform:uppercase}
+.cmeta b{display:block;color:#fff;font-size:15px;letter-spacing:0;text-transform:none}
+.zones{display:flex;gap:10px;margin:0 0 36px;flex-wrap:wrap}
+.zones div{border:1px solid var(--line);padding:12px 16px;min-width:170px}
+.zones small{display:block;font-size:11px;letter-spacing:.18em;color:var(--g);text-transform:uppercase}
+.zones b{font:800 30px/1.1 'Barlow'}
+.zones .to{border:0;display:flex;align-items:center;font:800 22px 'Barlow';color:var(--red);min-width:0}
+/* capítulos */
+.chap{padding:110px 0 90px;border-top:1px solid var(--line)}
+.chap.light{background:var(--lt);color:#151515}
+.chap.light .lead,.chap.light .src{color:#555}
+.lab{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin:0 0 14px}
+.h2{font:800 clamp(34px,4.4vw,60px)/1.02 'Barlow';letter-spacing:-.015em;margin:0 0 22px;max-width:18ch}
+.h3{font:700 22px/1.2 'Barlow';margin:54px 0 16px}
+.lead{font-size:19px;max-width:760px;color:var(--tx2);margin:0 0 30px}
+.lead.small{font-size:16px}
+.src{font-size:12.5px;color:var(--g);margin-top:6px;line-height:1.5}
+.src a{color:inherit}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:10px 0 18px}
+.light .stats{background:#d9d4c8;border-color:#d9d4c8}
+.stat{background:var(--dk);padding:26px 22px}
+.light .stat{background:var(--lt)}
+.stat b{display:block;font:900 clamp(34px,3.6vw,48px)/1 'Barlow';color:#fff;letter-spacing:-.02em;margin-bottom:10px}
+.light .stat b{color:#111}
+.stat b em{font-style:normal;color:var(--red)}
+.stat p{margin:0 0 8px;font-size:15px}
+.stat .src{margin:0}
+/* tarjetas */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--dk3);border:1px solid var(--line);padding:22px}
+.light .card{background:#fff;border-color:#e2ddd1}
+.card h4{margin:0 0 4px;font:700 19px/1.2 'Barlow'}
+.card .tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+.card p{margin:8px 0 0;font-size:15px}
+.card .price{font:800 15px 'Barlow';color:#fff;margin-top:10px}
+.light .card .price{color:#111}
+.city{margin-top:46px}
+.city h3{font:800 28px 'Barlow';margin:0 0 14px;display:flex;align-items:baseline;gap:14px}
+.city h3 small{font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--g);text-transform:uppercase}
+/* tabla */
+.tbl{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 10px}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.light .tbl th,.light .tbl td{border-color:#d9d4c8}
+.tbl th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--g);font-weight:700}
+.tbl td.n{white-space:nowrap;font-weight:700}
+.tblw{overflow-x:auto}
+/* checks */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.rule{border-left:3px solid var(--red);background:var(--dk2);padding:18px 20px}
+.rule b{display:block;font-size:17px;margin-bottom:6px;color:#fff}
+.rule p{margin:0;font-size:15px}
+.rule.warn{border-color:#FFB020}
+.alert{border:1px solid #FFB020;background:#1a1408;padding:18px 22px;margin:26px 0;font-size:16px}
+.alert b{color:#FFB020}
+.insights{counter-reset:i;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.ins{counter-increment:i;padding:26px;background:#fff;border:1px solid #e2ddd1}
+.ins::before{content:counter(i,decimal-leading-zero);font:900 40px 'Barlow';color:var(--red);display:block;line-height:1;margin-bottom:10px}
+.ins b{display:block;font-size:19px;margin-bottom:6px}
+.ins p{margin:0;font-size:15.5px;color:#444}
+
+/* ===== rutas ===== */
+.route{padding:110px 0;border-top:1px solid var(--line);overflow:hidden}
+.rgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:start}
+.rgrid>*{min-width:0}
+body{overflow-x:hidden}
+.rlab{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;margin:0 0 8px}
+.rname{margin:0;line-height:.85}
+.rpron{margin:14px 0 4px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.rclaim{font-size:24px;margin:8px 0 28px;font-weight:600}
+.rdl dt{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin:22px 0 6px;opacity:.75}
+.rdl dd{margin:0;font-size:16px;line-height:1.6}
+.sw4{display:flex;gap:8px;margin:26px 0 8px}
+.sw4 i{flex:1;height:54px;border:1px solid rgba(127,127,127,.3)}
+.swcap{font-size:12.5px;opacity:.7;margin:4px 0 0}
+/* A · RUIDO */
+.r-ruido{background:#0D0D0D;color:#EDEDEA}
+.r-ruido .rlab{color:#FF4F1A}
+.r-ruido .rname{font:900 clamp(88px,12vw,170px)/.85 'Anybody';font-variation-settings:'wdth' 150;color:#FF4F1A;letter-spacing:-.02em}
+.r-ruido .rclaim,.r-ruido dd{font-family:'Anybody';font-variation-settings:'wdth' 100}
+.r-ruido b{color:#fff}
+.bag-ruido{position:relative;width:min(340px,80vw);aspect-ratio:3/4.3;margin:0 auto;background:linear-gradient(90deg,#141414,#1d1d1d 45%,#121212);border-radius:6px 6px 14px 14px;box-shadow:0 40px 80px rgba(0,0,0,.6),inset 0 0 0 1px #262626}
+.bag-ruido .bag-top{position:absolute;left:0;right:0;top:0;height:34px;border-bottom:2px dashed #2b2b2b}
+.poster{position:absolute;left:9%;right:9%;top:16%;bottom:16%;background:#2F45FF;transform:rotate(-3deg);padding:14px;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.pw{display:block;font:900 64px/.82 'Anybody';color:#FF4F1A;white-space:nowrap}
+.p1{font-variation-settings:'wdth' 50}.p2{font-variation-settings:'wdth' 100;color:#0D0D0D}.p3{font-variation-settings:'wdth' 150}
+.pmeta{position:absolute;left:14px;bottom:12px;font:700 10px/1.4 'Anybody';letter-spacing:.12em;color:#EDEDEA}
+.gaffer{position:absolute;left:-10px;right:30%;bottom:9%;background:#B9BBB6;color:#0D0D0D;font:800 13px 'Anybody';font-variation-settings:'wdth' 120;letter-spacing:.14em;padding:8px 18px;transform:rotate(2deg)}
+.volume{display:flex;gap:16px;align-items:baseline;margin-top:30px;flex-wrap:wrap}
+.volume span{font:900 46px/1 'Anybody';color:#EDEDEA}
+.volume span:last-child{color:#FF4F1A}
+/* B · LADO B */
+.r-ladob{background:#F3F4F1;color:#111}
+.r-ladob .rlab{color:#D7263D}
+.r-ladob .rname{white-space:nowrap;font:900 clamp(60px,8.4vw,128px)/.85 'Archivo';font-variation-settings:'wdth' 125;letter-spacing:-.03em}
+.r-ladob .rclaim,.r-ladob dd{font-family:'Archivo';font-variation-settings:'wdth' 100}
+.sleeve{position:relative;width:min(380px,82vw);aspect-ratio:1;margin:20px auto 0}
+.sleeve-face{position:absolute;inset:0;background:#111;color:#F3F4F1;padding:24px;display:flex;flex-direction:column;z-index:2;box-shadow:0 30px 60px rgba(0,0,0,.25)}
+.cat{font:900 54px/1 'Archivo';font-variation-settings:'wdth' 125;letter-spacing:-.02em}
+.tracks{list-style:none;margin:auto 0 0;padding:0;font:500 14px/1 'Archivo';font-variation-settings:'wdth' 62}
+.tracks li{display:flex;justify-content:space-between;border-top:1px solid #333;padding:9px 0;text-transform:uppercase;letter-spacing:.06em}
+.press{margin-top:12px;font:700 13px 'Archivo';color:#D7263D}
+.disc{position:absolute;top:4%;bottom:4%;right:-22%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#D7263D 0 31%,#a51a2c 31.5% 33%,#D7263D 33.5% 100%);opacity:.92;z-index:1;display:flex;align-items:center;justify-content:center}
+.disc .label{width:34%;aspect-ratio:1;border-radius:50%;background:#F3F4F1;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 10px/1.3 'Archivo';color:#111}
+.disc .label b{font-size:13px}
+/* C · −5 */
+.r-menos{background:#141A3C;color:#F5F6FA}
+.r-menos .rlab{color:#B6FF3B}
+.r-menos .rname{font:900 clamp(110px,15vw,220px)/.8 'Doto';color:#FF8B2B}
+.r-menos .rclaim,.r-menos dd{font-family:'Instrument Sans'}
+.r-menos .rpron{font-family:'Doto';font-weight:800;opacity:1;color:#B6FF3B}
+.board{width:min(400px,84vw);margin:10px auto 0;background:#0b0f26;border:1px solid #2a3263;padding:22px;font:600 13px 'Instrument Sans';letter-spacing:.12em;color:#9aa3d6}
+.brow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #1f2650}
+.brow .dot{font:900 26px 'Doto';color:#FF8B2B;letter-spacing:.04em}
+.brow.big{justify-content:center;border:0}
+.brow.big .dot{font-size:150px;line-height:.9;color:#B6FF3B}
+.wave{display:flex;align-items:center;gap:4px;height:56px;margin:10px 0}
+.wave i{flex:1;background:#FF8B2B;border-radius:2px;animation:w 1.4s ease-in-out infinite}
+.wave i:nth-child(3n){animation-delay:-.3s}.wave i:nth-child(4n){animation-delay:-.7s;background:#B6FF3B}.wave i:nth-child(5n){animation-delay:-1s}
+@keyframes w{0%,100%{height:18%}50%{height:95%}}
+@media (prefers-reduced-motion:reduce){.wave i{animation:none;height:60%}}
+/* recomendación */
+.reco{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:20px}
+.reco div{padding:22px;border:1px solid var(--line);background:var(--dk2)}
+.reco div.pick{border-color:var(--red)}
+.reco b{display:block;font-size:20px;margin-bottom:6px}
+.reco span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+.reco p{margin:8px 0 0;font-size:15px}
+/* nombres */
+.names{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.nm{background:#fff;border:1px solid #e2ddd1;padding:22px}
+.nm.top{border-color:#111;box-shadow:6px 6px 0 #111}
+.nm b{display:block;font:900 34px/1 'Barlow';letter-spacing:-.01em}
+.nm span{display:block;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);font-weight:700;margin:8px 0}
+.nm p{margin:0 0 10px;font-size:15px;color:#333}
+.nm em{font-size:12px;color:#777;font-style:normal}
+/* plan */
+.pos{border:1px solid var(--red);padding:28px 30px;margin:10px 0 0}
+.poslab{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-weight:700;margin:0 0 8px}
+.posq{font:600 22px/1.45 'Barlow';margin:0;color:#fff}
+.aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.aud div{background:var(--dk3);border:1px solid var(--line);padding:20px}
+.aud b{font-size:17px;color:#fff}
+.aud p{margin:8px 0 0;font-size:15px}
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.ph{background:var(--dk2);border-top:3px solid var(--red);padding:22px}
+.phn{font:900 44px/1 'Barlow';color:var(--red);display:block;margin-bottom:8px}
+.ph b{font-size:18px;color:#fff}
+.ph ul{margin:12px 0 0;padding-left:18px;font-size:15px}
+.ph li{margin:6px 0}
+/* preguntas */
+.qs{counter-reset:q;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.qs li{counter-increment:q;display:grid;grid-template-columns:56px 1fr;gap:14px;background:#fff;border:1px solid #e2ddd1;padding:18px 20px;font-size:16px}
+.qs li::before{content:counter(q);font:900 34px/1 'Barlow';color:var(--red)}
+.qs b{display:block;margin-bottom:4px}
+.fuentes{columns:2;column-gap:40px;font-size:13px;color:var(--tx2);padding-left:18px}
+.fuentes li{margin:0 0 6px;break-inside:avoid;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;font-size:13px;color:var(--g)}
+footer a{color:#fff}
+@media (max-width:900px){.rgrid{grid-template-columns:1fr;gap:40px}.reco{grid-template-columns:1fr}.fuentes{columns:1}.clock{opacity:.6}}
+@media (max-width:520px){.wrap{padding:0 20px}.chap,.route{padding:80px 0 64px}.clead{font-size:18px}.lead{font-size:17px}.zones div{min-width:0;flex:1}.qs li{grid-template-columns:36px 1fr}.pw{font-size:52px}.tbl{font-size:14px}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Secciones">
+  <div class="wrap">
+    <b>We Rock<i>.</i></b>
+    <a href="#antecedente">Antecedente</a>
+    <a href="#mercado">Mercado</a>
+    <a href="#referentes">Referentes</a>
+    <a href="#colombia">Colombia allá</a>
+    <a href="#precios">Precios y canales</a>
+    <a href="#reglas">Reglas</a>
+    <a href="#cultura">Cultura y redes</a>
+    <a href="#rutas">Rutas</a>
+    <a href="#nombres">Nombres</a>
+    <a href="#plan">Plan</a>
+    <a href="#preguntas">Preguntas</a>
+    <a href="logo/index.html" style="color:#FF4F1A">Logo →</a>
+  </div>
+</nav>
+
+<header class="cover" id="top">
+  <div class="clock" aria-hidden="true">16<span>h</span></div>
+  <div class="wrap">
+    <p class="kick">Para David, Juank y Kathe · para aprobación · 12 dic 2026</p>
+    <h1 class="ctitle">Una marca de café para Australia.</h1>
+    <p class="clead">Benchmark del mercado, tres rutas de concepto, banco de nombres y plan de lanzamiento para la marca de David, Kathe y Juan: jóvenes, viajeros, de arte, rock, electrónica y medios alternativos.</p>
+    <div class="zones" aria-label="Diferencia horaria">
+      <div><small>Risaralda</small><b>UTC−5</b></div>
+      <div class="to">→ 16 h →</div>
+      <div><small>Melbourne · Sídney (verano)</small><b>UTC+11</b></div>
+    </div>
+    <div class="cmeta">
+      <span>Para<b>David, Juank y Kathe</b></span>
+      <span>Estado<b>Para aprobación de los socios</b></span>
+      <span>Fuentes<b>Todas citadas en cada bloque</b></span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ANTECEDENTE ===== -->
+<section class="chap light" id="antecedente">
+  <div class="wrap">
+    <p class="lab">00 · Antecedente</p>
+    <h2 class="h2">Marca blanca, con Doña Lú como aliada.</h2>
+    <p class="lead"><b>Confirmado por David el 12 dic 2026:</b> la marca nueva es una sociedad de David con su hermano <b>Juank</b> (Juan Carlos Higuera) y su cuñada <b>Kathe</b>, y el café es de <b>Doña Lú</b>. El modelo es de marca blanca: en la bolsa va la marca nueva, y Doña Lú es la aliada que pone la finca, el café y su historia de origen. Esto continúa lo que ya existía en <code>DonaLu/australia/</code> (26 nov 2026): una guía para arrancar el negocio y un kit de ventas preparados para Juank, cuando la idea era revender con la marca Doña Lú.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Lo que sirve</span><h4>Suministro y logística</h4><p>Precio de proveedor (COP 15.000 la bolsa de 250 g, sin IVA), los tres procesos (Lavado, Honey y Natural), costos por courier y carga aérea, y la lista de lo que hay que acordar por escrito con Doña Lú.</p></div>
+      <div class="card"><span class="tag">Lo que cambia</span><h4>La marca de la bolsa</h4><p>Antes la bolsa decía Doña Lú. Ahora va la marca nueva, joven y de escena, que en Australia le habla a otro público que Doña Lú («Café que se honra», tono de gratitud). Las dos marcas no compiten: cada una tiene su público y su país.</p></div>
+      <div class="card" style="border-color:#111"><span class="tag">Cómo se ve la alianza</span><h4>Doña Lú, en el reverso</h4><p>En el frente va la marca nueva. Atrás, una línea fija: <i>«Grown &amp; roasted in partnership with Doña Lú · Arabia, Risaralda, Colombia»</i>. Así el origen se puede probar (lo pide la ACCC) y Doña Lú gana presencia en Australia sin que su marca tenga que volverse rockera.</p></div>
+    </div>
+    <div class="alert" style="background:#fff8e6;color:#3a2a00"><b>Corrección para la guía de Juank:</b> la guía dice que al llegar se paga GST del 10 % (unos AUD 50 por 80 bolsas). Según la lista de alimentos de la ATO, el café en grano, tostado o verde, <b>está libre de GST</b>, también al importarlo. Ese costo sobra. Lo que sí paga GST es el café listo para tomar.<p class="src" style="margin-top:8px">Fuente: <a href="https://www.ato.gov.au/law/view/document?DocID=GII%2FGSTIIFL1%2FNAT%2FATO%2F00001" target="_blank" rel="noopener">ATO · GST Industry Issues Detailed Food List</a> · <a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/importing/cost-of-importing-goods/gst-and-other-taxes" target="_blank" rel="noopener">ABF · GST and other taxes</a></p></div>
+    <h3 class="h3" style="color:#151515">Lo que la alianza tiene que dejar por escrito</h3>
+    <div class="cards">
+      <div class="card"><h4>Precio y volumen</h4><p>Precio de proveedor fijo para 2027, con escala por volumen, y kilos disponibles por mes y por proceso. La cosecha no es pareja todo el año, y el Natural y el Honey son lotes pequeños.</p></div>
+      <div class="card"><h4>Exclusividad y marca</h4><p>Doña Lú no vende en Australia con otra marca. La marca nueva es de la sociedad y Doña Lú figura como aliada de origen. Hay que acordar cómo se usan su nombre, sus fotos y sus recolectores en el contenido.</p></div>
+      <div class="card"><h4>Empaque y frescura</h4><p>Quién empaca y en qué bolsa: impresa en Colombia con la marca nueva, o bolsa neutra con etiqueta puesta en Australia. Fecha de tostión en cada pedido. Ficha de catación por lote, que es la que manda en las notas de cata de la bolsa.</p></div>
+      <div class="card"><h4>Transparencia</h4><p>David es socio de las dos partes. Conviene un acuerdo simple y firmado por todos, para que nadie sienta después que el precio o la exclusividad se decidieron por un solo lado.</p></div>
+    </div>
+    <p class="src">Dato de producto: la variedad Castillo y la altitud aparecen en borradores de Doña Lú, pero no están confirmadas en sus documentos oficiales. No van en ningún texto público hasta tener la ficha.</p>
+  </div>
+</section>
+
+<!-- ===== MERCADO ===== -->
+<section class="chap" id="mercado">
+  <div class="wrap">
+    <p class="lab">01 · El mercado</p>
+    <h2 class="h2">Un país que ya sabe de café y no le compra a cualquiera.</h2>
+    <p class="lead">Australia no es un mercado que haya que educar. Es uno de los públicos más exigentes del mundo, y el café de especialidad lo mueven cafés independientes. Eso le cierra la puerta a la marca genérica y se la abre a la marca con carácter.</p>
+    <div class="stats">
+      <div class="stat"><b>AUD 15,7<em> bn</em></b><p>Facturación de cafés y coffee shops en 2025, con unos 28.000 negocios.</p><p class="src"><a href="https://www.ibisworld.com/au/market-size/cafes-coffee-shops/" target="_blank" rel="noopener">IBISWorld, oct 2025</a></p></div>
+      <div class="stat"><b>61<em> / 84</em></b><p>Tiendas que Starbucks cerró en Australia en 2008. La cultura de café local ya estaba hecha y no la leyó.</p><p class="src"><a href="https://money.cnn.com/2008/07/29/news/companies/starbucks_australia/index.htm" target="_blank" rel="noopener">CNN Money, 2008</a> · <a href="https://www.cnbc.com/2018/07/20/starbucks-australia-coffee-failure.html" target="_blank" rel="noopener">CNBC</a></p></div>
+      <div class="stat"><b>~4<em> %</em></b><p>Cuota de la cadena más grande (The Coffee Club). El mercado está muy repartido.</p><p class="src"><a href="https://www.ibisworld.com/australia/industry/cafes-coffee-shops/2015/" target="_blank" rel="noopener">IBISWorld</a></p></div>
+      <div class="stat"><b>AUD 5,17</b><p>Precio promedio de un flat white en octubre de 2026, medido en 10.031 cafés. En Sídney y Perth ronda los AUD 6,50.</p><p class="src"><a href="https://www.thenewdaily.com.au/themoneyedition/consumer/2026/11/24/cheaper-beans-dearer-coffee-why-flat-white-prices-keep-rising" target="_blank" rel="noopener">The New Daily / SmallFlatWhite, nov 2026</a> · <a href="https://www.commbank.com.au/articles/newsroom/2026/01/why-coffee-is-still-getting-more-expensive.html" target="_blank" rel="noopener">CommBank, ene 2026</a></p></div>
+    </div>
+    <p class="lead small"><b style="color:#fff">El flat white</b> es casi un símbolo nacional. El reclamo mejor documentado lo ubica en Sídney en 1985 (Alan Preston, Moors Espresso Bar), aunque Nueva Zelanda lo disputa con Wellington en 1989. Para la marca, el flat white es el ritual diario: el café tiene que brillar con leche, no solo en filtrado. <span class="src"><a href="https://theconversation.com/who-invented-the-flat-white-italian-sugar-farmers-from-regional-queensland-likely-played-a-big-role-224747" target="_blank" rel="noopener">The Conversation</a></span></p>
+    <p class="lead small">La cifra de «95 % de cafés independientes» que circula en blogs no tiene fuente primaria, así que no la usamos.</p>
+  </div>
+</section>
+
+<!-- ===== REFERENTES ===== -->
+<section class="chap" id="referentes">
+  <div class="wrap">
+    <p class="lab">02 · Referentes</p>
+    <h2 class="h2">Quién marca el paso en cada ciudad.</h2>
+    <p class="lead">Precios de la bolsa de 250 g en su tienda online el 12 de diciembre de 2026 (AUD). «Sub» quiere decir que ofrece suscripción, y casi todos la tienen.</p>
+
+    <div class="city"><h3>Melbourne <small>la capital del specialty</small></h3>
+      <div class="cards">
+        <div class="card"><span class="tag">Origen primero</span><h4>Market Lane</h4><p>Minimalista, centrado en el productor. Sub a AUD 22 por envío.</p><p class="price">Single origin 24–36</p><p class="src"><a href="https://marketlane.com.au/pages/coffee-subscription-australia" target="_blank" rel="noopener">marketlane.com.au</a></p></div>
+        <div class="card"><span class="tag">Irreverente</span><h4>Seven Seeds</h4><p>Nombres con humor («F.Bomb Filter Blend»). Sub.</p><p class="price">Blends 21–23 · origen 24–32</p><p class="src"><a href="https://sevenseeds.com.au" target="_blank" rel="noopener">sevenseeds.com.au</a></p></div>
+        <div class="card"><span class="tag">Microlotes</span><h4>Proud Mary</h4><p>Blends y microlotes caros, con suscripciones de regalo.</p><p class="price">Blends 24 · microlotes 35–38</p><p class="src"><a href="https://proudmarycoffee.com.au" target="_blank" rel="noopener">proudmarycoffee.com.au</a></p></div>
+        <div class="card"><span class="tag">Cultura pop</span><h4>ST. ALi</h4><p>Hace del café una marca de cultura: «Italo Disco», blends de Star Wars y alianzas con Porsche y la Fórmula 1.</p><p class="price">Por kilo 80–110</p><p class="src"><a href="https://stali.com.au/pages/about" target="_blank" rel="noopener">stali.com.au</a></p></div>
+        <div class="card"><span class="tag">Stickers y B/N</span><h4>Code Black</h4><p>Blanco y negro, stickers, «Made for humans». Sub.</p><p class="price">Blends 22 · origen 29–35</p><p class="src"><a href="https://codeblackcoffee.com.au/pages/our-story" target="_blank" rel="noopener">codeblackcoffee.com.au</a></p></div>
+        <div class="card"><span class="tag">Actitud</span><h4>Padre</h4><p>Blend «Troublemaker», vende camisetas. Sub «Fresh Crop».</p><p class="price">Blends 23–24 · origen 26</p><p class="src"><a href="https://padrecoffee.com.au" target="_blank" rel="noopener">padrecoffee.com.au</a></p></div>
+      </div>
+    </div>
+
+    <div class="city"><h3>Sídney <small>arte y viaje</small></h3>
+      <div class="cards">
+        <div class="card" style="border-color:var(--red)"><span class="tag">El más cercano a nosotros</span><h4>Single O</h4><p>Irreverente, viajero (de Sídney a Tokio) y artístico: «Art Bag Project», murales y «Brew Like An O-Bot, Not A Robot». Sub «Blendrunner» desde AUD 22.</p><p class="price">Blends 26 · origen 26–30</p><p class="src"><a href="https://singleo.com.au/pages/about-us" target="_blank" rel="noopener">singleo.com.au</a></p></div>
+        <div class="card"><span class="tag">Galpón</span><h4>Reuben Hills</h4><p>Bolsas de 200 g. No encontramos suscripción.</p><p class="price">200 g · 21,30–27,50</p><p class="src"><a href="https://reubenhills.com.au" target="_blank" rel="noopener">reubenhills.com.au</a></p></div>
+        <div class="card"><span class="tag">Clásico</span><h4>Mecca</h4><p>Single origin. Sub «Moonwalker».</p><p class="price">Origen 27,80–33,10</p><p class="src"><a href="https://mecca.coffee" target="_blank" rel="noopener">mecca.coffee</a></p></div>
+      </div>
+    </div>
+
+    <div class="city"><h3>Brisbane <small>precio de entrada más bajo</small></h3>
+      <div class="cards">
+        <div class="card" style="border-color:var(--red)"><span class="tag">Metal y hardcore</span><h4>Death Before Decaf</h4><p>La prueba de que una marca de café puede salir de la música. Colaboraciones con bandas (Northlane, Enter Shikari, The Dillinger Escape Plan) a AUD 40, blends «Roadie» y «Stage Dive», y merch.</p><p class="price">Roadie 20 · Stage Dive 30</p><p class="src"><a href="https://deathbeforedecaf.com.au" target="_blank" rel="noopener">deathbeforedecaf.com.au</a> · <a href="https://themusic.com.au/news/northlane-team-up-with-death-before-decaf/NYeLKSgrKi0/21-07-23" target="_blank" rel="noopener">The Music</a></p></div>
+        <div class="card"><span class="tag">Accesible</span><h4>Blackstar</h4><p>Revolution Blend. Sub con descuento.</p><p class="price">18,50 · origen 17,60–18,40</p><p class="src"><a href="https://blackstarcoffee.com.au" target="_blank" rel="noopener">blackstarcoffee.com.au</a></p></div>
+        <div class="card"><span class="tag">Personajes</span><h4>Fonzie Abbott</h4><p>Blends Boxer, Drifter y Highside. Sub para oficinas.</p><p class="price">Blends 20</p><p class="src"><a href="https://fonzieabbott.com" target="_blank" rel="noopener">fonzieabbott.com</a></p></div>
+      </div>
+    </div>
+    <p class="lead small" style="margin-top:34px">Otra colaboración a tener en cuenta: Griffiths Bros con The Three Thousands hizo un «Laneway Blend» inspirado en el arte callejero de Melbourne. <span class="src"><a href="https://griffithsbros.com.au/blogs/post/the-three-thousands-x-griffiths-bros" target="_blank" rel="noopener">griffithsbros.com.au</a></span></p>
+  </div>
+</section>
+
+<!-- ===== COLOMBIA ===== -->
+<section class="chap light" id="colombia">
+  <div class="wrap">
+    <p class="lab">03 · Café colombiano en Australia</p>
+    <h2 class="h2">Colombia ya está en la taza.<br>Falta en la cultura.</h2>
+    <div class="stats">
+      <div class="stat"><b>11<em> %</em></b><p>Del café verde que importó Australia en 2024 vino de Colombia (11 mil toneladas, US$65 M). Es el 3.º origen por volumen, el 2.º por valor y el de mejor precio por tonelada del top 3.</p><p class="src"><a href="https://www.indexbox.io/blog/green-coffee-australia-market-overview-2024-11/" target="_blank" rel="noopener">IndexBox</a></p></div>
+      <div class="stat"><b>35.033</b><p>Personas nacidas en Colombia viviendo en Australia (censo 2021). Edad mediana de 33 años, y más de la mitad llegó entre 2016 y 2021. NSW concentra cerca del 33 %, Victoria el 30 % y Queensland el 22 %.</p><p class="src"><a href="https://www.abs.gov.au/census/find-census-data/quickstats/2021/8205_AUS" target="_blank" rel="noopener">ABS QuickStats 2021</a> · <a href="https://culturalatlas.sbs.com.au/colombian-culture/colombian-culture-population-statistics" target="_blank" rel="noopener">SBS Cultural Atlas</a></p></div>
+      <div class="stat"><b>39.720</b><p>Colombianos con visa de estudiante en 2023, sobre todo en cursos de inglés. El flujo viene cayendo con el endurecimiento de visas.</p><p class="src"><a href="https://monitor.icef.com/2024/09/market-snapshot-international-student-recruitment-in-colombia/" target="_blank" rel="noopener">ICEF Monitor</a> · <a href="https://www.timeshighereducation.com/news/australian-foreign-student-numbers-likely-fall-short-cap" target="_blank" rel="noopener">THE</a></p></div>
+    </div>
+    <h3 class="h3">Quién vende Colombia allá</h3>
+    <div class="cards">
+      <div class="card"><span class="tag">Importador</span><h4>Cofinet</h4><p>Fundado en 2015 por los hermanos Arcila, de familia cafetera colombiana. Conecta fincas con tostadores de Australia y Nueva Zelanda.</p><p class="src"><a href="https://www.beanscenemag.com.au/cofinets-colombian-confidence" target="_blank" rel="noopener">BeanScene</a></p></div>
+      <div class="card"><span class="tag">Marca país</span><h4>Juan Valdez</h4><p>Anunció su llegada a Australia en 2021 en retail y online. No encontramos tiendas físicas y no confirmamos su tienda online australiana.</p><p class="src"><a href="https://forbes.co/empresas/juan-valdez-anuncia-que-llegara-a-australia-y-nueva-zelanda" target="_blank" rel="noopener">Forbes Colombia</a></p></div>
+      <div class="card" style="border-color:#111"><span class="tag">El único con cultura</span><h4>Sonido! y Arepa Days</h4><p>Cafés de dueños colombianos en Fitzroy y Preston (Melbourne), con tocadiscos de vinilo sudamericano y color. Es el único caso que cuenta Colombia desde la música y no desde la postal. Ojo: el nombre «Sonido!» queda cerca de la ruta «Ruido».</p><p class="src"><a href="https://www.broadsheet.com.au/melbourne/cafes/arepa-days" target="_blank" rel="noopener">Broadsheet</a></p></div>
+      <div class="card"><span class="tag">Specialty</span><h4>Tostadores con lotes colombianos</h4><p>Melbourne Coffee Merchants (vía Pergamino, Huila) y Sample (vía Caravela) presentan Colombia por productor, variedad y proceso.</p><p class="src"><a href="https://melbournecoffeemerchants.com.au/origin/colombia/" target="_blank" rel="noopener">MCM</a> · <a href="https://samplecoffee.com.au/coffee/william-andres-olivera" target="_blank" rel="noopener">Sample</a></p></div>
+    </div>
+    <p class="lead small" style="margin-top:26px">Nuestra lectura de las fuentes, no un dato: en el specialty, Colombia se cuenta con el nombre del productor, el proceso y la variedad. Los clichés (Juan Valdez, «Colombian Gold», la nostalgia) viven en el supermercado. Nadie ocupa todavía una Colombia joven, de arte y de escena.</p>
+  </div>
+</section>
+
+<!-- ===== PRECIOS ===== -->
+<section class="chap" id="precios">
+  <div class="wrap">
+    <p class="lab">04 · Precios y canales</p>
+    <h2 class="h2">La escalera de precios.</h2>
+    <div class="tblw"><table class="tbl">
+      <thead><tr><th>Escalón</th><th>Ejemplos</th><th>Precio (AUD)</th></tr></thead>
+      <tbody>
+        <tr><td>Supermercado, por kg</td><td>Lavazza Gran Crema, Grinders (Coles y Woolworths)</td><td class="n">≈ 32–38 / kg</td></tr>
+        <tr><td>Supermercado premium</td><td>Campos King St, 500 g</td><td class="n">35 (≈ 70 / kg)</td></tr>
+        <tr><td>Colombia de origen, 250 g</td><td>Honest to Goodness 14,50 · Wolff y Griffiths 18 · Little Farms 18,98 · Di Stefano El Indio 26</td><td class="n">14,50–26</td></tr>
+        <tr><td>Specialty, entrada (Brisbane)</td><td>Blackstar, Fonzie Abbott</td><td class="n">17,60–20</td></tr>
+        <tr><td>Specialty, rango habitual 250 g</td><td>Blends 22–26 · single origin 24–33</td><td class="n">22–33</td></tr>
+        <tr><td>Microlotes y Gesha, 250 g</td><td>Proud Mary, Code Black, Dukes</td><td class="n">35–46</td></tr>
+        <tr><td>Colaboración con banda</td><td>Death Before Decaf</td><td class="n">40</td></tr>
+        <tr><td>Suscripciones</td><td>Market Lane 22 por envío · Drop desde 24,50/mes · Thieves desde 25/mes</td><td class="n">22–25 / envío</td></tr>
+      </tbody>
+    </table></div>
+    <h3 class="h3">Margen bruto con café de Doña Lú, a AUD 28 la bolsa de 250 g</h3>
+    <div class="tblw"><table class="tbl">
+      <thead><tr><th>Cómo llega</th><th>Costo puesto en Australia</th><th>Margen bruto</th></tr></thead>
+      <tbody>
+        <tr><td>Courier, cajas de 10 kg</td><td class="n">AUD 13,80</td><td class="n">≈ 51 %</td></tr>
+        <tr><td>Carga aérea, 100 kg</td><td class="n">AUD 11,50</td><td class="n">≈ 59 %</td></tr>
+        <tr><td>Carga aérea, 200 kg</td><td class="n">AUD 10,20</td><td class="n">≈ 64 %</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Costos tomados de la guía de Juank (26 nov 2026): café de Doña Lú a COP 15.000 la bolsa de 250 g, etiqueta y transporte, con tipo de cambio estimado de COP 2.650 por AUD. Faltan la bolsa impresa con la marca nueva, la obra o el remix de cada edición, la pasarela de pago y el envío al cliente. Todo está por confirmar con cotizaciones reales. En la escalera del mercado, la marca blanca permite vender a precio de specialty con un costo de café de finca.</p>
+    <p class="src">Fuentes: tiendas online de cada tostador (ver Referentes) · <a href="https://www.grocerize.com.au/product/7601036886099/lavazza-espresso-barista-gran-crema-coffee-beans-1kg?from=coffee" target="_blank" rel="noopener">Grocerize Lavazza</a> · <a href="https://www.grocerize.com.au/product/15398009962579/grinders-espresso-coffee-beans-1kg" target="_blank" rel="noopener">Grocerize Grinders</a> · <a href="https://www.grocerize.com.au/product/7641441632339/campos-king-st-coffee-beans-creamy-balanced-blend-500g?from=coffee" target="_blank" rel="noopener">Grocerize Campos</a> · <a href="https://distefano.com.au/products/distefano-el-indio-colombia-250g" target="_blank" rel="noopener">Di Stefano</a> · <a href="https://littlefarms.com/colombian-coffee-beans-250g-201397" target="_blank" rel="noopener">Little Farms</a> · <a href="https://www.goodness.com.au/single-origin-colombian-ground-coffee-250g/" target="_blank" rel="noopener">Honest to Goodness</a> · <a href="https://coffeehero.com.au/blogs/news/coffee-subscription-australia-guide-fresh-beans-delivered" target="_blank" rel="noopener">Coffee Hero (suscripciones)</a></p>
+    <div class="cards" style="margin-top:30px">
+      <div class="card"><span class="tag">Dónde nos ubicamos</span><h4>AUD 26–30 la bolsa de 250 g</h4><p>Dentro del rango habitual del specialty, por encima del «Colombia de supermercado» y justificado por la edición (obra, remix o tiraje numerado). Las ediciones especiales pueden ir a AUD 35–40, como las colaboraciones de Death Before Decaf. <b>Es una hipótesis</b>, contrastada abajo con los costos de Doña Lú.</p></div>
+      <div class="card"><span class="tag">Canales del mercado</span><h4>Cafés · retail · suscripción · online</h4><p>La suscripción es estándar: tenerla no diferencia, lo que diferencia es la razón para suscribirse. No hay tarifas mayoristas públicas. Los planes de oficina rondan AUD 47–62 el kg (Fonzie Abbott, Blackstar), que sirve como referencia indirecta.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REGLAS ===== -->
+<section class="chap" id="reglas">
+  <div class="wrap">
+    <p class="lab">05 · Reglas básicas</p>
+    <h2 class="h2">Importar y etiquetar café tostado es sencillo.<br>Lo serio es lo que se promete.</h2>
+    <p class="lead">Resumen para planear, no asesoría legal. La consulta definitiva de importación se hace en BICON (el sistema del Departamento de Agricultura), que no se pudo abrir de forma automática: hay que revisarla a mano antes del primer envío.</p>
+    <div class="rules">
+      <div class="rule"><b>Café tostado: sin permiso de importación</b><p>DAFF no exige permiso para café tostado en grano o molido. La excepción es el kopi luwak. <span class="src"><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/importing-plant-products-for-human-consumption" target="_blank" rel="noopener">DAFF</a></span></p></div>
+      <div class="rule"><b>Arancel 0 % y libre de GST</b><p>Toda la partida 0901 entra libre de arancel, desde cualquier origen. No hay TLC con Colombia, pero no hace falta. El café en grano está libre de GST. <span class="src"><a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9" target="_blank" rel="noopener">ABF arancel cap. 9</a> · <a href="https://www.ato.gov.au/law/view/document?DocID=GII%2FGSTIIFL1%2FNAT%2FATO%2F00001" target="_blank" rel="noopener">ATO</a></span></p></div>
+      <div class="rule"><b>Envíos de más de AUD 1.000: declaración formal</b><p>Por debajo basta una autodeclaración simplificada. No se permite partir pedidos para quedar bajo el umbral. <span class="src"><a href="https://www.abf.gov.au/imports/Pages/How-to-import/Import-declarations.aspx" target="_blank" rel="noopener">ABF</a></span></p></div>
+      <div class="rule"><b>Inspección: alimento de vigilancia</b><p>El café no está en la lista de alimentos de riesgo y se inspecciona en muestreo (5 % de los envíos). Ojo con los cafés «mejorados» (con hongos o vitaminas). <span class="src"><a href="https://www.agriculture.gov.au/import/goods/food/inspection-compliance/inspection-scheme" target="_blank" rel="noopener">DAFF · IFIS</a></span></p></div>
+      <div class="rule warn"><b>Café verde (si un día tuestan allá)</b><p>Tampoco pide permiso, pero las páginas de DAFF no coinciden sobre el certificado fitosanitario y hay controles por el escarabajo khapra. Se confirma en BICON. <span class="src"><a href="https://www.agriculture.gov.au/biosecurity-trade/pests-diseases-weeds/plant/khapra-beetle/other-risk-plant-products" target="_blank" rel="noopener">DAFF · khapra</a></span></p></div>
+      <div class="rule"><b>Etiqueta</b><p>Debe llevar el nombre del alimento, el lote, la fecha de consumo preferente si dura menos de 2 años y el peso neto (con altura mínima del número). También el nombre y la dirección física del proveedor en Australia y el país de origen: basta «Product of Colombia», porque el café es alimento no prioritario. No necesita tabla nutricional, salvo que se haga una declaración nutricional o de salud. <span class="src"><a href="https://www.foodstandards.gov.au/sites/default/files/2023-11/food%20label%20poster%20(1).pdf" target="_blank" rel="noopener">FSANZ</a> · <a href="https://www.accc.gov.au/business/advertising-and-promotions/country-of-origin-food-labelling" target="_blank" rel="noopener">ACCC origen</a> · <a href="https://www.industry.gov.au/publications/guide-sale-pre-packaged-goods" target="_blank" rel="noopener">Medición comercial</a></span></p></div>
+      <div class="rule"><b>Negocio y marca</b><p>Se necesita ABN. El nombre comercial en ASIC cuesta AUD 47 por 1 año o 108 por 3. La marca en IP Australia cuesta desde AUD 250 por clase (el café va en la clase 30, sin verificar). En Victoria, quien vende alimento empacado de bajo riesgo hace una notificación única al municipio, y el GST es obligatorio desde AUD 75.000 de facturación. <span class="src"><a href="https://www.asic.gov.au/for-business-and-companies/business-names/register-a-business-name" target="_blank" rel="noopener">ASIC</a> · <a href="https://www.ipaustralia.gov.au/trade-marks/timeframes-and-fees" target="_blank" rel="noopener">IP Australia</a> · <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/registering-for-gst" target="_blank" rel="noopener">ATO GST</a></span></p></div>
+      <div class="rule warn"><b>Lo que se dice tiene que poder probarse</b><p>La ACCC exige pruebas de toda afirmación ambiental desde antes de publicarla, y pide evitar «sustainable» o «eco-friendly» si no hay cómo demostrarlo. Lo mismo aplica, por la ley general de conducta engañosa, a «direct trade» o «ethical»: hace falta contrato y factura de la finca. <span class="src"><a href="https://www.accc.gov.au/system/files/greenwashing-guidelines.pdf" target="_blank" rel="noopener">ACCC, dic 2023</a></span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CULTURA ===== -->
+<section class="chap light" id="cultura">
+  <div class="wrap">
+    <p class="lab">06 · Cultura y redes</p>
+    <h2 class="h2">Dónde está la escena.</h2>
+    <div class="stats">
+      <div class="stat"><b>15,2<em> M</em></b><p>Audiencia publicitaria de Instagram en Australia. YouTube llega a 21 M, Facebook a 17,7 M y TikTok a 10,9 M (mayores de 18).</p><p class="src"><a href="https://datareportal.com/reports/digital-2026-australia" target="_blank" rel="noopener">DataReportal, Digital 2026 Australia</a></p></div>
+      <div class="stat"><b>5,39<em> M</em></b><p>Australianos que oyen radio comunitaria cada semana. El 30 % descubrió ahí a un artista local.</p><p class="src"><a href="https://www.cbaa.org.au/News/cbaa-comms/2026/05/17/uncovering-community-radios-vital-role-in-the-aust" target="_blank" rel="noopener">CBAA, may 2026</a></p></div>
+    </div>
+    <div class="tblw"><table class="tbl">
+      <thead><tr><th>Dónde</th><th>Qué es</th><th>Para la marca</th></tr></thead>
+      <tbody>
+        <tr><td>Golden Plains (Meredith, VIC)</td><td>Festival de culto, 7–9 mar 2026</td><td>Referente de público</td></tr>
+        <tr><td>Laneway</td><td>6 ciudades, agotado en Sídney y Melbourne en 2026</td><td>Público joven e indie</td></tr>
+        <tr><td>RISING (Melbourne)</td><td>Arte y música, 27 may–8 jun 2026</td><td>Arte contemporáneo</td></tr>
+        <tr><td>Dark Mofo (Hobart)</td><td>Invierno, 11–22 jun 2026</td><td>Alternativo y oscuro</td></tr>
+        <tr><td>BIGSOUND (Brisbane)</td><td>Encuentro de la industria musical, 1–4 sep 2026, 15 venues</td><td>Contactos con bandas y sellos</td></tr>
+        <tr><td>Radios comunitarias</td><td>PBS (Melbourne), FBi (Sídney, juvenil), 4ZZZ (Brisbane)</td><td>Patrocinio de programas, sesiones</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Fuentes: <a href="https://www.timeout.com/melbourne/music/golden-plains" target="_blank" rel="noopener">Time Out</a> · <a href="https://au.rollingstone.com/music/music-news/laneway-festival-2026-dates-and-locations-83636" target="_blank" rel="noopener">Rolling Stone AU (Laneway)</a> · <a href="https://creative.vic.gov.au/news/2026/rising-returns-to-warm-up-melbourne" target="_blank" rel="noopener">Creative Victoria</a> · <a href="https://www.russh.com/australian-music-festivals-happening-in-2026/" target="_blank" rel="noopener">RUSSH</a> · <a href="https://au.rollingstone.com/t/bigsound-2026" target="_blank" rel="noopener">Rolling Stone AU (BIGSOUND)</a> · <a href="https://www.cbaa.org.au/community-radio-dab-directory" target="_blank" rel="noopener">CBAA</a>. Splendour in the Grass lleva dos años sin hacerse.</p>
+    <h3 class="h3">Café y música, casos reales</h3>
+    <div class="cards">
+      <div class="card"><h4>Milklab × Tones and I</h4><p>«Coffee Shop Sets»: conciertos de día dentro de cafés. <span class="src"><a href="https://www.beanscenemag.com.au/milklab-collaborates-with-tones-and-i-to-launch-coffee-shop-sets" target="_blank" rel="noopener">BeanScene</a></span></p></div>
+      <div class="card"><h4>Nescafé en Spilt Milk 2025</h4><p>Coffee partner del festival, con DJs y silent disco. Muestra que lo masivo ya entró al festival, así que lo nuestro va por lo pequeño. <span class="src"><a href="https://www.mediaweek.com.au/doordash-salomon-advil-join-spilt-milk-brand-lineup" target="_blank" rel="noopener">Mediaweek</a></span></p></div>
+      <div class="card"><h4>Coffee Supreme × AM:PM.RC</h4><p>Café con un club de running de Melbourne: comunidad antes que pauta. <span class="src"><a href="https://www.beanscenemag.com.au/coffee-supreme-teams-up-with-melbourne-running-crew/" target="_blank" rel="noopener">BeanScene</a></span></p></div>
+      <div class="card"><h4>Afuera: sello × tostador</h4><p>Dark Matter × Thrill Jockey (Chicago) y Death Cab for Cutie × Camber (EE. UU.). <span class="src"><a href="https://www.timeout.com/chicago/blog/dark-matter-is-releasing-a-thrill-jockey-themed-coffee-blend" target="_blank" rel="noopener">Time Out</a> · <a href="https://sprudge.com/death-cab-for-cutie-teams-up-with-camber-coffee-for-special-release-193309.html" target="_blank" rel="noopener">Sprudge</a></span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INSIGHTS ===== -->
+<section class="chap light" id="insights" style="border-top:1px solid #d9d4c8">
+  <div class="wrap">
+    <p class="lab">07 · Lo que nos dice el benchmark</p>
+    <h2 class="h2">Seis conclusiones antes de diseñar.</h2>
+    <div class="insights">
+      <div class="ins"><b>Pequeño y con carácter gana</b><p>El mercado está repartido y castigó a Starbucks. Una marca nueva no necesita escala para ser creíble, necesita carácter.</p></div>
+      <div class="ins"><b>El precio no es la batalla</b><p>Colombia de supermercado está a AUD 14–19. Hay que salir de ahí y entrar al rango de AUD 26–30 con una razón que se vea.</p></div>
+      <div class="ins"><b>Colombia sin postal es terreno libre</b><p>En el specialty se habla de productor y proceso, en el supermercado de cliché. Solo un café de Fitzroy cuenta Colombia desde la música.</p></div>
+      <div class="ins"><b>El hueco cultural tiene dueño parcial</b><p>Death Before Decaf tiene el metal y Single O el arte y el viaje. Nadie tiene la electrónica, el arte latino joven ni los medios alternativos.</p></div>
+      <div class="ins"><b>Suscribirse necesita una razón</b><p>Casi todos ofrecen suscripción. La nuestra tiene que dar algo que no se consiga en otro lado: ediciones, obra, remix o eventos.</p></div>
+      <div class="ins"><b>Burocracia ligera, promesas pesadas</b><p>Importar café tostado es simple. Lo delicado es decir «ethical» o «direct trade» sin papeles que lo demuestren.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ===== RUTAS ===== -->
+<section class="chap" id="rutas">
+  <div class="wrap">
+    <p class="lab">08 · Rutas de concepto</p>
+    <h2 class="h2">Tres marcas posibles.<br>Ninguna con mula, sombrero ni loro.</h2>
+    <p class="lead">Las tres salen de lo que tienen en común David, Kathe y Juan: viaje, arte, rock, electrónica y medios alternativos. Cada una trae nombre tentativo, idea central, tono, territorio visual con el origen de su tipografía y su paleta, y la razón por la que podría funcionar en Australia. Son direcciones para escoger, no diseños finales.</p>
+  </div>
+</section>
+
+<!-- RUTA A · RUIDO -->
+<section class="route r-ruido" id="ruta-ruido">
+  <div class="wrap rgrid">
+    <div class="rtext">
+      <p class="rlab">Ruta A · la más juvenil</p>
+      <h3 class="rname">RUIDO</h3>
+      <p class="rpron">/ roo-EE-doh / · «noise» en español</p>
+      <p class="rclaim">Good noise from the mountains.</p>
+      <dl class="rdl">
+        <dt>Idea central</dt>
+        <dd>Una marca de café que funciona como colectivo de arte. Cada lote sale con una obra encargada a un artista joven, alternando Colombia y Australia. La bolsa es negra y sin adornos; encima lleva un afiche plegado que se despega y se cuelga. Te llevas café y una obra, y la siguiente tanda trae otra.</dd>
+        <dt>Tono</dt>
+        <dd>Fuerte, con humor y mezclando inglés y español sin pedir permiso. Habla como el que pone la música en la casa, no como un barista que da clase. «Loud coffee. Quiet mornings.»</dd>
+        <dt>Territorio visual</dt>
+        <dd><b>Tipografía: Anybody</b>, una fuente variable con eje de ancho de 50 a 150. Aquí el ancho es el volumen: cuanto más fuerte el café, más ancha la palabra, como un medidor que se va al rojo. <b>Paleta tomada del escenario:</b> negro de amplificador, naranja de feedback, azul de monitor y gris de cinta gaffer. Nada de crema, dorado ni grano.</dd>
+        <dt>Por qué funcionaría allá</dt>
+        <dd>En el specialty australiano las marcas fuertes ya mezclan café con cultura (ver Referentes). Una bolsa que además es un afiche se comparte sola en Instagram y abre la puerta a tiendas de discos, galerías y festivales, sin competir por precio en el supermercado.</dd>
+      </dl>
+    </div>
+    <div class="rvis">
+      <div class="bag bag-ruido" aria-hidden="true">
+        <div class="bag-top"></div>
+        <div class="poster">
+          <span class="pw p1">RUIDO</span><span class="pw p2">RUIDO</span><span class="pw p3">RUIDO</span>
+          <span class="pmeta">EDITION 001 · ARTIST TBC<br>ROASTED COFFEE · 250 g</span>
+        </div>
+        <div class="gaffer">WASHED · LOUD</div>
+      </div>
+      <div class="sw4">
+        <i style="background:#0D0D0D"></i><i style="background:#FF4F1A"></i><i style="background:#2F45FF"></i><i style="background:#B9BBB6"></i>
+      </div>
+      <p class="swcap">Amplificador #0D0D0D · Feedback #FF4F1A · Monitor #2F45FF · Gaffer #B9BBB6</p>
+      <div class="volume">
+        <span style="font-variation-settings:'wdth' 50">ruido</span>
+        <span style="font-variation-settings:'wdth' 90">ruido</span>
+        <span style="font-variation-settings:'wdth' 150">RUIDO</span>
+      </div>
+      <p class="swcap">Lavado (estrecho) → Honey → Natural (ancho): el ancho dice qué tan intenso es el perfil.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA B · LADO B -->
+<section class="route r-ladob" id="ruta-ladob">
+  <div class="wrap rgrid">
+    <div class="rtext">
+      <p class="rlab">Ruta B · la más coleccionable</p>
+      <h3 class="rname">LADO B</h3>
+      <p class="rpron">/ LAH-doh BEH / · the B-side</p>
+      <p class="rclaim">The other side of Colombia, pressed in small runs.</p>
+      <dl class="rdl">
+        <dt>Idea central</dt>
+        <dd>Una disquera que en vez de discos saca café. Cada lote es un lanzamiento con número de catálogo (LB-001, LB-002…), tiraje limitado y numerado a mano. Las notas de cata van como lista de canciones, la historia de la finca como notas del disco y la suscripción es el «record club». El lado B es el tema que nadie esperaba: la Colombia que no sale en la postal.</dd>
+        <dt>Tono</dt>
+        <dd>Seco, de coleccionista, con datos exactos y un poco de ironía, como una disquera independiente que sabe lo que tiene. «Side A: what you expected. Side B: this.»</dd>
+        <dt>Territorio visual</dt>
+        <dd><b>Tipografía: Archivo</b> (Omnibus-Type, Buenos Aires), un grotesco con eje de ancho. Su nombre significa «archivo», que es justo lo que es un catálogo de discos. Va expandida en los números de catálogo y condensada en la lista de canciones. <b>Paleta de vinilo:</b> negro de disco, blanco frío de test pressing (no crema) y un vinilo de color distinto por lanzamiento, sacado del proceso del café: rojo cereza para el Natural, ámbar translúcido para el Honey y azul hielo para el Lavado.</dd>
+        <dt>Por qué funcionaría allá</dt>
+        <dd>El modelo de lotes limitados y suscripción ya existe en el specialty australiano, y le da al público una razón para volver cada mes sin descuentos. Encaja con tiendas de discos y con la cultura de coleccionar. También se puede crecer a otros orígenes sin cambiar de marca.</dd>
+      </dl>
+    </div>
+    <div class="rvis">
+      <div class="sleeve" aria-hidden="true">
+        <div class="disc"><div class="label"><b>LB-001</b><span>33⅓ · 250 g</span></div></div>
+        <div class="sleeve-face">
+          <span class="cat">LB—001</span>
+          <ol class="tracks">
+            <li><span>A1 Red fruit</span><span>0:30</span></li>
+            <li><span>A2 Panela*</span><span>2:00</span></li>
+            <li><span>B1 Long finish</span><span>4:00</span></li>
+          </ol>
+          <span class="press">Nº 027 / 300</span>
+        </div>
+      </div>
+      <div class="sw4">
+        <i style="background:#111"></i><i style="background:#F3F4F1"></i><i style="background:#D7263D"></i><i style="background:#F2A007"></i><i style="background:#9AD5E6"></i>
+      </div>
+      <p class="swcap">Vinilo #111111 · Test press #F3F4F1 · Natural #D7263D · Honey #F2A007 · Lavado #9AD5E6</p>
+      <p class="swcap">*Las notas de cata son de ejemplo: se escriben solo con la ficha de catación real del lote.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA C · −5 -->
+<section class="route r-menos" id="ruta-menos5">
+  <div class="wrap rgrid">
+    <div class="rtext">
+      <p class="rlab">Ruta C · la de viaje y electrónica</p>
+      <h3 class="rname">−5</h3>
+      <p class="rpron">MENOS CINCO / MINUS FIVE</p>
+      <p class="rclaim">Picked at UTC−5. Poured at UTC+11.</p>
+      <dl class="rdl">
+        <dt>Idea central</dt>
+        <dd>Colombia está en UTC−5 y Melbourne y Sídney en UTC+11 en verano: 16 horas de diferencia. La marca cuenta ese viaje. Cada bolsa lleva la hora y la fecha de una grabación de campo hecha en la finca (gallos, beneficiadero, lluvia, radio) y un QR a la versión remezclada por un productor de electrónica. Te tomas el café y oyes de dónde viene, al otro lado del día.</dd>
+        <dt>Tono</dt>
+        <dd>Nocturno, de viajero y medio desvelado. Frases cortas como una pantalla de llegadas. «Jet-lagged on purpose.»</dd>
+        <dt>Territorio visual</dt>
+        <dd><b>Tipografía: Doto</b>, una fuente de puntos como la pantalla de una caja de ritmos o un tablero de aeropuerto, para horas, lotes y BPM. Para lectura, <b>Instrument Sans</b>. <b>Paleta del reloj:</b> índigo de las 4:58 a. m. en la finca, naranja de lámpara de sodio, verde fósforo de pantalla y blanco de llegadas. Nada de mapas con avioncito.</dd>
+        <dt>Por qué funcionaría allá</dt>
+        <dd>Australia tiene un público grande de viajeros y gente con visa de trabajo, y una escena electrónica muy activa. El sonido de la finca le da a la historia de origen una forma nueva, nada folclórica, y da contenido continuo: una grabación y un remix por lote.</dd>
+      </dl>
+    </div>
+    <div class="rvis">
+      <div class="board" aria-hidden="true">
+        <div class="brow"><span class="dot">04:58</span><span>UTC−5</span></div>
+        <div class="brow big"><span class="dot">−5</span></div>
+        <div class="brow"><span>FIELD REC · LOT 01</span><span class="dot">120</span></div>
+        <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="brow"><span>ARRIVES</span><span class="dot">+11</span></div>
+      </div>
+      <div class="sw4">
+        <i style="background:#141A3C"></i><i style="background:#FF8B2B"></i><i style="background:#B6FF3B"></i><i style="background:#F5F6FA"></i>
+      </div>
+      <p class="swcap">04:58 índigo #141A3C · Sodio #FF8B2B · Fósforo #B6FF3B · Llegadas #F5F6FA</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== RECOMENDACIÓN ===== -->
+<section class="chap" id="recomendacion">
+  <div class="wrap">
+    <p class="lab">Nuestra recomendación</p>
+    <h2 class="h2">RUIDO como marca.<br>Los lanzamientos de LADO B como sistema.</h2>
+    <p class="lead">Ruido es la más juvenil y la que pone el arte al frente, que es lo que pidieron. A la marca le sumamos el sistema de ediciones numeradas de Lado B, que le da ritmo a la suscripción. −5 queda como una idea de contenido para una edición, por ejemplo la grabación de la finca remezclada.</p>
+    <div class="reco">
+      <div class="pick"><span>Recomendada</span><b>RUIDO</b><p>Más juvenil, más compartible y con más arte. Riesgo: está cerca del nombre «Sonido!», un café colombiano de Fitzroy. Se resuelve con la búsqueda de marca y un sistema visual que no se le parezca.</p></div>
+      <div><span>Sistema</span><b>LADO B</b><p>El sistema más sólido para crecer y para la suscripción. Riesgo: si se vuelve marca sola, puede leerse nostálgica, de vinilo y de coleccionista.</p></div>
+      <div><span>Contenido</span><b>−5</b><p>La historia de origen más propia. Riesgo: un número es difícil de buscar y de registrar como marca.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ===== NOMBRES ===== -->
+<section class="chap light" id="nombres">
+  <div class="wrap">
+    <p class="lab">09 · Banco de nombres</p>
+    <h2 class="h2">Nombres cortos, en español,<br>que un australiano pueda decir.</h2>
+    <p class="lead">El criterio: dos o tres sílabas, en español sin tilde difícil (la marca es colombiana, que se note en el idioma y no en el dibujo), que se pueda decir en un bar ruidoso y que funcione como cuenta de Instagram. «Búsqueda web» quiere decir que buscamos el nombre con «coffee» y no apareció ninguna marca de café en Australia. Eso <b>no</b> reemplaza la búsqueda de marca en IP Australia ni la del dominio y las redes, que vienen antes de enamorarse de uno.</p>
+    <div class="names">
+      <div class="nm top"><b>RUIDO</b><span>roo-EE-doh · «noise»</span><p>Rock, electrónica y arte en una palabra. Ojo: en Fitzroy existe <i>Sonido!</i>, café de dueños colombianos. No es el mismo nombre, pero hay que cuidar que no se confundan.</p><em>Búsqueda web: sin marca de café igual</em></div>
+      <div class="nm top"><b>LADO B</b><span>LAH-doh BEH · the B-side</span><p>Disquera, coleccionismo, la Colombia que no se ve. Funciona como sistema de lanzamientos.</p><em>Búsqueda web: sin marca de café igual</em></div>
+      <div class="nm top"><b>−5</b><span>menos cinco · minus five</span><p>El huso horario de Colombia. Habla de viaje sin mostrar un avión. Difícil de buscar en Google: hay que escribirlo siempre igual («Minus Five»).</p><em>Búsqueda web: existe «Minus», sin relación</em></div>
+      <div class="nm"><b>PARCE</b><span>PAR-seh · «mate», en Colombia</span><p>La palabra colombiana para lo que en Australia es «mate». Juvenil y cálido. El riesgo es que lo vuelva marca de comunidad latina y no de escena.</p><em>Búsqueda web: sin marca de café en AU</em></div>
+      <div class="nm"><b>DESVELO</b><span>des-VEH-lo · «staying up»</span><p>La noche larga, el viaje y el after. Bonito en español, pero más difícil de decir allá.</p><em>Búsqueda web: sin marca igual</em></div>
+      <div class="nm"><b>ÑAPA</b><span>NYAH-pah · «the little extra»</span><p>Lo que te regalan de más al comprar. Tiene una idea de servicio, el extra de cada bolsa (una obra, un remix), pero la Ñ complica los dominios.</p><em>Sin buscar todavía</em></div>
+      <div class="nm"><b>TRASNOCHO</b><span>tras-NO-cho · «all-nighter»</span><p>Colombiano puro, de fiesta y de cosecha antes del amanecer. Largo para una bolsa.</p><em>Sin buscar todavía</em></div>
+      <div class="nm"><b>ECO</b><span>EH-ko · «echo»</span><p>Corto y sonoro, pero demasiado genérico: lo usan cientos de marcas «eco».</p><em>Descartable por genérico</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLAN ===== -->
+<section class="chap" id="plan">
+  <div class="wrap">
+    <p class="lab">10 · Plan de marketing inicial</p>
+    <h2 class="h2">Entrar por la escena,<br>no por el supermercado.</h2>
+
+    <div class="pos">
+      <p class="poslab">Posicionamiento (borrador)</p>
+      <p class="posq">Para gente joven de ciudad en Australia que se toma el café en serio pero no la pose del café, [MARCA] es café de especialidad de la finca de Doña Lú en Risaralda, Colombia, que llega como sale un disco o una obra: en tandas limitadas, con artistas y con la historia contada sin postal.</p>
+    </div>
+
+    <h3 class="h3">Públicos</h3>
+    <div class="aud">
+      <div><b>1 · La escena</b><p>De 22 a 38 años, barrios creativos (Fitzroy, Collingwood y Brunswick en Melbourne; Newtown, Marrickville y Redfern en Sídney; Fortitude Valley y West End en Brisbane). Van a conciertos, compran discos y preparan café en casa. Es el núcleo.</p></div>
+      <div><b>2 · Los que viajan</b><p>Estudiantes y personas con visa de trabajo, muchas de ellas latinas (ver Café colombiano allá). Trabajan en hostelería, muchas en cafés: son embajadoras naturales y, más adelante, la puerta a cafés que compren al por mayor.</p></div>
+      <div><b>3 · Socios de cultura</b><p>Tiendas de discos, galerías pequeñas, venues, radios comunitarias, colectivos de fiesta. No compran mucho café, pero le dan a la marca dónde estar y de qué hablar.</p></div>
+      <div><b>4 · Cafés (fase 2)</b><p>Cafés independientes que quieran un origen invitado o una edición. Solo cuando haya suministro estable y precio mayorista cerrado.</p></div>
+    </div>
+
+    <h3 class="h3">Lanzamiento en cuatro tiempos</h3>
+    <div class="phases">
+      <div class="ph" style="border-color:#FFB020"><span class="phn" style="color:#FFB020">00</span><b>Ahora: la maleta de diciembre</b><ul><li>Juank y Kathe vuelven con bolsas de Doña Lú. Sirven como prueba antes de tener marca: precio, qué proceso gusta más y quién compra.</li><li>Idea: llamarla <b>Edición 000 · preview</b>, con un sticker sencillo de la marca tentativa encima de la bolsa. Así la primera venta ya cuenta la historia de la marca nueva.</li><li>La etiqueta en inglés es obligatoria para vender, con el nombre y la dirección de Juank en Australia. En la aduana se declaran como mercancía para vender, no como uso personal.</li><li>Anotar a quién se le vende y qué opina: es la primera lista de espera.</li></ul></div>
+      <div class="ph"><span class="phn">01</span><b>Antes (8 a 10 semanas)</b><ul><li>Elegir ruta y nombre, buscar la marca en IP Australia y registrarla, y asegurar dominio y redes.</li><li>Identidad completa: logo, sistema de bolsa y etiqueta con lo que exige la norma australiana, sitio con tienda y suscripción.</li><li>Primer artista o productor invitado y primera edición.</li><li>Redes con contenido desde antes de vender: la finca, el equipo, el viaje, la obra en proceso. Lista de espera.</li></ul></div>
+      <div class="ph"><span class="phn">02</span><b>Salida (2 semanas)</b><ul><li>Edición 001 limitada y numerada, solo en venta online y en un evento.</li><li>Evento de lanzamiento con la escena: sesión de DJ o banda en una tienda de discos o galería, cata y obra a la vista.</li><li>Pop-up en un mercado de fin de semana con degustación.</li><li>Prensa de nicho: medios de café y de música locales (ver Referentes y Cultura).</li></ul></div>
+      <div class="ph"><span class="phn">03</span><b>Ritmo (meses 2 a 6)</b><ul><li>Una edición cada 6 a 8 semanas, cada una con su artista y su contenido.</li><li>Suscripción «club» con beneficio real: primero en recibir, obra firmada o entrada a eventos.</li><li>Colaboraciones con un venue, una radio comunitaria o un colectivo por edición.</li><li>Pauta en Meta e Instagram solo para empujar lo que ya funciona orgánico, con presupuesto por definir.</li></ul></div>
+    </div>
+
+    <h3 class="h3">Canales</h3>
+    <table class="tbl">
+      <thead><tr><th>Canal</th><th>Para qué</th><th>Cuándo</th></tr></thead>
+      <tbody>
+        <tr><td>Tienda online propia + suscripción</td><td>Margen completo, datos de clientes, ediciones limitadas</td><td>Desde el día 1</td></tr>
+        <tr><td>Instagram (y TikTok para los videos de finca y de proceso)</td><td>Mostrar la obra, el viaje y la escena. Instagram es la red con mayor alcance publicitario después de YouTube y Facebook (ver Redes)</td><td>Desde la preventa</td></tr>
+        <tr><td>Eventos y pop-ups (discos, galerías, mercados)</td><td>Probar el café, conocer a la gente y generar contenido</td><td>Lanzamiento y cada edición</td></tr>
+        <tr><td>Radio comunitaria y colectivos</td><td>Credibilidad en la escena, con patrocinio de programa o sesiones</td><td>Meses 2 a 6</td></tr>
+        <tr><td>Tiendas de nicho (discos, diseño, deli)</td><td>Presencia física sin competir en góndola</td><td>Meses 3 a 6</td></tr>
+        <tr><td>Cafés al por mayor</td><td>Volumen</td><td>Fase 2, con suministro estable</td></tr>
+        <tr><td>Supermercado</td><td>—</td><td>No: ahí se compite por precio y vive el cliché</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="h3">Cómo sabremos si va bien (primeros 6 meses)</h3>
+    <p class="lead small">Metas por definir con David cuando haya presupuesto y suministro: ventas por edición (¿se agota?), suscriptores activos, recompra a 60 días, seguidores que vienen de colaboraciones y número de socios de cultura activos. No ponemos cifras todavía porque dependen del volumen de café disponible y de la inversión.</p>
+  </div>
+</section>
+
+<!-- ===== PREGUNTAS ===== -->
+<section class="chap light" id="preguntas">
+  <div class="wrap">
+    <p class="lab">11 · Para decidir entre los tres</p>
+    <h2 class="h2">Lo que necesitamos saber para seguir.</h2>
+    <ol class="qs">
+      <li><div><b>El acuerdo con Doña Lú.</b>Precio 2027 por volumen, exclusividad en Australia, kilos por mes y por proceso, y uso de su nombre y sus fotos. ¿Quién lo redacta y cuándo se firma?</div></li>
+      <li><div><b>Empaque.</b>¿Doña Lú empaca en la bolsa de la marca nueva, impresa en Colombia, o se manda en bolsa neutra y se etiqueta en Australia? Cambia el costo, el control de calidad y lo que exige la etiqueta.</div></li>
+      <li><div><b>Nombre.</b>¿Les gusta Ruido, Lado B, −5 u otro del banco, o ya tienen uno en mente? Antes del logo se busca en IP Australia, en dominios y en redes.</div></li>
+      <li><div><b>Ciudad de lanzamiento.</b>¿En qué ciudad viven Juank y Kathe? Melbourne tiene la escena de specialty más fuerte. Brisbane tiene precios de entrada más bajos y BIGSOUND.</div></li>
+      <li><div><b>Roles.</b>¿Qué hace cada uno? Por ejemplo: David marca y marketing desde Colombia, Juank ventas y operación en Australia, Kathe… Si alguno hace arte o música, la edición 001 puede ser suya.</div></li>
+      <li><div><b>Presupuesto.</b>¿Cuánto hay para la identidad, la primera tanda, el sitio y el lanzamiento? Con eso ponemos metas y cifras al plan.</div></li>
+      <li><div><b>Figura legal.</b>¿La visa de Juank le permite tener negocio propio? ¿Quién saca el ABN y el nombre comercial? De eso depende la dirección del proveedor en la etiqueta.</div></li>
+      <li><div><b>¿Cuánto se ve Doña Lú?</b>Proponemos que vaya solo en el reverso, como aliada de origen. ¿Prefieren co-branding en el frente?</div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== FUENTES ===== -->
+<section class="chap" id="fuentes">
+  <div class="wrap">
+    <p class="lab">Fuentes</p>
+    <h2 class="h2" style="font-size:32px">Todo lo citado, consultado el 12 dic 2026.</h2>
+    <p class="lead small">Los precios de tienda se tomaron de los catálogos públicos de cada tostador ese día y pueden cambiar. No usamos datos que no pudimos verificar: el «95 % independientes», las audiencias por emisora ni los coffee partners de los festivales.</p>
+    <ul class="fuentes">
+      <li><a href="https://www.ibisworld.com/au/market-size/cafes-coffee-shops/">IBISWorld · Cafes &amp; Coffee Shops</a></li>
+      <li><a href="https://money.cnn.com/2008/07/29/news/companies/starbucks_australia/index.htm">CNN Money · Starbucks Australia 2008</a></li>
+      <li><a href="https://www.cnbc.com/2018/07/20/starbucks-australia-coffee-failure.html">CNBC · Starbucks Australia</a></li>
+      <li><a href="https://www.thenewdaily.com.au/themoneyedition/consumer/2026/11/24/cheaper-beans-dearer-coffee-why-flat-white-prices-keep-rising">The New Daily · precio del flat white</a></li>
+      <li><a href="https://www.commbank.com.au/articles/newsroom/2026/01/why-coffee-is-still-getting-more-expensive.html">CommBank · precio del café 2026</a></li>
+      <li><a href="https://theconversation.com/who-invented-the-flat-white-italian-sugar-farmers-from-regional-queensland-likely-played-a-big-role-224747">The Conversation · origen del flat white</a></li>
+      <li><a href="https://www.indexbox.io/blog/green-coffee-australia-market-overview-2024-11/">IndexBox · café verde en Australia</a></li>
+      <li><a href="https://www.abs.gov.au/census/find-census-data/quickstats/2021/8205_AUS">ABS · nacidos en Colombia, censo 2021</a></li>
+      <li><a href="https://monitor.icef.com/2024/09/market-snapshot-international-student-recruitment-in-colombia/">ICEF Monitor · estudiantes colombianos</a></li>
+      <li><a href="https://www.beanscenemag.com.au/cofinets-colombian-confidence">BeanScene · Cofinet</a></li>
+      <li><a href="https://forbes.co/empresas/juan-valdez-anuncia-que-llegara-a-australia-y-nueva-zelanda">Forbes Colombia · Juan Valdez en Australia</a></li>
+      <li><a href="https://www.broadsheet.com.au/melbourne/cafes/arepa-days">Broadsheet · Arepa Days</a></li>
+      <li><a href="https://melbournecoffeemerchants.com.au/origin/colombia/">Melbourne Coffee Merchants · Colombia</a></li>
+      <li><a href="https://deathbeforedecaf.com.au">Death Before Decaf</a></li>
+      <li><a href="https://singleo.com.au/pages/about-us">Single O</a></li>
+      <li><a href="https://stali.com.au/pages/about">ST. ALi</a></li>
+      <li><a href="https://griffithsbros.com.au/blogs/post/the-three-thousands-x-griffiths-bros">Griffiths Bros × The Three Thousands</a></li>
+      <li><a href="https://coffeehero.com.au/blogs/news/coffee-subscription-australia-guide-fresh-beans-delivered">Coffee Hero · suscripciones</a></li>
+      <li><a href="https://www.agriculture.gov.au/biosecurity-trade/import/goods/plant-products/importing-plant-products-for-human-consumption">DAFF · productos vegetales para consumo</a></li>
+      <li><a href="https://www.agriculture.gov.au/import/goods/food/inspection-compliance/inspection-scheme">DAFF · Imported Food Inspection Scheme</a></li>
+      <li><a href="https://www.abf.gov.au/importing-exporting-and-manufacturing/tariff-classification/current-tariff/schedule-3/section-ii/chapter-9">ABF · arancel, capítulo 9</a></li>
+      <li><a href="https://www.ato.gov.au/law/view/document?DocID=GII%2FGSTIIFL1%2FNAT%2FATO%2F00001">ATO · Detailed Food List (GST)</a></li>
+      <li><a href="https://www.foodstandards.gov.au/sites/default/files/2023-11/food%20label%20poster%20(1).pdf">FSANZ · etiqueta de alimentos</a></li>
+      <li><a href="https://www.accc.gov.au/business/advertising-and-promotions/country-of-origin-food-labelling">ACCC · país de origen</a></li>
+      <li><a href="https://www.accc.gov.au/system/files/greenwashing-guidelines.pdf">ACCC · guía de afirmaciones ambientales</a></li>
+      <li><a href="https://www.asic.gov.au/for-business-and-companies/business-names/register-a-business-name">ASIC · nombre comercial</a></li>
+      <li><a href="https://www.ipaustralia.gov.au/trade-marks/timeframes-and-fees">IP Australia · tarifas de marca</a></li>
+      <li><a href="https://datareportal.com/reports/digital-2026-australia">DataReportal · Digital 2026 Australia</a></li>
+      <li><a href="https://www.cbaa.org.au/News/cbaa-comms/2026/05/17/uncovering-community-radios-vital-role-in-the-aust">CBAA · radio comunitaria</a></li>
+      <li><a href="https://www.beanscenemag.com.au/milklab-collaborates-with-tones-and-i-to-launch-coffee-shop-sets">BeanScene · Milklab × Tones and I</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Documento privado de los socios · No compartir · Hecho por <a href="https://werock.space" target="_blank" rel="noopener">werock.space</a></div>
+</footer>
+<script>
+// marca la sección activa en el menú fijo
+const links=[...document.querySelectorAll('.nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
+links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)io.observe(s)});
+// los enlaces externos abren en otra pestaña
+document.querySelectorAll('.fuentes a').forEach(a=>{a.target='_blank';a.rel='noopener'});
+</script>
+</body>
+</html>
