@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Doña Lú · Empaque por variedades · Lo que queda · Ronda 2</title>
+<link rel="preload" href="img/r2/hero.webp" as="image" media="(min-width:700px)">
+<style>
+@font-face{font-family:'Saira Stencil One';src:url(fonts/saira-stencil-one.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Bitter;src:url(fonts/bitter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Bitter;src:url(fonts/bitter-italic.woff2) format('woff2');font-weight:100 900;font-style:italic;font-display:swap}
+:root{--kraft:#EBDFC8;--olp:#323A1F;--ol:#4A5230;--tos:#5B3A23;--ink:#1B1915;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--olp);color:var(--kraft);font:400 17px/1.55 Archivo,Arial,sans-serif;font-stretch:92%;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+.wrap{width:100%;max-width:1440px;margin:0 auto;padding:0 var(--pad)}
+.k{font:700 12px/1.2 Archivo;font-stretch:90%;letter-spacing:.18em;text-transform:uppercase;opacity:.8}
+h1,h2,.st{font-family:'Saira Stencil One',Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+[data-z]{cursor:zoom-in}
+figure{margin:0}figcaption{font-size:13px;letter-spacing:.04em;opacity:.75;margin-top:10px}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad);background:linear-gradient(180deg,rgba(28,33,17,.85),rgba(28,33,17,0));font:700 12px Archivo;letter-spacing:.16em;text-transform:uppercase}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1}.nav ul{display:flex;gap:22px;list-style:none;padding:0}
+@media (max-width:760px){.nav ul{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--olp)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-txt{position:relative;z-index:2;padding:0 var(--pad) clamp(24px,5vh,56px)}
+.hero h1{font-size:clamp(54px,7.4vw,112px);line-height:.86}
+.hero p:not(.k){font:italic 500 clamp(18px,1.6vw,23px)/1.35 Bitter,serif;margin-top:14px;max-width:22ch}
+.hero .top{position:absolute;z-index:2;top:clamp(64px,10vh,110px);left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;gap:20px}
+@media (max-width:700px){.hero{justify-content:flex-start}.hero-txt{padding-top:96px}.hero .top{display:none}}
+/* intro */
+.intro{padding:clamp(80px,12vw,160px) 0;background:var(--kraft) url(img/kraft-fibra.webp);background-size:900px;color:var(--ink)}
+.intro .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.intro h2{font-size:clamp(36px,5vw,72px);line-height:.95;color:var(--tos)}
+.intro p.lead{font:400 clamp(19px,1.7vw,24px)/1.45 Bitter,serif;margin-bottom:18px}
+.cambios{list-style:none;padding:0;margin-top:26px;border-top:1px solid rgba(27,25,21,.2)}
+.cambios li{display:grid;grid-template-columns:44px 1fr;padding:14px 0;border-bottom:1px solid rgba(27,25,21,.2);font-size:16px}
+.cambios b{font-family:'Saira Stencil One';font-weight:400;color:var(--tos);font-size:20px}
+.lineup{margin-top:clamp(48px,7vw,96px)}
+@media (max-width:860px){.intro .grid{grid-template-columns:1fr}}
+/* proceso */
+.proc{background:var(--pc);padding-bottom:clamp(64px,9vw,130px);position:relative}
+.proc::before{content:"";position:absolute;inset:0;background:url(img/tinta-poro.webp);background-size:700px;opacity:.5;pointer-events:none}
+.proc>*{position:relative}
+.proc-hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.proc-hero img{width:100%;height:100svh;object-fit:cover}
+.proc-tag{position:absolute;left:var(--pad);top:clamp(70px,11vh,120px)}
+.proc-tag .no{font:400 22px 'Saira Stencil One';opacity:.8}
+.proc-tag h2{font-size:clamp(64px,8vw,124px);line-height:.85}
+.proc-tag .note{font:italic 500 clamp(18px,1.8vw,26px) Bitter,serif;margin-top:8px}
+.proc-body{display:grid;grid-template-columns:minmax(260px,.75fr) 1.6fr;gap:clamp(28px,5vw,80px);align-items:start;margin-top:clamp(48px,6vw,90px)}
+.proc-txt .lead{font:500 clamp(22px,2.1vw,30px)/1.3 Bitter,serif;margin:14px 0 16px}
+.proc-txt dl{margin-top:26px;border-top:1px solid rgba(235,223,200,.3)}
+.proc-txt dl div{padding:12px 0;border-bottom:1px solid rgba(235,223,200,.3);display:grid;grid-template-columns:74px 1fr;gap:10px;font-size:15px}
+.proc-txt dt{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px;padding-top:3px;opacity:.8}
+.proc-txt dd i{display:inline-block;width:12px;height:12px;border:1px solid var(--kraft);margin-right:8px;vertical-align:-1px}
+.d-lam img,.d-band img,.d-fue img,.plano img{border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.d-row{display:grid;grid-template-columns:1fr 300px;gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,56px);align-items:end}
+.d-fue img{max-height:820px;width:auto;margin:0 auto}
+.plano{margin-top:clamp(40px,5vw,72px)}
+@media (max-width:860px){.proc-body,.d-row{grid-template-columns:1fr}.d-fue img{max-height:none;width:44%}.proc-hero{min-height:0}.proc-hero img{height:auto;aspect-ratio:1.16;object-fit:cover;object-position:100% 50%}.proc-tag{position:relative;left:auto;top:auto;padding:24px var(--pad) 0}.proc-hero{flex-direction:column-reverse;align-items:stretch}}
+/* lámina */
+.lam{background:var(--kraft) url(img/kraft-fibra.webp);background-size:900px;color:var(--ink);padding:clamp(80px,10vw,150px) 0}
+.lam h2,.ab h2,.esc h2,.mat h2,.tam h2,.sis h2{font-size:clamp(38px,5vw,76px);line-height:.95;margin:10px 0 18px}
+.lam .lead,.ab .lead,.mat .lead,.tam .lead{font:400 clamp(18px,1.5vw,22px)/1.5 Bitter,serif;max-width:60ch}
+.lam .img{margin-top:clamp(36px,5vw,70px)}
+.lam .ref{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;font-size:14px}
+.lam .ref b{display:block;font-family:'Saira Stencil One';font-weight:400;font-size:18px;color:var(--tos)}
+@media (max-width:700px){.lam .ref{grid-template-columns:1fr}}
+/* antes / después */
+.ab{padding:clamp(80px,10vw,150px) 0;background:#262C17}
+.cmp{position:relative;margin-top:36px;overflow:hidden;border-radius:3px;touch-action:pan-y;user-select:none;--p:50%;cursor:ew-resize}
+.cmp img{width:100%}
+.cmp .a{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .a img{height:100%;object-fit:cover}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--kraft);transform:translateX(-1px)}
+.cmp .bar::after{content:"◂ ▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--kraft);color:var(--olp);font:700 14px Archivo;padding:10px 12px;border-radius:40px;white-space:nowrap}
+.cmp .lb{position:absolute;top:14px;font:700 12px Archivo;letter-spacing:.16em;text-transform:uppercase;background:rgba(27,25,21,.7);padding:6px 10px;border-radius:2px}
+.cmp .l1{left:14px}.cmp .l2{right:14px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ab .legend{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px;font-size:15px}
+@media (max-width:700px){.ab .legend{grid-template-columns:1fr}}
+/* escena */
+.esc{position:relative;background:#1A1F10}
+.esc img{width:100%;max-height:100svh;object-fit:cover}
+.esc .cap{position:absolute;right:var(--pad);top:clamp(40px,8vw,100px);max-width:380px;text-align:right}
+.esc .cap p{font:italic 500 clamp(17px,1.5vw,21px)/1.4 Bitter,serif}
+@media (max-width:700px){.esc .cap{position:static;text-align:left;padding:28px var(--pad) 40px;max-width:none}}
+/* materiales */
+.mat{background:var(--kraft) url(img/kraft-fibra.webp);background-size:900px;color:var(--ink);padding:clamp(80px,10vw,150px) 0}
+.mat .g{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(20px,3vw,40px);margin-top:40px}
+.mat .g img{border-radius:3px}
+.mat ul{padding-left:18px;margin-top:14px;font-size:15.5px}.mat li{margin-bottom:6px}
+@media (max-width:860px){.mat .g{grid-template-columns:1fr}}
+/* tamaños */
+.tam{background:#E4D8BF;color:var(--ink);padding:clamp(70px,9vw,130px) 0 0}
+.tam img{margin-top:24px}
+/* sistema */
+.sis{padding:clamp(70px,9vw,130px) 0}
+.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:28px}
+.sw div{font-size:13px;line-height:1.45}
+.sw i{display:block;height:88px;border-radius:2px;margin-bottom:10px;border:1px solid rgba(235,223,200,.2);position:relative;overflow:hidden}
+.sw i::after{content:"";position:absolute;inset:0;background:url(img/tinta-poro.webp);background-size:300px;opacity:.7}
+.sw b{display:block;font-size:14px}
+.sw code{font:inherit;opacity:.85}
+@media (max-width:900px){.sw{grid-template-columns:repeat(3,1fr)}}@media (max-width:520px){.sw{grid-template-columns:repeat(2,1fr)}}
+.sis .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px);margin-top:48px;font-size:15px}
+.sis h3{font:700 12px Archivo;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px;opacity:.85}
+.sis ul{padding-left:18px}.sis li{margin-bottom:6px}
+@media (max-width:860px){.sis .cols{grid-template-columns:1fr}}
+footer{border-top:1px solid rgba(235,223,200,.2);padding:28px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* visor */
+.lb-v{position:fixed;inset:0;z-index:50;background:rgba(14,16,9,.96);display:none;touch-action:none}
+.lb-v.on{display:block}
+.lb-v img{position:absolute;left:50%;top:50%;max-width:none;transform-origin:0 0;will-change:transform;cursor:grab;user-select:none;-webkit-user-drag:none}
+.lb-v img.drag{cursor:grabbing}
+.lb-ui{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px var(--pad);font-size:13px;background:linear-gradient(0deg,rgba(14,16,9,.9),rgba(14,16,9,0))}
+.lb-ui .btns{display:flex;gap:6px}
+.lb-v button{background:rgba(235,223,200,.12);color:var(--kraft);border:1px solid rgba(235,223,200,.25);border-radius:40px;min-width:42px;height:42px;font:600 16px Archivo;cursor:pointer;padding:0 12px}
+.lb-v button:hover{background:rgba(235,223,200,.24)}
+.lb-x{position:absolute;top:14px;right:14px;z-index:2}
+.lb-hint{opacity:.7}
+@media (max-width:600px){.lb-hint{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="#top">Doña Lú · Lo que queda</a><ul><li><a href="#lavado">Lavado</a></li><li><a href="#honey">Honey</a></li><li><a href="#natural">Natural</a></li><li><a href="#lamina">Ilustración</a></li><li><a href="#antes">Antes / después</a></li><li><a href="#sistema">Sistema</a></li></ul></nav>
+
+<header class="hero" id="top">
+  <picture><source media="(max-width:700px)" srcset="img/r2/hero-movil.webp"><img src="img/r2/hero.webp" width="2880" height="1620" alt="Las tres bolsas Danubio: Lavado, Honey y Natural" fetchpriority="high"></picture>
+  <div class="top k"><span>Propuesta de empaque · Ronda 2</span><span>Finca El Danubio · Arabia, Risaralda</span></div>
+  <div class="hero-txt"><p class="k">Doña Lú · Danubio · Castillo</p><h1>Lo que<br>queda</h1><p>Tres procesos, una sola bolsa. Cada uno se reconoce por lo que queda de la cereza.</p></div>
+</header>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div><p class="k">El concepto</p><h2>Una lámina botánica para cada proceso</h2></div>
+    <div><p class="lead">La bolsa enseña lo que pasa con la cereza antes de secarse. En el Lavado se va todo menos el grano; en el Honey se queda la miel; en el Natural se queda la cereza entera.</p>
+    <p>Misma marca, mismo formato y misma estructura. Cambian el color de la banda, el número y la figura.</p>
+    <ul class="cambios"><li><b>1</b><span>Colores más sobrios: tintas de tierra sobre kraft, en la familia de la paleta aprobada.</span></li><li><b>2</b><span>Montañas en niebla y fibra kraft de vuelta, sutiles.</span></li><li><b>3</b><span>Ilustración en grabado botánico, más grande y protagonista.</span></li><li><b>4</b><span>Bolsa de papel creíble: sello dentado, pliegues, fuelle y sombra.</span></li></ul></div>
+  </div>
+  <figure class="lineup"><img src="img/r2/lineup.webp" width="3200" height="2000" alt="Lavado, Honey y Natural sobre kraft" loading="lazy" decoding="async" data-z data-cap="Las tres variedades · 500 g"></figure>
+</div></section>
+
+<section class="proc" id="lavado" style="--pc:#385064">
+  <div class="proc-hero"><img src="img/r2/proc-lavado.webp" width="3200" height="2000" alt="Bolsa Danubio Lavado, frente y reverso" loading="lazy" decoding="async" data-z data-cap="Danubio Lavado · frente con fuelle y reverso">
+    <div class="proc-tag"><span class="no">Nº 1</span><h2>LAVADO</h2><p class="note">Limpio y brillante en taza.</p></div></div>
+  <div class="wrap proc-body">
+    <div class="proc-txt"><p class="k">Proceso Nº 1 · Pizarra de agua</p><p class="lead">Se despulpa y se lava antes de secar. Es la taza más clara de la casa.</p><p>El agua se lleva la pulpa y la miel. Queda el grano en pergamino, limpio.</p>
+      <dl><div><dt>Color</dt><dd><i style="background:#385064"></i>Pizarra de agua · #385064</dd></div><div><dt>Figura</dt><dd>Fig. 1 · Se seca solo el grano en pergamino</dd></div><div><dt>Granos</dt><dd>●○○ · lo que queda de la cereza</dd></div></dl></div>
+    <figure class="d-lam"><img src="img/r2/det-lavado-lamina.webp" width="2400" height="1994" alt="Detalle de la ilustración Fig. 1, Lavado" loading="lazy" decoding="async" data-z data-cap="Detalle de la ilustración Fig. 1, Lavado"><figcaption>Lámina del frente · grabado de línea, trama y punteado</figcaption></figure>
+  </div>
+  <div class="wrap d-row">
+    <figure class="d-band"><img src="img/r2/det-lavado-banda.webp" width="2400" height="1200" alt="Detalle de la banda Lavado: tinta sobre kraft" loading="lazy" decoding="async" data-z data-cap="Detalle de la banda Lavado: tinta sobre kraft"><figcaption>Banda de proceso · tinta plana que deja ver la fibra</figcaption></figure>
+    <figure class="d-fue"><img src="img/r2/det-lavado-fuelle.webp" width="1100" height="3163" alt="Fuelle Lavado" loading="lazy" decoding="async" data-z data-cap="Fuelle Lavado"><figcaption>Fuelle</figcaption></figure>
+  </div>
+  <div class="wrap"><figure class="plano"><img src="img/r2/plano-lavado.webp" width="3200" height="2200" alt="Artes planos Lavado: frente, reverso y fuelle" loading="lazy" decoding="async" data-z data-cap="Artes planos Lavado: frente, reverso y fuelle"><figcaption>Artes planos · frente 13 × 23 cm · reverso · fuelle 8 cm · <a href="bolsa-lavado-frente.svg">SVG frente</a> · <a href="bolsa-lavado-reverso.svg">reverso</a> · <a href="bolsa-lavado-fuelle.svg">fuelle</a></figcaption></figure></div>
+</section>
+<section class="proc" id="honey" style="--pc:#755321">
+  <div class="proc-hero"><img src="img/r2/proc-honey.webp" width="3200" height="2000" alt="Bolsa Danubio Honey, frente y reverso" loading="lazy" decoding="async" data-z data-cap="Danubio Honey · frente con fuelle y reverso">
+    <div class="proc-tag"><span class="no">Nº 2</span><h2>HONEY</h2><p class="note">Dulce, con cuerpo.</p></div></div>
+  <div class="wrap proc-body">
+    <div class="proc-txt"><p class="k">Proceso Nº 2 · Miel tostada</p><p class="lead">Se seca con parte de la miel del grano. Por eso llega dulce y con cuerpo.</p><p>La miel se queda pegada al pergamino mientras seca: brillante, ámbar, translúcida.</p>
+      <dl><div><dt>Color</dt><dd><i style="background:#755321"></i>Miel tostada · #755321</dd></div><div><dt>Figura</dt><dd>Fig. 2 · Se seca con la miel pegada al grano</dd></div><div><dt>Granos</dt><dd>●●○ · lo que queda de la cereza</dd></div></dl></div>
+    <figure class="d-lam"><img src="img/r2/det-honey-lamina.webp" width="2400" height="1994" alt="Detalle de la ilustración Fig. 2, Honey" loading="lazy" decoding="async" data-z data-cap="Detalle de la ilustración Fig. 2, Honey"><figcaption>Lámina del frente · grabado de línea, trama y punteado</figcaption></figure>
+  </div>
+  <div class="wrap d-row">
+    <figure class="d-band"><img src="img/r2/det-honey-banda.webp" width="2400" height="1200" alt="Detalle de la banda Honey: tinta sobre kraft" loading="lazy" decoding="async" data-z data-cap="Detalle de la banda Honey: tinta sobre kraft"><figcaption>Banda de proceso · tinta plana que deja ver la fibra</figcaption></figure>
+    <figure class="d-fue"><img src="img/r2/det-honey-fuelle.webp" width="1100" height="3163" alt="Fuelle Honey" loading="lazy" decoding="async" data-z data-cap="Fuelle Honey"><figcaption>Fuelle</figcaption></figure>
+  </div>
+  <div class="wrap"><figure class="plano"><img src="img/r2/plano-honey.webp" width="3200" height="2200" alt="Artes planos Honey: frente, reverso y fuelle" loading="lazy" decoding="async" data-z data-cap="Artes planos Honey: frente, reverso y fuelle"><figcaption>Artes planos · frente 13 × 23 cm · reverso · fuelle 8 cm · <a href="bolsa-honey-frente.svg">SVG frente</a> · <a href="bolsa-honey-reverso.svg">reverso</a> · <a href="bolsa-honey-fuelle.svg">fuelle</a></figcaption></figure></div>
+</section>
+<section class="proc" id="natural" style="--pc:#693734">
+  <div class="proc-hero"><img src="img/r2/proc-natural.webp" width="3200" height="2000" alt="Bolsa Danubio Natural, frente y reverso" loading="lazy" decoding="async" data-z data-cap="Danubio Natural · frente con fuelle y reverso">
+    <div class="proc-tag"><span class="no">Nº 3</span><h2>NATURAL</h2><p class="note">Frutal, complejo y profundo.</p></div></div>
+  <div class="wrap proc-body">
+    <div class="proc-txt"><p class="k">Proceso Nº 3 · Cereza seca</p><p class="lead">Se seca con la cereza entera, sin prisa. Frutal, complejo y profundo.</p><p>La cereza entera se seca al sol hasta arrugarse como una uva pasa. Adentro, los dos granos.</p>
+      <dl><div><dt>Color</dt><dd><i style="background:#693734"></i>Cereza seca · #693734</dd></div><div><dt>Figura</dt><dd>Fig. 3 · Se seca la cereza entera</dd></div><div><dt>Granos</dt><dd>●●● · lo que queda de la cereza</dd></div></dl></div>
+    <figure class="d-lam"><img src="img/r2/det-natural-lamina.webp" width="2400" height="1994" alt="Detalle de la ilustración Fig. 3, Natural" loading="lazy" decoding="async" data-z data-cap="Detalle de la ilustración Fig. 3, Natural"><figcaption>Lámina del frente · grabado de línea, trama y punteado</figcaption></figure>
+  </div>
+  <div class="wrap d-row">
+    <figure class="d-band"><img src="img/r2/det-natural-banda.webp" width="2400" height="1200" alt="Detalle de la banda Natural: tinta sobre kraft" loading="lazy" decoding="async" data-z data-cap="Detalle de la banda Natural: tinta sobre kraft"><figcaption>Banda de proceso · tinta plana que deja ver la fibra</figcaption></figure>
+    <figure class="d-fue"><img src="img/r2/det-natural-fuelle.webp" width="1100" height="3163" alt="Fuelle Natural" loading="lazy" decoding="async" data-z data-cap="Fuelle Natural"><figcaption>Fuelle</figcaption></figure>
+  </div>
+  <div class="wrap"><figure class="plano"><img src="img/r2/plano-natural.webp" width="3200" height="2200" alt="Artes planos Natural: frente, reverso y fuelle" loading="lazy" decoding="async" data-z data-cap="Artes planos Natural: frente, reverso y fuelle"><figcaption>Artes planos · frente 13 × 23 cm · reverso · fuelle 8 cm · <a href="bolsa-natural-frente.svg">SVG frente</a> · <a href="bolsa-natural-reverso.svg">reverso</a> · <a href="bolsa-natural-fuelle.svg">fuelle</a></figcaption></figure></div>
+</section>
+
+<section class="lam" id="lamina"><div class="wrap">
+  <p class="k">La ilustración</p><h2>Grabado botánico, como en un tratado del siglo XIX</h2>
+  <p class="lead">Línea fina de buril, trama que sigue la forma y punteado para la sombra. Anatomía real: la cereza ovalada con su corona en la punta, dos granos enfrentados por la cara plana con la ranura en S, y sus capas: piel, pulpa, mucílago, pergamino, película plateada y almendra.</p>
+  <div class="img"><img src="img/r2/lamina.webp" width="4800" height="2460" alt="Lámina de las tres figuras: Lavado, Honey y Natural" loading="lazy" decoding="async" data-z data-cap="Fig. 1, 2 y 3 · corte y vista exterior"></div>
+  <div class="ref"><p><b>Fig. 1 · Lavado</b>Grano en pergamino. El agua se lleva la pulpa y la miel.</p><p><b>Fig. 2 · Honey</b>Pergamino cubierto de mucílago ámbar, pegajoso y brillante.</p><p><b>Fig. 3 · Natural</b>Cereza seca, oscura y arrugada; el corte muestra los dos granos.</p></div>
+</div></section>
+
+<section class="ab" id="antes"><div class="wrap">
+  <p class="k">Antes / después</p><h2>De la bolsa de hoy a “Lo que queda”</h2>
+  <p class="lead">Mismo encuadre. Arrastra para comparar.</p>
+  <div class="cmp" id="cmp"><img src="img/r2/despues.webp" width="2416" height="1064" alt="Propuesta: tres bolsas por proceso" loading="lazy" decoding="async"><div class="a"><img src="img/r2/antes.webp" width="2416" height="1064" alt="Bolsas actuales" loading="lazy" decoding="async"></div><div class="bar"></div><span class="lb l1">Hoy</span><span class="lb l2">Propuesta</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después"></div>
+  <div class="legend"><p><b>Hoy.</b> Las tres bolsas comparten frente; el proceso se lee solo en una etiqueta pequeña.</p><p><b>Propuesta.</b> El proceso se lee a dos metros: banda de color, nombre en stencil, número en el fuelle y una figura distinta para cada uno.</p></div>
+</div></section>
+
+<section class="esc"><img src="img/r2/escena.webp" width="1840" height="1227" alt="Las tres bolsas junto a una mano recogiendo cerezas de café" loading="lazy" decoding="async" data-z data-cap="En la finca">
+  <div class="cap"><p class="k">En la finca</p><p>Del palo a la bolsa: la figura cuenta lo que la mano ya sabe.</p></div></section>
+
+<section class="mat"><div class="wrap">
+  <p class="k">Materiales</p><h2>Papel, tinta y niebla</h2>
+  <p class="lead">La tinta es plana y deja ver la fibra del kraft, como cuando se imprime de verdad. Las montañas de la bolsa anterior vuelven en niebla, muy suaves, detrás de la figura y en el fuelle.</p>
+  <div class="g"><img src="img/r2/det-textura.webp" width="1800" height="1248" alt="Macro: la tinta de la banda sobre la fibra kraft" loading="lazy" decoding="async" data-z data-cap="Macro: la tinta de la banda sobre la fibra kraft"><div><img src="img/r2/det-honey-marca.webp" width="2400" height="1089" alt="Detalle del encabezado con el wordmark sobre kraft" loading="lazy" decoding="async" data-z data-cap="Detalle del encabezado con el wordmark sobre kraft"><ul><li>Kraft natural, fondo plano, sello dentado y válvula (a confirmar con proveedor).</li><li>Banda y fuelle en tinta directa; figura en CMYK.</li><li>La fibra que se ve en pantalla es simulación: en imprenta la da el papel.</li></ul></div></div>
+</div></section>
+
+<section class="tam"><div class="wrap"><p class="k">Formatos</p><h2>Un solo sistema, tres pesos</h2><p class="lead">250 g, 500 g y 2,5 kg con la misma estructura. Medidas aproximadas, a confirmar con el proveedor.</p></div>
+  <img src="img/r2/tamanos.webp" width="3200" height="2200" alt="Bolsa Honey en 250 g, 500 g y 2,5 kg" loading="lazy" decoding="async" data-z data-cap="Bolsa Honey en 250 g, 500 g y 2,5 kg"></section>
+
+<section class="sis" id="sistema"><div class="wrap">
+  <p class="k">Sistema</p><h2>Color y producción</h2>
+  <div class="sw"><div><i style="background:#385064"></i><b>Pizarra de agua</b>Banda Lavado<br><code>#385064</code><br><code>oklch(42.0% 0.045 244)</code><br>CMYK 44 · 20 · 0 · 61<br>Kraft calado 6.37:1</div><div><i style="background:#755321"></i><b>Miel tostada</b>Banda Honey<br><code>#755321</code><br><code>oklch(46.9% 0.080 74)</code><br>CMYK 0 · 29 · 72 · 54<br>Kraft calado 5.28:1</div><div><i style="background:#693734"></i><b>Cereza seca</b>Banda Natural<br><code>#693734</code><br><code>oklch(39.9% 0.072 24)</code><br>CMYK 0 · 48 · 50 · 59<br>Kraft calado 7.25:1</div><div><i style="background:#323A1F"></i><b>Oliva profundo</b>Fuelle, común a las tres<br><code>#323A1F</code><br><code>oklch(33.3% 0.045 122)</code><br>CMYK 14 · 0 · 47 · 77<br>Kraft calado 9.04:1</div><div><i style="background:#5B3A23"></i><b>Café tostado</b>Wordmark y textos sobre kraft<br><code>#5B3A23</code><br><code>oklch(38.2% 0.059 55)</code><br>CMYK 0 · 36 · 62 · 64<br>Kraft calado 7.68:1</div><div><i style="background:#EBDFC8"></i><b>Kraft crema</b>Papel y textos calados<br><code>#EBDFC8</code><br><code>oklch(90.7% 0.033 84)</code><br>CMYK 0 · 5 · 15 · 8</div></div>
+  <div class="cols">
+    <div><h3>Color</h3><ul><li>Croma bajado al rango de la paleta: entre oliva (0,053) y barro (0,115).</li><li>Luminosidad pareja, L 40–47 %: ninguno grita más que otro.</li><li>Texto kraft calado sobre las tres bandas por encima de 4,5:1.</li><li><a href="comparacion-color-r2.png">Ver comparación de color</a></li></ul></div>
+    <div><h3>Tipografía y marca</h3><ul><li>Wordmark e isotipo Doña Lú sin cambios.</li><li>Saira Stencil One para proceso y número; Archivo para datos; Bitter para notas.</li><li>Rojo cereza solo en la fruta. Dorado solo en materiales físicos.</li></ul></div>
+    <div><h3>Para imprenta</h3><ul><li>Medidas del troquel, válvula, código de barras y registro: a confirmar.</li><li>Prueba de color sobre el kraft real antes de aprobar.</li><li>Rama en alta resolución pendiente (la actual es de 636 px).</li></ul></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>Doña Lú · Café que se honra · Empaque por variedades · Ronda 2 · Diciembre 2026</span><span>We Rock · <a href="https://werock.space">werock.space</a></span></div></footer>
+
+<div class="lb-v" id="lb" role="dialog" aria-modal="true" aria-label="Visor de imagen"><img alt=""><button class="lb-x" data-a="x" aria-label="Cerrar">✕</button>
+  <div class="lb-ui"><span class="lb-cap"></span><span class="lb-hint">Rueda o pellizco para ampliar · arrastra para mover · ← → · Esc</span><div class="btns"><button data-a="p" aria-label="Anterior">←</button><button data-a="-" aria-label="Alejar">−</button><button data-a="0" aria-label="Ajustar">1:1</button><button data-a="+" aria-label="Acercar">+</button><button data-a="n" aria-label="Siguiente">→</button></div></div></div>
+
+<script>
+(()=>{
+// comparador
+const cmp=document.getElementById('cmp'),rng=cmp.querySelector('input');
+rng.addEventListener('input',()=>cmp.style.setProperty('--p',rng.value+'%'));
+// visor con zoom
+const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('.lb-cap');
+const list=[...document.querySelectorAll('[data-z]')];
+let i=0,s=1,fit=1,x=0,y=0;const pts=new Map();let pinch=null,last=null,moved=false;
+const apply=()=>{im.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'};
+const center=()=>{const w=im.naturalWidth,h=im.naturalHeight;fit=Math.min(innerWidth*.94/w,(innerHeight-90)/h,1);s=fit;x=innerWidth/2-w*s/2;y=(innerHeight-60)/2-h*s/2;im.style.left='0';im.style.top='0';apply()};
+const clamp=v=>Math.min(Math.max(v,fit),Math.max(4,fit*6));
+const zoomAt=(ns,cx,cy)=>{ns=clamp(ns);x=cx-(cx-x)*ns/s;y=cy-(cy-y)*ns/s;s=ns;if(s===fit)center();else apply()};
+const open=n=>{i=(n+list.length)%list.length;const t=list[i];im.onload=center;im.src=t.currentSrc||t.src;im.alt=t.alt;cap.textContent=t.dataset.cap||t.alt;lb.classList.add('on');document.body.style.overflow='hidden';if(im.complete&&im.naturalWidth)center()};
+const close=()=>{lb.classList.remove('on');document.body.style.overflow='';im.removeAttribute('src')};
+list.forEach((t,n)=>t.addEventListener('click',()=>open(n)));
+lb.addEventListener('click',e=>{const a=e.target.closest('button')?.dataset.a;if(a==='x')close();else if(a==='n')open(i+1);else if(a==='p')open(i-1);else if(a==='+')zoomAt(s*1.5,innerWidth/2,innerHeight/2);else if(a==='-')zoomAt(s/1.5,innerWidth/2,innerHeight/2);else if(a==='0'){if(Math.abs(s-1)<.01)center();else zoomAt(1,innerWidth/2,innerHeight/2)}else if(e.target===lb&&!moved)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')open(i+1);else if(e.key==='ArrowLeft')open(i-1);else if(e.key==='+'||e.key==='=')zoomAt(s*1.5,innerWidth/2,innerHeight/2);else if(e.key==='-')zoomAt(s/1.5,innerWidth/2,innerHeight/2);else if(e.key==='0')center()});
+lb.addEventListener('wheel',e=>{e.preventDefault();zoomAt(s*Math.exp(-e.deltaY*.0015),e.clientX,e.clientY)},{passive:false});
+im.addEventListener('dblclick',e=>{s>fit*1.05?center():zoomAt(Math.max(1,fit*2.5),e.clientX,e.clientY)});
+im.addEventListener('pointerdown',e=>{im.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);moved=false;im.classList.add('drag');if(pts.size===2){const [a,b]=[...pts.values()];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1]),s}}last=[e.clientX,e.clientY];e.preventDefault()});
+im.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2&&pinch){const [a,b]=[...pts.values()];zoomAt(pinch.s*Math.hypot(a[0]-b[0],a[1]-b[1])/pinch.d,(a[0]+b[0])/2,(a[1]+b[1])/2);moved=true}else if(pts.size===1){const dx=e.clientX-last[0],dy=e.clientY-last[1];if(Math.abs(dx)+Math.abs(dy)>2)moved=true;x+=dx;y+=dy;apply();last=[e.clientX,e.clientY]}});
+let tap=0;const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null;if(pts.size===1)last=[...pts.values()][0];if(!pts.size){im.classList.remove('drag');if(!moved&&e.pointerType==='touch'){const now=Date.now();if(now-tap<300){s>fit*1.05?center():zoomAt(Math.max(1,fit*2.5),e.clientX,e.clientY);tap=0}else tap=now}else if(s<=fit*1.01&&moved){const dx=x-(innerWidth/2-im.naturalWidth*s/2);if(dx<-80)open(i+1);else if(dx>80)open(i-1);else center()}}};
+im.addEventListener('pointerup',up);im.addEventListener('pointercancel',up);
+addEventListener('resize',()=>{if(lb.classList.contains('on'))center()});
+})();
+</script>
+</body>
+</html>
