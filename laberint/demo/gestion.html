@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laberint · Panel de gestión (demo We Rock)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body class="app">
+<div class="demo-bar"><b>Demo de We Rock para Laberint</b><span class="sep">·</span><span class="hide-m">Panel de gestión · datos ilustrativos</span><span class="sep hide-m">·</span><a href="../">Volver a la propuesta</a></div>
+<header class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html"><i></i>LABERINT<small>Panel de gestión</small></a>
+  <nav class="menu"><a href="index.html">Sitio público</a><a href="flex.html">Flex</a><a href="noteboard.html">Note Board</a><a href="gestion.html" class="on hl">Panel</a></nav>
+  <div class="nav-cta"><span class="pill ok">● Todo en línea</span><button class="burger" aria-label="Menú"><span></span></button></div>
+</div></header>
+
+<main>
+<aside class="side">
+  <div class="me"><i>LB</i><div><b>Gerencia Laberint</b><span>Lunes 14 de diciembre · semana 50</span></div></div>
+  <button class="on" data-t="hoy"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>Hoy</button>
+  <button data-t="flota"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8"/></svg>Reservas y flota</button>
+  <button data-t="pedidos"><svg viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg>Pedidos y marketplaces</button>
+  <button data-t="lic"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3 8-7 9-4-1-7-4-7-9V7z"/></svg>Licencias</button>
+  <button data-t="crm"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>CRM · HalconBot</button>
+  <button data-t="admin"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 12h8M8 8h8M8 16h5"/></svg>Administración</button>
+  <button data-t="strat"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg>Control de estrategias</button>
+  <div class="ft">Panel de referencia · We Rock</div>
+</aside>
+
+<div class="app-main">
+  <!-- HOY -->
+  <div class="tabpane on" id="t-hoy">
+    <div class="app-hd"><div><h1>Buenos días. Así va Laberint hoy.</h1><p>Alquiler, ventas globales y licencias en una sola vista. Actualizado hace 4 minutos.</p></div><a class="btn sm" href="#" onclick="return false">Descargar informe semanal</a></div>
+    <div class="kpis"><div class="kpi"><span>Reservas del mes</span><b>42</b><em>+18 % vs. noviembre</em></div><div class="kpi"><span>Pedidos en marketplaces</span><b>63</b><em>US$56.700 · 3 países</em></div><div class="kpi"><span>Licencias activas</span><b>1.240</b><em>97 % de renovación</em></div><div class="kpi"><span>Ventas nacidas de un alquiler</span><b>6</b><em>$84 M este mes</em></div></div>
+    <div class="g2">
+      <div class="pnl"><h3>Ingresos por motor · últimas 12 semanas <span>millones COP</span></h3><div class="bars"><i style="--h:40%;--i:1" data-l="S39"></i><i style="--h:48%;--i:2" data-l="S40"></i><i style="--h:44%;--i:3" data-l="S41"></i><i style="--h:58%;--i:4" data-l="S42"></i><i style="--h:62%;--i:5" data-l="S43"></i><i style="--h:55%;--i:6" data-l="S44"></i><i class="ac2" style="--h:70%;--i:7" data-l="S45"></i><i class="ac2" style="--h:74%;--i:8" data-l="S46"></i><i class="ac2" style="--h:68%;--i:9" data-l="S47"></i><i class="ac2" style="--h:82%;--i:10" data-l="S48"></i><i class="ac2" style="--h:88%;--i:11" data-l="S49"></i><i class="ac" style="--h:100%;--i:12" data-l="S50"></i></div><div class="stack"><i style="width:46%;background:var(--ac)"></i><i style="width:34%;background:#8FA7FF"></i><i style="width:20%;background:#C9D4FF"></i></div><div class="leg"><span><i style="background:var(--ac)"></i>Alquiler Flex 46 %</span><span><i style="background:#8FA7FF"></i>Note Board y marketplaces 34 %</span><span><i style="background:#C9D4FF"></i>Licencias 20 %</span></div></div>
+      <div class="pnl"><h3>Hoy · entregas y renovaciones</h3><div class="rowlist"><div><span>Hub 75" · Compensar · 8:00 a. m.</span><b class="pill ok">Instalado</b></div><div><span>Note Board ×2 · U. de La Sabana</span><b class="pill w">En ruta</b></div><div><span>Sala completa · Davivienda · 2:00 p. m.</span><b class="pill ac">Programada</b></div><div><span>Renovación licencia · Mazda · 12 equipos</span><b class="pill ok">Cobrada</b></div><div><span>Pedido Amazon US · 3 Note Board</span><b class="pill ac">Despachado FBA</b></div></div></div>
+    </div>
+    <div class="g3">
+      <div class="pnl"><h3>Alertas</h3><div class="rowlist"><div><span>3 licencias vencen esta semana</span><b class="pill w">Recordar</b></div><div><span>Hub 86" #04 en mantenimiento</span><b class="pill r">Fuera</b></div><div><span>Stock Amazon US: 11 unidades</span><b class="pill w">Reponer</b></div></div></div>
+      <div class="pnl"><h3>HalconBot · últimas 24 h</h3><div class="rowlist"><div><span>Conversaciones</span><b>148</b></div><div><span>Cotizaciones enviadas</span><b>37</b></div><div><span>Resueltas sin humano</span><b>74 %</b></div></div></div>
+      <div class="pnl"><h3>Aliados activos</h3><div class="rowlist"><div><span>Hotel Hilton Corferias</span><b>4 reservas</b></div><div><span>WeWork Calle 93</span><b>3 reservas</b></div><div><span>Productora BTL Nexo</span><b>2 reservas</b></div></div></div>
+    </div>
+  </div>
+
+  <!-- FLOTA -->
+  <div class="tabpane" id="t-flota">
+    <div class="app-hd"><div><h1>Reservas y flota</h1><p>Calendario de la semana, estado de cada equipo y entregas programadas.</p></div><a class="btn sm" href="flex.html" target="_blank">Nueva reserva</a></div>
+    <div class="kpis"><div class="kpi"><span>Equipos en flota</span><b>24</b><em>18 alquilados hoy</em></div><div class="kpi"><span>Ocupación del mes</span><b>71 %</b><em>meta 65 %</em></div><div class="kpi"><span>Entregas esta semana</span><b>19</b><em class="w">2 fuera de Bogotá</em></div><div class="kpi"><span>Ingreso Flex del mes</span><b>$38,4 M</b><em>+22 %</em></div></div>
+    <div class="g2">
+      <div class="pnl"><h3>Semana 50 · ocupación por día</h3><div class="cal"><div class="h">Lun</div><div class="h">Mar</div><div class="h">Mié</div><div class="h">Jue</div><div class="h">Vie</div><div class="h">Sáb</div><div class="h">Dom</div><div class="b">14<i></i></div><div class="b">15<i></i></div><div class="b">16<i style="right:40%"></i></div><div class="b2">17<i style="background:#fff"></i></div><div class="b">18<i style="right:20%"></i></div><div>19</div><div>20</div><div class="b">21<i style="right:60%"></i></div><div class="b">22<i style="right:30%"></i></div><div>23</div><div>24</div><div>25</div><div>26</div><div>27</div></div><p style="font-size:12px;color:var(--ink3);margin-top:10px">Jueves 17: 22 de 24 equipos fuera. Lanzamiento Davivienda + taller Compensar.</p></div>
+      <div class="pnl"><h3>Estado de la flota</h3><table class="tbl"><tr><th>Equipo</th><th>Unidades</th><th>Estado</th></tr><tr><td>Laberint Hub 75"</td><td class="num">8</td><td><span class="pill ok">6 fuera · 2 libres</span></td></tr><tr><td>Laberint Hub 86"</td><td class="num">3</td><td><span class="pill r">1 en mantenimiento</span></td></tr><tr><td>Note Board</td><td class="num">6</td><td><span class="pill ok">5 fuera · 1 libre</span></td></tr><tr><td>Classmeet</td><td class="num">5</td><td><span class="pill ok">4 fuera · 1 libre</span></td></tr><tr><td>ClickScreen</td><td class="num">2</td><td><span class="pill ac">2 libres</span></td></tr></table></div>
+    </div>
+    <div class="pnl"><h3>Próximas entregas</h3><table class="tbl"><tr><th>Cliente</th><th>Equipo</th><th>Fecha</th><th>Técnico</th><th>Estado</th><th style="text-align:right">Valor</th></tr><tr><td>Compensar<span class="sub">Taller de liderazgo · 40 personas</span></td><td>Hub 75" + Note Board</td><td>Jue 17 · 7:00</td><td>Andrés R.</td><td><span class="pill ac">Programada</span></td><td class="num">$1.150.000</td></tr><tr><td>Davivienda<span class="sub">Lanzamiento · auditorio</span></td><td>Sala completa</td><td>Jue 17 · 13:00</td><td>Camilo P.</td><td><span class="pill ac">Programada</span></td><td class="num">$1.350.000</td></tr><tr><td>Universidad de La Sabana<span class="sub">Semana de innovación</span></td><td>Note Board ×2</td><td>Lun 14 · 9:00</td><td>Andrés R.</td><td><span class="pill w">En ruta</span></td><td class="num">$900.000</td></tr><tr><td>Mazda Colombia<span class="sub">Comité regional · 5 días</span></td><td>Hub 86"</td><td>Lun 21 · 8:00</td><td>Por asignar</td><td><span class="pill">Pagada</span></td><td class="num">$3.900.000</td></tr></table></div>
+  </div>
+
+  <!-- PEDIDOS -->
+  <div class="tabpane" id="t-pedidos">
+    <div class="app-hd"><div><h1>Pedidos y marketplaces</h1><p>Amazon, Mercado Libre y tienda propia en una sola bandeja. Stock y despachos sincronizados.</p></div></div>
+    <div class="kpis"><div class="kpi"><span>Pedidos del mes</span><b>63</b><em>+31 % vs. noviembre</em></div><div class="kpi"><span>Ventas Note Board</span><b>US$56.700</b><em>Estados Unidos, México, Colombia</em></div><div class="kpi"><span>Ticket promedio</span><b>US$899</b><em>licencia incluida</em></div><div class="kpi"><span>Stock Amazon US</span><b>11</b><em class="w">reponer 30 esta semana</em></div></div>
+    <div class="g2">
+      <div class="pnl"><h3>Pedidos recientes</h3><table class="tbl"><tr><th>Pedido</th><th>Canal</th><th>País</th><th>Estado</th><th style="text-align:right">Valor</th></tr><tr><td>#NB-2311<span class="sub">3 × Note Board</span></td><td>Amazon</td><td>Estados Unidos</td><td><span class="pill ac">Despachado FBA</span></td><td class="num">US$2.697</td></tr><tr><td>#NB-2310<span class="sub">1 × Note Board + 2 años</span></td><td>Tienda propia</td><td>Colombia</td><td><span class="pill ok">Entregado</span></td><td class="num">$4.860.000</td></tr><tr><td>#NB-2309<span class="sub">2 × Note Board</span></td><td>Mercado Libre</td><td>México</td><td><span class="pill w">En aduana</span></td><td class="num">US$1.798</td></tr><tr><td>#NB-2308<span class="sub">1 × Note Board</span></td><td>Amazon</td><td>Estados Unidos</td><td><span class="pill ok">Entregado · reseña 5★</span></td><td class="num">US$899</td></tr><tr><td>#NB-2307<span class="sub">5 × Note Board · universidad</span></td><td>Tienda propia</td><td>Colombia</td><td><span class="pill ok">Entregado</span></td><td class="num">$18.950.000</td></tr></table></div>
+      <div class="pnl"><h3>Ventas por canal <span>este mes</span></h3><div class="rowlist"><div><span>Amazon US</span><b>38 pedidos</b></div><div><span>Tienda propia</span><b>14 pedidos</b></div><div><span>Mercado Libre MX y CO</span><b>11 pedidos</b></div></div><h3 style="margin-top:18px">Reseñas</h3><div class="rowlist"><div><span>Promedio Amazon</span><b>4,8 ★ · 128</b></div><div><span>Respuestas pendientes</span><b class="pill w">2</b></div></div></div>
+    </div>
+  </div>
+
+  <!-- LICENCIAS -->
+  <div class="tabpane" id="t-lic">
+    <div class="app-hd"><div><h1>Licencias de software</h1><p>Quién tiene Laberint Cloud activo, cuándo vence y el cobro automático de la renovación.</p></div></div>
+    <div class="kpis"><div class="kpi"><span>Licencias activas</span><b>1.240</b><em>+86 este mes</em></div><div class="kpi"><span>Ingreso recurrente anual</span><b>$744 M</b><em>licencias × fee anual</em></div><div class="kpi"><span>Tasa de renovación</span><b>97 %</b><em>cobro automático</em></div><div class="kpi"><span>Vencen en 30 días</span><b>41</b><em class="w">recordatorios enviados</em></div></div>
+    <div class="g2">
+      <div class="pnl"><h3>Renovaciones próximas</h3><table class="tbl"><tr><th>Cliente</th><th>Equipos</th><th>Vence</th><th>Cobro</th><th style="text-align:right">Valor anual</th></tr><tr><td>Mazda Colombia</td><td class="num">12</td><td>14 dic 2026</td><td><span class="pill ok">Cobrada</span></td><td class="num">$7.200.000</td></tr><tr><td>Compensar</td><td class="num">8</td><td>20 dic 2026</td><td><span class="pill ac">Automático</span></td><td class="num">$4.800.000</td></tr><tr><td>Universidad de La Sabana</td><td class="num">15</td><td>9 ene 2027</td><td><span class="pill ac">Automático</span></td><td class="num">$9.000.000</td></tr><tr><td>Davivienda</td><td class="num">22</td><td>2 feb 2027</td><td><span class="pill w">Confirmar orden</span></td><td class="num">$13.200.000</td></tr><tr><td>Clientes Amazon US (lote)</td><td class="num">64</td><td>dic 2026</td><td><span class="pill ac">Automático</span></td><td class="num">US$9.536</td></tr></table></div>
+      <div class="pnl"><h3>Cartera instalada sin licencia <span>oportunidad</span></h3><p style="font-size:13.5px;color:var(--ink2);margin-bottom:12px">Equipos vendidos antes del modelo de licencia que pueden activar Laberint Cloud.</p><div class="rowlist"><div><span>Hubs instalados 2022 a 2025</span><b>310</b></div><div><span>Con campaña de activación enviada</span><b>184</b></div><div><span>Activados este mes</span><b class="pill ok">27</b></div></div><div style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:6px"><span>Meta trimestre: 120 activaciones</span><b>58 %</b></div><div class="meter"><i style="--w:58%"></i></div></div></div>
+    </div>
+  </div>
+
+  <!-- CRM -->
+  <div class="tabpane" id="t-crm">
+    <div class="app-hd"><div><h1>CRM · HalconBot</h1><p>Cada cotización, cada QR escaneado y cada aliado, por etapa. HalconBot cotiza y agenda; el equipo cierra.</p></div></div>
+    <div class="kpis"><div class="kpi"><span>Oportunidades abiertas</span><b>87</b><em>$412 M en pipeline</em></div><div class="kpi"><span>Nuevas esta semana</span><b>29</b><em>19 por HalconBot</em></div><div class="kpi"><span>Contactos por QR Note Board</span><b>214</b><em>este mes</em></div><div class="kpi"><span>Tasa de cierre</span><b>23 %</b><em>+4 pts</em></div></div>
+    <div class="pnl" style="margin-bottom:14px"><h3>Pipeline</h3><div class="pipe">
+      <div><h4>Nuevo <span>31</span></h4><div class="c"><b>Bancolombia · sala de junta</b><span>HalconBot · hace 12 min</span></div><div class="c"><b>Colegio Nueva Granada</b><span>QR Note Board · taller</span></div><div class="c"><b>Hotel W Bogotá</b><span>Aliado · 3 salas</span></div></div>
+      <div><h4>Cotizado <span>24</span></h4><div class="c"><b>Nutresa · 2 Hubs 75"</b><span>$49,8 M · PDF enviado</span></div><div class="c"><b>Ecopetrol · auditorio</b><span>$118 M · visita agendada</span></div></div>
+      <div><h4>Demo / alquiler <span>14</span></h4><div class="c"><b>Sura · Note Board 1 semana</b><span>Flex · abono a compra</span></div><div class="c"><b>EAFIT · Classmeet</b><span>Flex · 3 días</span></div></div>
+      <div><h4>Negociación <span>11</span></h4><div class="c"><b>Grupo Éxito · 6 salas</b><span>$186 M · licencia 3 años</span></div></div>
+      <div><h4>Ganado <span>7</span></h4><div class="c"><b>Davivienda · 22 licencias</b><span>$13,2 M / año</span></div><div class="c"><b>Mazda · Hub 86"</b><span>Nació de un alquiler</span></div></div>
+    </div></div>
+    <div class="g2"><div class="pnl"><h3>Conversaciones HalconBot · hoy</h3><div class="rowlist"><div><span>"Necesito una pantalla para el jueves"</span><b class="pill ok">Cotizado · reserva Flex</b></div><div><span>"¿El Note Board sirve con Meet?"</span><b class="pill ok">Resuelto por IA</b></div><div><span>"Quiero precio para 4 aulas"</span><b class="pill w">Pasado a asesor</b></div><div><span>"Where do you ship?" (Amazon US)</span><b class="pill ok">Resuelto en inglés</b></div></div></div><div class="pnl"><h3>Origen de los contactos <span>este mes</span></h3><div class="rowlist"><div><span>Google Ads</span><b>96</b></div><div><span>QR del Note Board</span><b>214</b></div><div><span>LinkedIn</span><b>41</b></div><div><span>Aliados</span><b>18</b></div><div><span>Amazon y marketplaces</span><b>63</b></div></div></div></div>
+  </div>
+
+  <!-- ADMIN -->
+  <div class="tabpane" id="t-admin">
+    <div class="app-hd"><div><h1>Administración y facturación</h1><p>Facturas, comisiones de aliados, cartera y cierre mensual, conectados a la contabilidad.</p></div><a class="btn sm" href="#" onclick="return false">Cerrar noviembre</a></div>
+    <div class="kpis"><div class="kpi"><span>Facturado en diciembre</span><b>$212 M</b><em>a la fecha</em></div><div class="kpi"><span>Cartera por cobrar</span><b>$38 M</b><em class="w">$6 M vencida</em></div><div class="kpi"><span>Comisiones de aliados</span><b>$3,1 M</b><em>liquidación el 30</em></div><div class="kpi"><span>Margen bruto</span><b>41 %</b><em>+3 pts vs. nov.</em></div></div>
+    <div class="g2">
+      <div class="pnl"><h3>Facturas recientes</h3><table class="tbl"><tr><th>Factura</th><th>Cliente</th><th>Concepto</th><th>Estado</th><th style="text-align:right">Valor</th></tr><tr><td>FE-4821</td><td>Davivienda</td><td>22 licencias · anual</td><td><span class="pill ok">Pagada</span></td><td class="num">$13.200.000</td></tr><tr><td>FE-4820</td><td>Mazda Colombia</td><td>Hub 86" · 5 días Flex</td><td><span class="pill ac">Emitida</span></td><td class="num">$3.900.000</td></tr><tr><td>FE-4819</td><td>Compensar</td><td>Taller · Hub + Note Board</td><td><span class="pill w">Vence 20 dic</span></td><td class="num">$1.150.000</td></tr><tr><td>FE-4818</td><td>Universidad de La Sabana</td><td>5 Note Board + licencias</td><td><span class="pill ok">Pagada</span></td><td class="num">$18.950.000</td></tr></table></div>
+      <div class="pnl"><h3>Liquidación de aliados <span>diciembre</span></h3><div class="rowlist"><div><span>Hotel Hilton Corferias · 4 reservas</span><b>$460.000</b></div><div><span>WeWork Calle 93 · 3 reservas</span><b>$345.000</b></div><div><span>Productora BTL Nexo · 2 reservas</span><b>$270.000</b></div><div><span>Facilitadores embajadores · 6 ventas</span><b>$2.040.000</b></div></div></div>
+    </div>
+  </div>
+
+  <!-- ESTRATEGIAS -->
+  <div class="tabpane" id="t-strat">
+    <div class="app-hd"><div><h1>Control de estrategias</h1><p>Lo que We Rock y Laberint revisan cada semana: cada campaña, canal y aliado con su resultado real. Lo que rinde se repite; lo que no, se ajusta.</p></div><span class="pill ac">Comité: jueves 9:00</span></div>
+    <div class="kpis"><div class="kpi"><span>Inversión en pauta · dic.</span><b>$4,3 M</b><em>Google, LinkedIn, Amazon, Meta</em></div><div class="kpi"><span>Ventas atribuidas</span><b>$61 M</b><em>14× la pauta</em></div><div class="kpi"><span>Costo por cotización</span><b>$31.000</b><em>−18 % vs. nov.</em></div><div class="kpi"><span>Estrategias activas</span><b>7</b><em class="w">2 en ajuste</em></div></div>
+    <div class="pnl"><h3>Tablero semanal</h3><div class="strat">
+      <div class="hd"><span>Estrategia</span><span>Inversión</span><span>Resultado</span><span>Ventas</span><span>Estado</span></div>
+      <div><div><b>Google Ads · alquiler Flex</b><span>intención: "alquiler pantalla táctil Bogotá"</span></div><div>$1.500.000</div><div>48 cotizaciones</div><div>$18,2 M</div><span class="pill ok">Rinde</span></div>
+      <div><div><b>Amazon Ads · Note Board US</b><span>palabras: whiteboard camera, smart board</span></div><div>US$300</div><div>38 pedidos</div><div>US$34.100</div><span class="pill ok">Rinde</span></div>
+      <div><div><b>LinkedIn Ads · decisores</b><span>gerentes de TI y talento, +200 empleados</span></div><div>$1.200.000</div><div>14 cotizaciones</div><div>$6,4 M</div><span class="pill w">Ajustar</span></div>
+      <div><div><b>Meta Ads · reels de demo</b><span>remarketing a visitantes del sitio</span></div><div>$600.000</div><div>22 cotizaciones</div><div>$4,1 M</div><span class="pill ok">Rinde</span></div>
+      <div><div><b>Programa de aliados</b><span>hoteles, coworkings, productoras</span></div><div>Comisión 10 %</div><div>9 reservas</div><div>$8,9 M</div><span class="pill ok">5 activos</span></div>
+      <div><div><b>Embajadores Note Board</b><span>facilitadores con equipo en comodato</span></div><div>6 equipos</div><div>214 contactos QR</div><div>$12,6 M</div><span class="pill ok">Rinde</span></div>
+      <div><div><b>Activación de licencias · cartera instalada</b><span>correo + WhatsApp a 310 equipos</span></div><div>$0</div><div>27 activaciones</div><div>$16,2 M / año</div><span class="pill w">Acelerar</span></div>
+    </div></div>
+  </div>
+</div>
+</main>
+<script src="demo.js"></script>
+<script>
+document.querySelectorAll('.side button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.side button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.querySelectorAll('.tabpane').forEach(p=>p.classList.toggle('on',p.id==='t-'+b.dataset.t));window.scrollTo({top:0,behavior:'smooth'});}));
+</script>
+</body>
+</html>

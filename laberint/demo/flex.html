@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laberint Flex · Alquiler de salas por días (demo We Rock)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="demo-bar"><b>Demo de We Rock para Laberint</b><span class="sep">·</span><span class="hide-m">Vista de referencia, datos ilustrativos</span><span class="sep hide-m">·</span><a href="../">Volver a la propuesta</a></div>
+<header class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html"><i></i>LABERINT<small>Flex</small></a>
+  <nav class="menu"><a href="index.html#corporativo">Corporativo</a><a href="index.html#educacion">Educación</a><a href="flex.html" class="on hl">Alquiler Flex</a><a href="noteboard.html">Note Board</a><a href="index.html#aliados">Aliados</a><a href="gestion.html">Mi cuenta</a></nav>
+  <div class="nav-cta"><a class="btn sm" href="#catalogo">Reservar</a><button class="burger" aria-label="Menú"><span></span></button></div>
+</div></header>
+
+<main>
+<section class="hero" style="padding-bottom:30px"><div class="wrap split">
+  <div>
+    <span class="tag rv">Laberint Flex · alquiler</span>
+    <h1 class="h-xl rv" style="--d:1">La sala por días, <span class="grad">no por años.</span></h1>
+    <p class="lead rv" style="--d:2">Reserve el equipo, elija la fecha y reciba la sala instalada en Bogotá en 24 horas. Soporte en sitio incluido. Y si después decide comprar, lo que pagó en alquiler se abona.</p>
+    <div class="hero-ctas rv" style="--d:3"><a class="btn ac" href="#catalogo">Ver catálogo</a><a class="btn line" href="#como">Cómo funciona</a></div>
+    <div class="hero-meta rv" style="--d:4"><div><b>24 h</b>entrega instalada</div><div><b>1 día</b>mínimo de alquiler</div><div><b>100 %</b>abonable a la compra</div></div>
+  </div>
+  <div class="rv" style="--d:2"><div class="card" style="padding:26px">
+    <div class="tag">Reserva rápida</div>
+    <div class="f2"><div class="field"><span>Fecha</span><input type="date" value="2026-12-18"></div><div class="field"><span>Personas</span><select><option>4 a 6</option><option selected>8 a 12</option><option>14 a 20</option><option>Más de 20</option></select></div></div>
+    <div class="field"><span>¿Qué necesita?</span><div class="chips" id="quick"><button class="on">Pantalla táctil</button><button>Videoconferencia</button><button class="on">Note Board</button><button>Proyección inalámbrica</button></div></div>
+    <button class="btn ac full" data-open="hub75">Ver disponibilidad para el jueves 18</button>
+    <p style="font-size:12.5px;color:var(--ink3);margin-top:10px;text-align:center">Sin registro. Confirmación y técnico asignado en minutos.</p>
+  </div></div>
+</div></section>
+
+<section id="catalogo" style="padding-top:30px"><div class="wrap">
+  <div class="toolbar">
+    <div><span class="tag" style="margin-bottom:6px">Catálogo</span><h2 class="h-m">Elija el equipo y la modalidad</h2></div>
+    <div class="seg" id="mode"><button class="on" data-m="d">Por día</button><button data-m="w">Por semana</button><button data-m="l">Licencia anual</button></div>
+  </div>
+  <div class="chips" style="margin-bottom:22px"><button class="on">Todo</button><button>Pantallas táctiles</button><button>Videoconferencia</button><button>Note Board</button><button>Audio</button><button>Realidad virtual</button></div>
+  <div class="grid3" id="cat">
+    <div class="card prod rv" data-id="hub75" style="--d:1"><div class="vis"><span class="pill ac badge">Más reservado</span><div class="dev"></div></div><div class="in"><h3>Laberint Hub 75"</h3><div class="sp">Pantalla táctil 4K con cámara, 6 micrófonos y Teams, Zoom y Meet integrados. Salas de 8 a 16.</div><div class="pr"><div><div class="price" data-d="700000" data-w="2900000" data-l="1800000"></div><em>Incluye entrega, instalación y soporte</em></div><button class="btn sm" data-open="hub75">Reservar</button></div></div></div>
+    <div class="card prod rv" data-id="nb" style="--d:2"><div class="vis"><span class="pill ok badge">Nuevo</span><div class="dev w"></div></div><div class="in"><h3>Note Board</h3><div class="sp">Tablero que transmite a la pantalla y a los remotos, graba la sesión y comparte las notas por QR.</div><div class="pr"><div><div class="price" data-d="450000" data-w="1800000" data-l="600000"></div><em>Software Laberint Cloud incluido</em></div><button class="btn sm" data-open="nb">Reservar</button></div></div></div>
+    <div class="card prod rv" data-id="cm" style="--d:3"><div class="vis"><div class="dev bar"></div></div><div class="in"><h3>Classmeet</h3><div class="sp">Barra de videoconferencia 120° con audio y seguimiento de voz. Para salas y aulas de hasta 12.</div><div class="pr"><div><div class="price" data-d="380000" data-w="1500000" data-l="900000"></div><em>Compatible con cualquier pantalla</em></div><button class="btn sm" data-open="cm">Reservar</button></div></div></div>
+    <div class="card prod rv" data-id="hub86" style="--d:4"><div class="vis"><div class="dev" style="width:72%"></div></div><div class="in"><h3>Laberint Hub 86"</h3><div class="sp">La pantalla grande para auditorios y salas de junta. Hasta 40 personas, streaming incluido.</div><div class="pr"><div><div class="price" data-d="950000" data-w="3900000" data-l="2400000"></div><em>Incluye técnico en sitio el primer día</em></div><button class="btn sm" data-open="hub86">Reservar</button></div></div></div>
+    <div class="card prod rv" data-id="cs" style="--d:5"><div class="vis"><div class="dev cam"></div></div><div class="in"><h3>ClickScreen</h3><div class="sp">Proyección inalámbrica desde cualquier portátil o celular, sin cables ni instalación.</div><div class="pr"><div><div class="price" data-d="180000" data-w="700000" data-l="400000"></div><em>Hasta 4 dispositivos a la vez</em></div><button class="btn sm" data-open="cs">Reservar</button></div></div></div>
+    <div class="card prod rv" data-id="sala" style="--d:6"><div class="vis"><span class="pill badge">Paquete</span><div class="dev" style="width:52%;left:-8%;position:relative"></div><div class="dev w" style="width:30%;position:absolute;right:14%;top:30%"></div></div><div class="in"><h3>Sala completa</h3><div class="sp">Hub 75" + Note Board + Classmeet. Todo lo que necesita un taller, una junta o un lanzamiento.</div><div class="pr"><div><div class="price" data-d="1350000" data-w="5400000" data-l="3000000"></div><em>Ahorra 15 % frente a equipos sueltos</em></div><button class="btn sm" data-open="sala">Reservar</button></div></div></div>
+  </div>
+  <p id="modeNote" style="font-size:13px;color:var(--ink3);margin-top:14px">Tarifas por día antes de IVA. Entrega e instalación en Bogotá incluidas; fuera de Bogotá se cotiza el transporte.</p>
+  <div class="abono rv"><div class="n">100 %</div><p><b>Lo que pague en alquiler se abona a la compra.</b> Pruebe el equipo en sus reuniones reales y, si decide quedárselo, el alquiler ya pagado se descuenta del precio de venta.</p><a class="btn" href="index.html#corporativo">Cotizar la compra</a></div>
+</div></section>
+
+<section class="soft" id="como"><div class="wrap">
+  <span class="tag rv">Cómo funciona</span>
+  <h2 class="h-l rv" style="--d:1">Tres pasos y la sala <span class="grad">queda lista.</span></h2>
+  <div class="grid3 how" style="margin-top:30px">
+    <div class="card rv" style="--d:2"><h3>Reserve en línea</h3><p>Elija equipo, fecha y sala. Pague con tarjeta, PSE o a crédito empresarial. Confirmación inmediata con el técnico asignado.</p></div>
+    <div class="card rv" style="--d:3"><h3>Reciba la sala instalada</h3><p>El equipo de Laberint llega, instala, prueba con su plataforma y deja todo funcionando antes de la primera reunión.</p></div>
+    <div class="card rv" style="--d:4"><h3>Use, grabe, comparta</h3><p>Soporte en sitio o remoto durante el alquiler. Al terminar, recogemos. Y si lo quiere, se lo vendemos con el alquiler abonado.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="band rv"><div><h2>¿Es hotel, coworking o productora de eventos?</h2><p>Con el programa de aliados, alquila la sala equipada y gana comisión por cada reserva referida.</p></div><div><a class="btn w" href="index.html#aliados">Conocer el programa</a></div></div>
+</div></section>
+
+<footer><div class="wrap"><div class="credit" style="margin-top:0;padding-top:0;border:0"><span>Laberint Flex · demo de referencia preparada por We Rock · tarifas ilustrativas</span><a href="https://werock.space" target="_blank" rel="noopener">Hecho por We Rock</a></div></div></footer>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Reservar"><div class="box">
+  <button class="x" id="mx" aria-label="Cerrar">×</button>
+  <div class="form">
+    <div class="tag">Reserva Flex</div><h3 id="mTitle">Laberint Hub 75"</h3>
+    <div class="st"><i class="on"></i><i></i><i></i></div>
+    <div class="step" data-s="1">
+      <div class="f2"><div class="field"><span>Desde</span><input type="date" id="d1" value="2026-12-18"></div><div class="field"><span>Hasta</span><input type="date" id="d2" value="2026-12-18"></div></div>
+      <div class="field"><span>Dónde</span><input id="where" placeholder="Dirección o nombre de la sala" value="Calle 93 # 13-24, piso 6, sala Andes"></div>
+      <div class="field"><span>Personas</span><div class="seg"><button class="on">4 a 6</button><button>8 a 12</button><button>14 a 20</button><button>+20</button></div></div>
+    </div>
+    <div class="step" data-s="2" hidden>
+      <div class="field"><span>Complementos</span></div>
+      <div class="opt">
+        <label><input type="checkbox" class="add" data-p="120000" checked> Técnico en sitio toda la jornada <span>+$120.000</span></label>
+        <label><input type="checkbox" class="add" data-p="90000"> Grabación y notas en la nube (Note Board) <span>+$90.000</span></label>
+        <label><input type="checkbox" class="add" data-p="60000"> Entrega antes de las 7:00 a. m. <span>+$60.000</span></label>
+        <label><input type="checkbox" class="add" data-p="0" checked> Abono a compra si decide quedárselo <span>Incluido</span></label>
+      </div>
+    </div>
+    <div class="step" data-s="3" hidden>
+      <div class="f2"><div class="field"><span>Nombre</span><input value="Laura Gómez"></div><div class="field"><span>Empresa</span><input value="Compensar"></div></div>
+      <div class="f2"><div class="field"><span>Correo</span><input value="laura@empresa.com"></div><div class="field"><span>WhatsApp</span><input value="+57 310 000 0000"></div></div>
+      <div class="field"><span>Pago</span><div class="seg"><button class="on">Tarjeta</button><button>PSE</button><button>Crédito empresarial</button></div></div>
+    </div>
+    <div class="acts"><button class="btn line" id="mBack" style="visibility:hidden">Atrás</button><button class="btn ac" id="mNext">Continuar</button></div>
+  </div>
+  <div class="sum">
+    <div class="tag">Resumen</div>
+    <div class="ln"><span>Equipo</span><b id="sEq">Laberint Hub 75"</b></div>
+    <div class="ln"><span>Días</span><b id="sD">1</b></div>
+    <div class="ln"><span>Tarifa</span><b id="sT">$700.000 / día</b></div>
+    <div class="ln"><span>Complementos</span><b id="sA">$120.000</b></div>
+    <div class="ln"><span>Entrega e instalación</span><b>Incluidas</b></div>
+    <div class="tot"><span style="font-size:13px;color:var(--ink2)">Total antes de IVA</span><b class="price" id="sTot">$820.000</b></div>
+    <p style="font-size:12px;color:var(--ink3);margin-top:8px">Abonable 100 % a la compra del equipo.</p>
+    <div class="ok" id="ok"><i>✓</i><b>Reserva confirmada</b><p style="font-size:13.5px;color:var(--ink2);margin-top:6px">Técnico asignado: Andrés R. Llega el jueves 18 a las 7:00 a. m. Le enviamos la confirmación por WhatsApp y correo.</p></div>
+  </div>
+</div></div>
+
+<div class="wa"><button aria-label="Chatear por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></button>
+  <div class="pop"><div class="hd"><i>🤖</i><div><b>Laberint · asistente</b><span>Responde en segundos · HalconBot</span></div></div><div class="msgs"><div class="m">¡Hola! ¿Para qué fecha necesitas la sala? Te cotizo en un minuto.</div></div><div class="in"><input placeholder="Escribe: alquilar un Hub el jueves…"><button>Enviar</button></div></div>
+</div>
+<script src="demo.js"></script>
+<script>
+(function(){
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  let mode='d';const lab={d:' / día',w:' / semana',l:' / año'};
+  const notes={d:'Tarifas por día antes de IVA. Entrega e instalación en Bogotá incluidas; fuera de Bogotá se cotiza el transporte.',w:'Tarifa por semana (5 días hábiles) antes de IVA. Incluye entrega, instalación y soporte remoto.',l:'Licencia anual de software: el equipo es suyo y el software (nube, grabación, QR, portal, soporte y actualizaciones) se renueva cada año.'};
+  function paint(){$$('#cat .price').forEach(p=>{p.innerHTML=cop(+p.dataset[mode])+'<small>'+lab[mode]+'</small>';});$('#modeNote').textContent=notes[mode];}
+  $$('#mode button').forEach(b=>b.addEventListener('click',()=>{$$('#mode button').forEach(x=>x.classList.remove('on'));b.classList.add('on');mode=b.dataset.m;paint();}));paint();
+  $$('.chips').forEach(c=>c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{if(c.id==='quick')b.classList.toggle('on');else{c.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');}})));
+  $$('.seg:not(#mode)').forEach(s=>s.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{s.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');})));
+  // Modal
+  const names={hub75:['Laberint Hub 75"',700000],nb:['Note Board',450000],cm:['Classmeet',380000],hub86:['Laberint Hub 86"',950000],cs:['ClickScreen',180000],sala:['Sala completa',1350000]};
+  let step=1,eq='hub75';const m=$('#modal');
+  function days(){const a=new Date($('#d1').value),b=new Date($('#d2').value);return Math.max(1,Math.round((b-a)/864e5)+1);}
+  function sum(){const d=days(),rate=names[eq][1],adds=$$('.add:checked').reduce((s,c)=>s+ +c.dataset.p,0);$('#sEq').textContent=names[eq][0];$('#sD').textContent=d;$('#sT').textContent=cop(rate)+' / día';$('#sA').textContent=cop(adds);$('#sTot').textContent=cop(rate*d+adds);}
+  function show(){$$('.step').forEach(s=>s.hidden=+s.dataset.s!==step);$$('.st i').forEach((i,k)=>i.classList.toggle('on',k<step));$('#mBack').style.visibility=step>1?'visible':'hidden';$('#mNext').textContent=step===3?'Confirmar y pagar':'Continuar';}
+  $$('[data-open]').forEach(b=>b.addEventListener('click',()=>{eq=b.dataset.open;step=1;$('#mTitle').textContent=names[eq][0];$('#ok').style.display='none';$('.sum .tot').style.display='flex';m.classList.add('open');show();sum();}));
+  $('#mx').addEventListener('click',()=>m.classList.remove('open'));m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open');});
+  $('#mBack').addEventListener('click',()=>{if(step>1){step--;show();}});
+  $('#mNext').addEventListener('click',()=>{if(step<3){step++;show();}else{$('#ok').style.display='block';$('#mNext').textContent='Listo';$('#mNext').onclick=()=>m.classList.remove('open');}});
+  ['#d1','#d2'].forEach(s=>$(s).addEventListener('change',sum));$$('.add').forEach(c=>c.addEventListener('change',sum));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Note Board · El tablero que transmite, graba y comparte (demo We Rock)</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<div class="demo-bar"><b>Demo de We Rock para Laberint</b><span class="sep">·</span><span class="hide-m">Vista de referencia, datos ilustrativos</span><span class="sep hide-m">·</span><a href="../">Volver a la propuesta</a></div>
+<header class="nav"><div class="wrap nav-in">
+  <a class="logo" href="index.html"><i></i>LABERINT<small>Note Board</small></a>
+  <nav class="menu"><a href="index.html#corporativo">Corporativo</a><a href="index.html#educacion">Educación</a><a href="flex.html">Alquiler Flex</a><a href="noteboard.html" class="on hl">Note Board</a><a href="index.html#aliados">Aliados</a><a href="gestion.html">Mi cuenta</a></nav>
+  <div class="nav-cta"><div class="seg" id="cur" style="padding:3px"><button class="on" data-c="cop" style="padding:6px 12px;font-size:12.5px">COP</button><button data-c="usd" style="padding:6px 12px;font-size:12.5px">USD</button></div><button class="burger" aria-label="Menú"><span></span></button></div>
+</div></header>
+
+<main>
+<section style="padding-top:20px"><div class="wrap pdp">
+  <div class="gal rv">
+    <div class="main"><div class="scr"></div><div class="nb-render"><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M14 34c40-18 70 12 110 0s40 8 62 2" fill="none" stroke="#1F2430" stroke-width="3.5" stroke-linecap="round"/><path d="M16 66h96M16 86h64M16 106h110" stroke="#1F2430" stroke-width="3.5" stroke-linecap="round"/><circle cx="160" cy="100" r="16" fill="none" stroke="#2457F5" stroke-width="3.5"/><path d="M151 100l7 7 13-14" fill="none" stroke="#2457F5" stroke-width="3.5" stroke-linecap="round"/></svg><div class="unit"></div></div><div class="qr2"></div></div>
+    <div class="thumbs"><button class="on">Tablero</button><button>Pantalla</button><button>QR</button><button>Unidad</button><button>Video</button></div>
+  </div>
+  <div class="buy">
+    <span class="tag rv">Note Board · Laberint</span>
+    <h1 class="rv" style="--d:1">El tablero que transmite, graba y comparte.</h1>
+    <div class="stars rv" style="--d:2">★★★★★<span>128 reseñas · 4,9</span></div>
+    <p class="lead rv" style="--d:2" style="font-size:16px">Escriba en cualquier acrílico. Llega a la pantalla, a los remotos en Teams, Zoom o Meet, y al celular de cada asistente por QR. La sesión queda grabada con voz y notas en la nube.</p>
+    <div class="pr rv" style="--d:3"><b class="price" id="p1">$3.790.000</b><s id="p0">$4.290.000</s></div>
+    <div class="inc rv" style="--d:3">Incluye 12 meses de software Laberint Cloud</div>
+    <div class="lic rv" style="--d:4"><h4>Software · licencia anual</h4>
+      <div class="opt">
+        <label><input type="radio" name="lic" value="0" checked> Laberint Cloud · 12 meses incluidos <span>Incluido</span></label>
+        <label><input type="radio" name="lic" value="1"> + 1 año adicional (renovación anticipada) <span id="l1">+$630.000</span></label>
+        <label><input type="radio" name="lic" value="2"> + 2 años adicionales, ahorra 15 % <span id="l2">+$1.070.000</span></label>
+      </div>
+      <p style="font-size:12.5px;color:var(--ink3);margin-top:8px">El equipo es suyo. El software (nube, grabación, QR, portal y actualizaciones) se renueva cada año desde Mi cuenta.</p>
+    </div>
+    <div class="row rv" style="--d:5"><div class="qty"><button id="qm">−</button><span id="q">1</span><button id="qp">+</button></div><button class="btn ac" style="flex:1" id="buy">Comprar ahora · <span id="tot">$3.790.000</span></button></div>
+    <div class="mk rv" style="--d:6"><a href="#" onclick="return false"><i class="az">a</i>Comprar en Amazon</a><a href="#" onclick="return false"><i class="ml">ML</i>Comprar en Mercado Libre</a></div>
+    <div class="ship rv" style="--d:6"><span>🚚 Envío gratis en Colombia · 2 a 4 días hábiles</span><span>🌎 Envío internacional · 5 a 9 días, impuestos calculados al pagar</span><span>🛡 Garantía 2 años · soporte en español e inglés</span></div>
+    <p id="buyOk" class="pill ok" style="display:none;margin-top:14px">Añadido al carrito. Licencia activada al confirmar el pedido.</p>
+  </div>
+</div></section>
+
+<section class="soft feat"><div class="wrap">
+  <span class="tag rv">Por qué funciona</span>
+  <h2 class="h-l rv" style="--d:1">Cuatro cosas que un tablero <span class="grad">nunca había hecho.</span></h2>
+  <div class="grid4" style="margin-top:30px">
+    <div class="card rv" style="--d:2"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Transmite</h3><p>Lo que escribe aparece en la pantalla de la sala y en la videollamada, en tiempo real y sin cables.</p></div>
+    <div class="card rv" style="--d:3"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></div><h3>Graba</h3><p>Voz, presentación y notas quedan en Laberint Cloud, con marcas de tiempo y búsqueda por palabra.</p></div>
+    <div class="card rv" style="--d:4"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7"/></svg></div><h3>Comparte por QR</h3><p>Cada asistente escanea y se lleva las notas, la grabación y los próximos pasos al celular.</p></div>
+    <div class="card rv" style="--d:5"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 5-3 8-7 9-4-1-7-4-7-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Funciona sobre lo que ya tiene</h3><p>Cualquier acrílico, cualquier pantalla, Teams, Zoom o Meet. Se instala en 10 minutos.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <span class="tag rv">Lo que recibe cada asistente</span>
+    <h2 class="h-l rv" style="--d:1">Escanea, y la reunión <span class="grad">se va con él.</span></h2>
+    <p class="lead rv" style="--d:2">La página del QR es de Laberint: notas, grabación y próximos pasos de la sesión. Y al final, un botón para quien quiera tener un Note Board en su empresa. Cada taller con 20 personas son 20 personas que vieron la tecnología funcionar.</p>
+    <ul class="list rv" style="--d:3"><li>Notas en alta resolución, descargables en PDF</li><li>Grabación con transcripción en español e inglés</li><li>Resumen automático y tareas asignadas</li></ul>
+  </div>
+  <div class="rv" style="--d:2"><div class="qrpage"><div class="t"><b>Notas de la sesión · Taller de innovación</b><span>Mar 15 dic · 1 h 12 min</span></div><div class="notes"></div><div class="au"><i>▶</i><div class="w"></div><span>1:12:08</span></div><div class="rowlist"><div><span>Resumen automático</span><b class="pill ac">Listo</b></div><div><span>3 tareas asignadas</span><b class="pill ok">Enviadas</b></div></div><div class="lead-cta"><span>¿Quiere un Note Board en su empresa?</span><b>Cotizar</b></div></div></div>
+</div></section>
+
+<section class="soft"><div class="wrap grid2">
+  <div><span class="tag rv">Especificaciones</span><table class="specs rv" style="--d:1"><tr><td>Compatibilidad</td><td>Microsoft Teams, Zoom, Google Meet, Webex</td></tr><tr><td>Superficie</td><td>Cualquier acrílico o vidrio de 0,9 m a 2,4 m</td></tr><tr><td>Conexión</td><td>Wi-Fi 6, HDMI, USB-C</td></tr><tr><td>Grabación</td><td>Video 4K, audio con cancelación de ruido</td></tr><tr><td>Nube</td><td>Laberint Cloud · 12 meses incluidos · renovación anual</td></tr><tr><td>Garantía</td><td>2 años, soporte en español e inglés</td></tr><tr><td>En la caja</td><td>Unidad Note Board, soporte, cable USB-C, guía rápida</td></tr></table></div>
+  <div><span class="tag rv">Preguntas frecuentes</span>
+    <details class="rv" style="--d:1" open><summary>¿Qué pasa cuando vence la licencia?</summary><p>El equipo sigue transmitiendo a la pantalla. La grabación en la nube, el QR, el portal de notas y las actualizaciones se reactivan al renovar desde Mi cuenta.</p></details>
+    <details class="rv" style="--d:2"><summary>¿Puedo comprar desde fuera de Colombia?</summary><p>Sí. Paga en dólares, el envío llega en 5 a 9 días y los impuestos se calculan al pagar. También está en Amazon con logística local.</p></details>
+    <details class="rv" style="--d:3"><summary>¿Lo puedo probar antes de comprar?</summary><p>Alquílelo por un día con Laberint Flex. Lo que pague se abona a la compra.</p></details>
+    <details class="rv" style="--d:4"><summary>¿Cómo se compara con una cámara de tablero?</summary><p>Una cámara solo transmite. El Note Board transmite, graba la sesión con voz y entrega las notas a cada asistente por QR.</p></details>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="band rv"><div><h2>Pruébelo en su próxima reunión.</h2><p>Un día con Laberint Flex, instalado y con soporte. Si lo compra, el alquiler se abona.</p></div><div><a class="btn w" href="flex.html">Alquilar por un día</a><a class="btn ac" href="#" onclick="return false">Comprar ahora</a></div></div></div></section>
+
+<footer><div class="wrap"><div class="credit" style="margin-top:0;padding-top:0;border:0"><span>Note Board · demo de referencia preparada por We Rock · precios ilustrativos</span><a href="https://werock.space" target="_blank" rel="noopener">Hecho por We Rock</a></div></div></footer>
+</main>
+
+<div class="wa"><button aria-label="Chatear por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></button>
+  <div class="pop"><div class="hd"><i>🤖</i><div><b>Laberint · asistente</b><span>Responde en segundos · HalconBot</span></div></div><div class="msgs"><div class="m">¡Hola! ¿Te cuento cómo funciona el Note Board o te cotizo con envío a tu ciudad?</div></div><div class="in"><input placeholder="Escribe: precio del note board…"><button>Enviar</button></div></div>
+</div>
+<script src="demo.js"></script>
+<script>
+(function(){
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  const P={cop:{base:3790000,old:4290000,l1:630000,l2:1070000},usd:{base:899,old:1019,l1:149,l2:253}};
+  let cur='cop',q=1;const f=v=>cur==='cop'?cop(v):usd(v);
+  function paint(){const p=P[cur],lic=+($('input[name=lic]:checked').value),extra=lic===1?p.l1:lic===2?p.l2:0;$('#p1').textContent=f(p.base);$('#p0').textContent=f(p.old);$('#l1').textContent='+'+f(p.l1);$('#l2').textContent='+'+f(p.l2);$('#q').textContent=q;$('#tot').textContent=f((p.base+extra)*q);}
+  $$('#cur button').forEach(b=>b.addEventListener('click',()=>{$$('#cur button').forEach(x=>x.classList.remove('on'));b.classList.add('on');cur=b.dataset.c;paint();}));
+  $$('input[name=lic]').forEach(r=>r.addEventListener('change',paint));
+  $('#qm').addEventListener('click',()=>{q=Math.max(1,q-1);paint();});$('#qp').addEventListener('click',()=>{q=Math.min(20,q+1);paint();});
+  $('#buy').addEventListener('click',()=>{$('#buyOk').style.display='inline-flex';});
+  $$('.thumbs button').forEach(b=>b.addEventListener('click',()=>{$$('.thumbs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');}));
+  paint();
+})();
+</script>
+</body>
+</html>

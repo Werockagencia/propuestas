@@ -346,6 +346,119 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 }
 @media(max-height:760px) and (min-width:769px){.slide{padding-top:76px;padding-bottom:70px}.card{padding:22px}.h2{margin-bottom:12px}.bento{grid-auto-rows:minmax(120px,auto)}.phase{padding:20px}.dream-art{height:min(420px,56vh)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.rv-3d{opacity:1;transform:none}.board path,.tv path{stroke-dashoffset:0}.qr,.wa .m,.phone-s .ok{opacity:1;transform:none}.scenes .ln{height:calc(100% - 24px)}}
+
+/* v2: solución, Note Board global, ecommerce por servicio, gestión, demo */
+.sol{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.sol .card{padding:28px 26px;display:flex;flex-direction:column;min-height:250px}
+.sol .n{font-family:'Barlow',sans-serif;font-size:52px;font-weight:800;letter-spacing:-.04em;line-height:.9;color:var(--red)}
+.sol h3{font-size:22px;margin:14px 0 8px}.sol p{flex:1}
+.sol .tag2{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-top:16px;padding-top:12px;border-top:1px solid rgba(0,0,0,.08)}
+.sol .tag2 b{color:var(--ink)}
+.onebar{margin-top:14px;border-radius:980px;background:#0a0a0a;color:#fff;padding:14px 26px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;font-size:13.5px;font-weight:500}
+.onebar span{opacity:.55}.onebar b{font-weight:700}
+
+.nbg{display:grid;grid-template-columns:1fr .95fr;gap:40px;align-items:center;margin-top:6px}
+.strat{display:grid;gap:10px;margin-top:20px}
+.strat>div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:14px 16px;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.2)}
+.strat i{width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-family:'Barlow',sans-serif;font-weight:800;font-size:13px;display:grid;place-items:center}
+.strat b{display:block;font-size:14.5px;letter-spacing:-.01em}.strat span{font-size:13px;color:var(--ink3)}
+.amz{background:#fff;border-radius:18px;box-shadow:0 1px 3px rgba(0,0,0,.12),0 40px 80px -36px rgba(0,0,0,.45);overflow:hidden;color:var(--ink);font-family:'Inter',sans-serif}
+.amz .top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#131921;color:#fff;font-size:11px}
+.amz .top .srch{flex:1;background:#fff;border-radius:6px;padding:6px 12px;color:#777;font-size:11px}
+.amz .top .cart{font-weight:700}
+.amz .bd{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;padding:18px}
+.amz .gal{border-radius:12px;background:linear-gradient(160deg,#f4f4f2,#e6e4de);aspect-ratio:1;position:relative;overflow:hidden}
+.amz .gal .bd2{position:absolute;inset:16% 12%;background:#fff;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.amz .gal .bd2 i{position:absolute;left:14%;height:3px;border-radius:2px;background:#1d1d1f}.amz .gal .bd2 i:nth-child(1){top:28%;width:48%}.amz .gal .bd2 i:nth-child(2){top:44%;width:62%}.amz .gal .bd2 i:nth-child(3){top:60%;width:30%;background:var(--red)}
+.amz .gal .cam{position:absolute;top:6%;left:50%;transform:translateX(-50%);width:34px;height:12px;border-radius:6px;background:#1d1d1f}
+.amz .thumbs{display:flex;gap:6px;margin-top:8px}.amz .thumbs i{width:38px;height:38px;border-radius:6px;background:#eee;border:1px solid rgba(0,0,0,.08)}.amz .thumbs i:first-child{border-color:#e77600}
+.amz h4{font-size:15px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
+.amz .stars{color:#e77600;font-size:12px;margin:6px 0}.amz .stars span{color:#007185;margin-left:6px}
+.amz .price{font-size:26px;font-weight:600;margin-top:8px}.amz .price small{font-size:12px;vertical-align:top;font-weight:500}
+.amz .price em{display:block;font-style:normal;font-size:11px;color:#565959;font-weight:400;margin-top:2px}
+.amz .bul{font-size:11px;color:#333;margin-top:10px;display:grid;gap:4px;padding-left:14px}
+.amz .btns{display:grid;gap:6px;margin-top:12px}.amz .btns span{border-radius:980px;padding:8px;text-align:center;font-size:11.5px;font-weight:600}
+.amz .b1{background:#FFD814}.amz .b2{background:#FFA41C}.amz .b3{background:#fff;border:1px solid rgba(0,0,0,.15)}
+.amz .ship{font-size:10.5px;color:#007185;margin-top:8px}
+.amz .sub{margin:0 18px 18px;border-radius:12px;background:#f7f7f5;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:11.5px}
+.amz .sub b{color:var(--red)}
+.mk{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.mk span{font-size:12px;font-weight:600;padding:7px 13px;border-radius:980px;border:1px solid rgba(0,0,0,.12);background:#fff}
+
+.fronts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.front{border-radius:var(--r);background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 30px 60px -36px rgba(0,0,0,.22);overflow:hidden;display:flex;flex-direction:column}
+.front .mini{height:150px;background:#f3f1ec;position:relative;overflow:hidden;border-bottom:1px solid rgba(0,0,0,.06)}
+.front .mini .bar{position:absolute;left:0;right:0;top:0;height:18px;background:#fff;border-bottom:1px solid rgba(0,0,0,.06)}
+.front .mini .bar::before{content:'';position:absolute;left:10px;top:6px;width:6px;height:6px;border-radius:50%;background:#FF5F57;box-shadow:10px 0 0 #FFBD2E,20px 0 0 #28C840}
+.front .mini .blk{position:absolute;border-radius:6px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.front .mini .dk{background:#0a0a0a}.front .mini .rd{background:var(--red)}.front .mini .ln{height:4px;border-radius:2px;background:rgba(0,0,0,.14);position:absolute}
+.front .tx{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+.front .who{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.front h3{font-size:18px;font-weight:700;letter-spacing:-.015em;margin-bottom:6px}.front p{font-size:13px;color:var(--ink3);flex:1}
+.front .pay{margin-top:12px;font-size:12px;font-weight:600;padding-top:10px;border-top:1px solid rgba(0,0,0,.08)}.front .pay b{color:var(--red)}
+
+.gest{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center;margin-top:6px}
+.mods{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.mods div{padding:14px 16px;border-radius:16px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.2)}
+.mods b{display:block;font-size:13.5px;letter-spacing:-.01em}.mods span{font-size:12px;color:var(--ink3)}
+.dash{background:#0a0a0a;border-radius:18px;padding:16px;color:#fff;box-shadow:0 40px 80px -36px rgba(0,0,0,.6);font-size:11px}
+.dash .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.dash .hd b{font-family:'Barlow',sans-serif;font-size:14px;letter-spacing:-.01em}.dash .hd span{color:var(--text-dk2);font-size:10px}
+.dash .tabs{display:flex;gap:4px}.dash .tabs i{font-style:normal;padding:4px 9px;border-radius:980px;background:rgba(255,255,255,.07);color:var(--text-dk2);font-size:10px}.dash .tabs i.on{background:var(--red);color:#fff}
+.dash .kp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dash .kp div{background:#161616;border-radius:10px;padding:10px 12px}.dash .kp span{display:block;color:var(--text-dk2);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.dash .kp b{display:block;font-family:'Barlow',sans-serif;font-size:20px;font-weight:800;letter-spacing:-.03em;margin-top:3px;font-variant-numeric:tabular-nums}.dash .kp em{font-style:normal;color:#30d158;font-size:10px}
+.dash .g2{display:grid;grid-template-columns:1.2fr .8fr;gap:8px;margin-top:8px}
+.dash .pnl{background:#161616;border-radius:10px;padding:10px 12px}.dash .pnl h5{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-dk2);margin-bottom:8px}
+.dash .bars{display:flex;align-items:flex-end;gap:4px;height:64px}.dash .bars i{flex:1;background:rgba(255,255,255,.14);border-radius:3px 3px 0 0;height:var(--h);transform-origin:bottom;transform:scaleY(0);transition:transform 1s var(--ease);transition-delay:calc(var(--i)*60ms)}.dash .bars i.r{background:var(--red)}
+.slide.on .dash .bars i{transform:scaleY(1)}
+.dash .row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.06)}.dash .row:last-child{border:none}
+.dash .row span{color:var(--text-dk2)}.dash .st{font-size:9px;padding:2px 7px;border-radius:980px;font-weight:700}.st.ok{background:rgba(48,209,88,.15);color:#30d158}.st.w{background:rgba(255,159,10,.15);color:#ff9f0a}.st.r{background:rgba(232,0,10,.2);color:#ff5a60}
+
+.demo-hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:6px}
+.devs{position:relative;height:min(480px,56vh)}
+.devs .device-browser{position:absolute;left:0;top:0;width:78%;z-index:1}
+.devs .phone{position:absolute;right:0;bottom:0;width:150px;z-index:2;margin:0}
+.devs .phone .scr{min-height:300px}
+.demo-list{display:grid;gap:8px;margin-top:20px}
+.demo-list a{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:12px 16px;border-radius:16px;background:#fff;text-decoration:none;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.2);transition:transform .3s var(--ease)}
+.demo-list a:hover{transform:translateX(4px)}
+.demo-list i{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-family:'Barlow',sans-serif;font-weight:800;font-size:12px;display:grid;place-items:center}
+.demo-list b{display:block;font-size:14px;letter-spacing:-.01em}.demo-list span{font-size:12px;color:var(--ink3)}.demo-list svg{width:14px;stroke:var(--ink);fill:none;stroke-width:1.8}
+.db-home{padding:16px 18px;background:#fafaf8}
+.db-home .nv{display:flex;justify-content:space-between;font-size:9.5px;font-weight:700;letter-spacing:.06em;margin-bottom:12px}.db-home .nv span{color:var(--ink3)}
+.db-home .hr{background:#0a0a0a;color:#fff;border-radius:12px;padding:18px 16px;font-family:'Barlow',sans-serif;font-weight:800;font-size:20px;letter-spacing:-.03em;line-height:1}
+.db-home .hr small{display:block;font-family:'Inter',sans-serif;font-size:9.5px;font-weight:400;letter-spacing:0;color:var(--text-dk2);margin-top:6px}
+.db-home .tri{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.db-home .tri div{background:#fff;border-radius:8px;padding:8px;font-size:9.5px;font-weight:600;border:1px solid rgba(0,0,0,.05)}.db-home .tri div i{display:block;height:28px;border-radius:5px;background:#f0eee8;margin-bottom:6px}
+@media(max-width:1100px){.sol{grid-template-columns:1fr}.fronts{grid-template-columns:1fr 1fr}.mods{grid-template-columns:1fr}}
+@media(max-width:900px){.nbg,.gest,.demo-hero{grid-template-columns:1fr}.devs{height:360px}}
+@media(max-width:768px){.fronts{grid-template-columns:1fr}.dash .kp{grid-template-columns:1fr 1fr}.dash .g2{grid-template-columns:1fr}.devs{height:300px}.devs .phone{width:110px}.devs .phone .scr{min-height:200px}.amz .bd{grid-template-columns:1fr}}
+/* v2 compacto: contexto, dos modelos, cierre con ruta */
+.ctx{display:grid;grid-template-columns:1.05fr .95fr;gap:14px;margin-top:22px}
+.ctx-l{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ctx-l .span2{grid-column:span 2}
+.ctx-l .card{padding:22px 24px}.ctx-l .n{font-family:'Barlow',sans-serif;font-size:clamp(36px,3.6vw,52px);font-weight:800;letter-spacing:-.04em;line-height:.9}.ctx-l .n small{font-size:.45em;color:var(--red);vertical-align:top;font-weight:700}
+.ctx-l .k{font-size:12.5px;color:var(--ink3);margin-top:8px;line-height:1.4}
+.ctx-l .who{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.ctx-l .prods{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.ctx-l .prods span{font-size:11.5px;font-weight:600;padding:6px 11px;border-radius:980px;background:var(--lt2);color:var(--ink2)}
+.ctx-l .partners{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:12px;font-size:12px;font-weight:600;color:var(--ink3)}
+.ctx-r{display:grid;gap:12px}.ctx-r .stat{padding:18px 22px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.ctx-r .stat .n{font-size:clamp(30px,3vw,44px);min-width:120px}.ctx-r .stat .k{margin-top:0}.ctx-r .stat .s{margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.two .card{padding:28px;position:relative}.two .card.win{outline:2px solid var(--red)}
+.two .t{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.two .v{font-family:'Barlow',sans-serif;font-size:clamp(30px,3vw,44px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:10px 0 10px;font-variant-numeric:tabular-nums}
+.two .v small{font-size:13px;font-family:'Inter',sans-serif;font-weight:500;letter-spacing:0;color:var(--ink3)}.two .v em{font-style:normal;color:var(--red);font-size:.6em}
+.two p{font-size:13.5px}.two .pay{margin-top:14px;padding-top:12px;border-top:1px solid rgba(0,0,0,.08);font-size:13px;color:var(--ink3)}.two .pay b{color:var(--ink)}
+.two .tag{position:absolute;top:16px;right:16px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px;border-radius:980px}
+.calc2{margin-top:18px;padding:18px 22px;border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 20px 40px -30px rgba(0,0,0,.2)}
+.calc2 .lr{font-size:13.5px;margin-bottom:10px}.calc2 .lr b{color:var(--red);font-variant-numeric:tabular-nums}
+.steps4{grid-template-columns:repeat(4,1fr)}.steps4 .card{padding:22px}.steps4 .num{font-size:36px;margin-bottom:8px}.steps4 h3{font-size:17px}.steps4 p{font-size:13px}
+@media(max-width:1100px){.ctx{grid-template-columns:1fr}.steps4{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.ctx-l{grid-template-columns:1fr}.ctx-l .span2{grid-column:auto}.two{grid-template-columns:1fr}.steps4{grid-template-columns:1fr}.ctx-r .stat{grid-template-columns:1fr}}
+/* ajustes de alto 1440x900 */
+#s-inversion{padding-top:44px;padding-bottom:40px}#s-inversion .h2{font-size:clamp(28px,2.8vw,40px);margin-bottom:10px}
+#s-inversion .inv td,#s-inversion .inv th{padding:3px 8px;font-size:11.5px;line-height:1.25}#s-inversion .inv .note2{font-size:10px}#s-inversion .inv-foot{font-size:10.5px;line-height:1.35;margin-top:8px}
+#s-noteboard .h2{font-size:clamp(32px,3.4vw,50px);margin-bottom:10px}#s-noteboard .lead{font-size:14.5px;margin-bottom:14px}
+#s-noteboard .strat{gap:8px}#s-noteboard .strat>div{padding:9px 12px}#s-noteboard .strat b{font-size:13px}#s-noteboard .strat span{font-size:12px;line-height:1.35}
 </style>
 </head>
 <body>
@@ -369,90 +482,81 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
   <div class="inner"><div class="cover-txt">
     <div class="cover-tag rv"><img src="https://laberint.co/wp-content/uploads/2025/09/Logo-laberint-final-blanco.png" alt="Laberint" onerror="this.outerHTML='<b style=\'font-family:Barlow;font-weight:800;letter-spacing:.2em;font-size:16px\'>LABERINT</b>'"><i class="sep"></i><span>Grupo Comsulting · Bogotá</span></div>
     <h1 class="rv" style="--d:1">Lo que pasa en la sala <em>ya no se queda en la sala.</em></h1>
-    <p class="sub rv" style="--d:2">Una línea de alquiler, el lanzamiento del Note Board y un sistema comercial completo para sumarle a Laberint un negocio nuevo sobre lo que ya hace bien: reuniones que funcionan, por un día o para siempre.</p>
-    <div class="rv" style="--d:3;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#s-imagina">Ver la idea <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a><a class="btn btn-ghost" href="#s-inversion">Ir a la inversión</a></div>
+    <p class="sub rv" style="--d:2">Alquiler de equipos, el Note Board vendido al mundo con software por suscripción y un sistema completo de ventas y gestión. Esto es lo que We Rock le suma a Laberint.</p>
+    <div class="rv" style="--d:3;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="demo/" target="_blank" rel="noopener">Ver la demo de su nuevo negocio <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg></a><a class="btn btn-ghost" href="#s-inversion">Ir a la inversión</a></div>
     <div class="cover-who rv" style="--d:4">Preparado para el equipo de <b>Laberint</b> · por <b>We Rock</b>, firma de crecimiento estratégico</div>
   </div><div></div></div>
   <div class="cover-hint" aria-hidden="true"><i></i><span>Desliza</span></div>
 </section>
 
-<!-- 02 Lo que vimos -->
-<section class="slide lt tex-dots" id="s-vimos" data-title="Lo que vimos">
+<!-- 02 Contexto -->
+<section class="slide lt tex-dots aurora" id="s-contexto" data-title="Contexto">
   <div class="inner">
-    <div class="lbl rv">Lo que nos mostraron</div>
-    <h2 class="h2 rv" style="--d:1"><span class="grad">Tienen el producto.</span><br>Nosotros sumamos el sistema para venderlo más.</h2>
-    <p class="lead rv" style="--d:2">Doce años integrando salas, aulas y auditorios, socios de primer nivel y clientes de referencia como Compensar, Mazda y Davivienda. Sobre esa base, We Rock suma dos puertas nuevas al mismo negocio y el motor para que las empresas entren por ellas.</p>
-    <div class="bento">
-      <div class="card rv" style="--d:3"><div class="n"><span class="cnt" data-to="12">0</span><small>+</small></div><div class="k">años de experiencia en tecnología interactiva</div></div>
-      <div class="card rv" style="--d:4"><div class="n"><span class="cnt" data-to="500">0</span><small>+</small></div><div class="k">clientes, entre ellos Compensar, Mazda, Davivienda y la Universidad de La Sabana</div></div>
-      <div class="card span2 rv" style="--d:5"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Catálogo actual</div><div class="prods"><span>Laberint Hub 55" a 86"</span><span>Classmeet</span><span>ClickScreen</span><span>Note Board</span><span>IPEVO Totem 180 y 360</span><span>Reserva de salas</span><span>Intelliboard</span><span>Lenovo ThinkSmart</span><span>Realidad virtual</span></div></div>
-      <div class="card span2 rv" style="--d:6"><p class="quote">"Creemos en una forma de trabajo más colaborativa para tomar decisiones más ágilmente."</p><div class="k" style="margin-top:12px">Su promesa. Nuestro trabajo es que se viva en cada reunión de Bogotá.</div></div>
-      <div class="card rv" style="--d:7"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Socios</div><div class="partners"><span>ViewSonic</span><span>Yealink</span><span>Samsung</span><span>Maxhub</span><span>ScreenBeam</span><span>Kassani</span></div></div>
-      <div class="card rv" style="--d:8;background:#0a0a0a;color:#fff"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Lo que suma We Rock</div><div style="font-family:Barlow;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.1;margin-top:8px">Alquiler<br>+ Note Board<br>+ sistema comercial</div></div>
-    </div>
-    <p class="src rv" style="--d:9">Fuente: <a href="https://laberint.co" target="_blank" rel="noopener">laberint.co</a>, páginas de portafolio corporativo, educativo y nosotros, consultadas el 15 de diciembre de 2026.</p>
-  </div>
-</section>
-
-<!-- 03 Por qué ahora -->
-<section class="slide wh tex-grid aurora" id="s-ahora" data-title="Por qué ahora">
-  <div class="inner">
-    <div class="lbl rv">Por qué ahora</div>
-    <h2 class="h2 rv" style="--d:1">Las reuniones volvieron. <em>Híbridas, y con más tecnología.</em></h2>
-    <p class="lead rv" style="--d:2">El mercado de dispositivos para salas crece a dos dígitos, Bogotá rompió récord en reuniones internacionales y las empresas prefieren probar antes de comprar. Laberint tiene el catálogo para aprovecharlo; We Rock pone el camino: el alquiler como entrada y la venta como destino.</p>
-    <div class="stats">
-      <div class="stat rv-3d" style="--d:3"><div class="n"><small>+</small><span class="cnt" data-to="34">0</span><small>%</small></div><div class="k">crecieron las reuniones internacionales en Bogotá en 2025: 63 frente a 47 en 2024.</div><div class="s">Alcaldía de Bogotá, dic. 2026</div></div>
-      <div class="stat rv-3d" style="--d:4"><div class="n"><small>US$</small><span class="cnt" data-to="2451">0</span><small>M</small></div><div class="k">generó la industria de reuniones y eventos en Colombia en 2024, el 22,8 % del turismo internacional.</div><div class="s">Portafolio, con datos de ProColombia</div></div>
-      <div class="stat rv-3d" style="--d:5"><div class="n"><small>+</small><span class="cnt" data-to="10.4" data-dec="1">0</span><small>%</small></div><div class="k">creció en 2024 el mercado mundial de dispositivos de videoconferencia, hasta US$3.800 millones.</div><div class="s">Frost &amp; Sullivan</div></div>
-      <div class="stat rv-3d" style="--d:6"><div class="n"><span class="cnt" data-to="18.7" data-dec="1">0</span><small>%</small></div><div class="k">crecimiento anual previsto para los equipos de sala a cinco años, tres veces el de las cámaras personales.</div><div class="s">Frost &amp; Sullivan, mar. 2025</div></div>
-    </div>
-    <p class="src rv" style="--d:7">Fuentes: <a href="https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/bogota-crecio-34-en-reuniones-internacionales-durante-2025" target="_blank" rel="noopener">bogota.gov.co</a> · <a href="https://www.portafolio.co/negocios/industrias/crecimiento-del-turismo-de-reuniones-en-colombia-record-de-eventos-y-proyeccion-internacional-628636" target="_blank" rel="noopener">portafolio.co</a> · <a href="https://www.frost.com/growth-opportunity-news/ai-and-workspace-modernisation-propel-growth-in-the-global-video-conferencing-devices-sector/" target="_blank" rel="noopener">frost.com</a> · El alquiler de equipos audiovisuales solo en Estados Unidos mueve US$10.600 millones al año (<a href="https://www.ibisworld.com/united-states/market-size/audio-visual-equipment-rental/6234/" target="_blank" rel="noopener">IBISWorld</a>).</p>
-  </div>
-</section>
-
-<!-- 04 Imagina -->
-<section class="slide lt tex-lines" id="s-imagina" data-title="Imagina">
-  <div class="inner">
-    <div class="lbl rv">Imagina un martes cualquiera</div>
-    <h2 class="h2 rv" style="--d:1">Una reunión. <span class="grad">Cuatro momentos.</span> Un cliente nuevo.</h2>
-    <div class="dream">
-      <div class="scenes rv" style="--d:2"><i class="ln"></i>
-        <div class="scene" style="--d:0"><time>9:00 a. m.</time><h3>Una empresa reserva un Hub de 75" para su taller del jueves.</h3><p>Entra desde Google, cotiza por WhatsApp con HalconBot en dos minutos y paga en línea. El equipo de Laberint recibe la reserva lista para entregar.</p></div>
-        <div class="scene" style="--d:1"><time>Jueves, 2:00 p. m.</time><h3>El taller arranca. El facilitador escribe en el Note Board.</h3><p>Lo que escribe en el acrílico aparece en la pantalla y para los que están conectados desde Medellín. La sesión se está grabando.</p></div>
-        <div class="scene" style="--d:2"><time>Jueves, 4:45 p. m.</time><h3>Veinte personas escanean un código QR y se llevan las notas.</h3><p>Cada una llega a una página con la marca Laberint. Veinte personas acaban de ver, en vivo, lo que Laberint vende.</p></div>
-        <div class="scene" style="--d:3"><time>30 días después</time><h3>La empresa compra la sala completa.</h3><p>Lo que pagó de alquiler se abona a la compra. HalconBot ya tenía la conversación abierta y el asesor de Laberint cierra con todo a favor.</p></div>
+    <div class="lbl rv">Lo que nos mostraron y por qué ahora</div>
+    <h2 class="h2 rv" style="--d:1"><span class="grad">Tienen el producto.</span> Nosotros sumamos el sistema para venderlo más, aquí y afuera.</h2>
+    <div class="ctx">
+      <div class="ctx-l">
+        <div class="card rv" style="--d:2"><div class="n"><span class="cnt" data-to="12">0</span><small>+</small></div><div class="k">años integrando salas, aulas y auditorios</div></div>
+        <div class="card rv" style="--d:3"><div class="n"><span class="cnt" data-to="500">0</span><small>+</small></div><div class="k">clientes: Compensar, Mazda, Davivienda, Universidad de La Sabana</div></div>
+        <div class="card span2 rv" style="--d:4"><div class="who">Catálogo y socios</div><div class="prods"><span>Hub 55" a 86"</span><span>Classmeet</span><span>ClickScreen</span><span>Note Board</span><span>Totem 180 y 360</span><span>Reserva de salas</span><span>Intelliboard</span></div><div class="partners"><span>ViewSonic</span><span>Yealink</span><span>Samsung</span><span>Maxhub</span><span>ScreenBeam</span><span>Kassani</span></div></div>
       </div>
-      <div class="dream-art rv-3d" style="--d:3">
-        <div class="glass"></div>
-        <div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%"></div><div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%;animation-delay:2s"></div><div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%;animation-delay:4s"></div>
-        <div class="word"><b>Cada reunión con un Note Board es una demostración frente a veinte personas.</b><span>Esa es la idea. Todo lo demás en esta propuesta existe para que eso pase cien veces al año.</span></div>
+      <div class="ctx-r">
+        <div class="stat rv-3d" style="--d:3"><div class="n"><small>+</small><span class="cnt" data-to="34">0</span><small>%</small></div><div class="k">crecieron las reuniones internacionales en Bogotá en 2025 (63 frente a 47).</div><div class="s">Alcaldía de Bogotá, dic. 2026</div></div>
+        <div class="stat rv-3d" style="--d:4"><div class="n"><span class="cnt" data-to="18.7" data-dec="1">0</span><small>%</small></div><div class="k">crecimiento anual previsto para equipos de sala a cinco años; el mercado mundial ya creció 10,4 % en 2024.</div><div class="s">Frost &amp; Sullivan</div></div>
+        <div class="stat rv-3d" style="--d:5"><div class="n"><small>US$</small><span class="cnt" data-to="10.6" data-dec="1">0</span><small> mil M</small></div><div class="k">mueve al año el alquiler de equipos audiovisuales solo en Estados Unidos. Las empresas prueban antes de comprar.</div><div class="s">IBISWorld, 2026</div></div>
       </div>
     </div>
+    <p class="src rv" style="--d:6">Fuentes: <a href="https://laberint.co" target="_blank" rel="noopener">laberint.co</a> · <a href="https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/bogota-crecio-34-en-reuniones-internacionales-durante-2025" target="_blank" rel="noopener">bogota.gov.co</a> · <a href="https://www.frost.com/growth-opportunity-news/ai-and-workspace-modernisation-propel-growth-in-the-global-video-conferencing-devices-sector/" target="_blank" rel="noopener">frost.com</a> · <a href="https://www.ibisworld.com/united-states/market-size/audio-visual-equipment-rental/6234/" target="_blank" rel="noopener">IBISWorld</a>.</p>
   </div>
 </section>
 
-<!-- 05 Note Board -->
-<section class="slide wh noise-lt glow-tr" id="s-noteboard" data-title="Note Board">
+<!-- 03 La solución -->
+<section class="slide lt tex-lines" id="s-solucion" data-title="La solución">
   <div class="inner">
-    <div class="nb-wrap">
+    <div class="lbl rv">La solución, en una página</div>
+    <h2 class="h2 rv" style="--d:1">Tres motores de ingreso <span class="grad">sobre un solo sistema.</span></h2>
+    <div class="sol">
+      <div class="card rv" style="--d:2"><div class="n">01</div><h3>Laberint Flex · alquiler</h3><p>Hub, Classmeet, Note Board y proyección inalámbrica por día, semana o proyecto. Reserva y pago en línea, entrega instalada. Lo pagado se abona a la compra.</p><div class="tag2">Ingreso: <b>por reserva</b> · Gana: <b>clientes nuevos que prueban</b></div></div>
+      <div class="card rv" style="--d:3"><div class="n">02</div><h3>Note Board · global</h3><p>El hardware se vende en Amazon, Mercado Libre y tienda propia internacional; el software (nube, grabación, QR, portal) se cobra con un fee anual renovable.</p><div class="tag2">Ingreso: <b>venta + licencia anual</b> · Gana: <b>recurrencia en dólares</b></div></div>
+      <div class="card rv" style="--d:4"><div class="n">03</div><h3>Sistema de gestión</h3><p>Un panel para operar todo: reservas y flota, pedidos de marketplaces, licencias y renovaciones, CRM con HalconBot, facturación y control de estrategias.</p><div class="tag2">Ingreso: <b>eficiencia y datos</b> · Gana: <b>decisiones con números</b></div></div>
+    </div>
+    <div class="onebar rv" style="--d:5"><b>Cómo funciona:</b><span>Google, LinkedIn y Amazon Ads atraen</span>→<span>el sitio por servicio convence</span>→<span>HalconBot cotiza 24/7</span>→<span>Laberint entrega</span>→<span>cada QR del Note Board suma contactos</span>→<span>el panel muestra qué funcionó</span></div>
+    <p class="src rv" style="--d:6">Más un programa de aliados que We Rock diseña y opera: hoteles, centros de convenciones, productoras de eventos y universidades que refieren reservas por una comisión sugerida del 10 %.</p>
+  </div>
+</section>
+
+<!-- 05 Note Board global -->
+<section class="slide wh noise-lt glow-tr" id="s-noteboard" data-title="Note Board global">
+  <div class="inner">
+    <div class="nbg">
       <div>
-        <div class="lbl rv">La estrella · Note Board</div>
-        <h2 class="h2 rv" style="--d:1">Escribe en acrílico.<br><span class="grad">Llega a todos.</span></h2>
-        <p class="lead rv" style="--d:2">Un tablero normal que se transmite a la pantalla y a los conectados, genera un código QR para que cada asistente se lleve las notas y graba la charla con voz y presentación en la nube. Nadie cambia su forma de dar clase o de reunirse.</p>
-        <div class="feat">
-          <div class="rv" style="--d:3"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><div><b>Del acrílico a la pantalla, en vivo</b><span>Lo que se escribe aparece al instante en la sala y en remoto.</span></div></div>
-          <div class="rv" style="--d:4"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7"/></svg><div><b>Un QR y las notas son de todos</b><span>Cada asistente se va con lo escrito y la grabación. Y con la marca Laberint.</span></div></div>
-          <div class="rv" style="--d:5"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3" fill="#E8000A" stroke="none"/></svg><div><b>Graba la charla completa</b><span>Presentación, voz y notas manuscritas, en la nube, con bajo consumo de datos.</span></div></div>
+        <div class="lbl rv">Motor 02 · Note Board al mundo</div>
+        <h2 class="h2 rv" style="--d:1">Hardware en Amazon. <span class="grad">Software por suscripción.</span></h2>
+        <p class="lead rv" style="--d:2">El Note Board resuelve un dolor universal: lo que se escribe en un tablero se pierde. Lo vendemos donde el mundo compra tecnología y convertimos el software en un ingreso anual que crece con cada unidad vendida.</p>
+        <div class="strat">
+          <div class="rv" style="--d:3"><i>1</i><div><b>Marketplaces: Amazon, Mercado Libre, eBay</b><span>Cuenta de vendedor, listings optimizados, contenido A+, reseñas y logística con Amazon FBA para Estados Unidos y Latinoamérica.</span></div></div>
+          <div class="rv" style="--d:4"><i>2</i><div><b>Tienda propia internacional</b><span>Compra en pesos o dólares, envíos internacionales, demo en video y activación de la licencia en el mismo pedido.</span></div></div>
+          <div class="rv" style="--d:5"><i>3</i><div><b>Licencia anual de software</b><span>El cliente compra el equipo; el software se alquila: fee anual renovable con nube, grabación, QR, portal y actualizaciones. Recurrencia que se cobra sola.</span></div></div>
+          <div class="rv" style="--d:6"><i>4</i><div><b>Marketing de producto</b><span>Amazon Ads, reels de demo, comparativas frente a Logitech Scribe (US$1.299, solo transmite) y programa de embajadores con facilitadores.</span></div></div>
         </div>
-        <p class="src rv" style="--d:6">Referencia de precio en el mercado: la cámara Logitech Scribe, que solo transmite el tablero, se vende en US$1.299 (<a href="https://www.logitech.com/en-us/business/shop/p/scribe.960-001332" target="_blank" rel="noopener">logitech.com</a>). Datos del Note Board: <a href="https://laberint.co/servicios-portafolio-corporativo/" target="_blank" rel="noopener">laberint.co</a> y sesión del 14 de diciembre.</p>
       </div>
-      <div class="nb-scene rv-3d tilt" style="--d:3">
-        <div class="board"><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 40 C60 20, 90 60, 130 35 S180 50, 185 30"/><path d="M25 80 h70 M25 95 h110 M25 110 h50"/><path class="red" d="M140 85 l15 18 l30 -40"/></svg><span class="tag">Acrílico común</span><i class="marker"></i></div>
-        <div class="flow" aria-hidden="true"></div>
-        <div class="tvcol">
-          <div class="tv"><div class="scr"></div><span class="live">En vivo · Sala + remoto</span><span class="rec"><i></i>REC 00:14:32</span><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 40 C60 20, 90 60, 130 35 S180 50, 185 30"/><path d="M25 80 h70 M25 95 h110 M25 110 h50"/><path d="M140 85 l15 18 l30 -40" style="stroke:#FF1A22"/></svg></div>
-          <div class="phone-s"><div class="ps"><div class="notch"></div><div class="qr" id="qr"></div><div class="t1">Tus notas están listas</div><div class="t2">Taller de planeación · 47 min</div><span class="ok">Descargar</span></div></div>
+      <div class="rv-3d tilt" style="--d:4">
+        <div class="amz">
+          <div class="top"><b>marketplace</b><div class="srch">note board laberint tablero inteligente</div><span class="cart">Carrito</span></div>
+          <div class="bd">
+            <div><div class="gal"><div class="cam"></div><div class="bd2"><i></i><i></i><i></i></div></div><div class="thumbs"><i></i><i></i><i></i><i></i></div></div>
+            <div>
+              <h4>Laberint Note Board · Tablero que transmite, graba y comparte por QR · Compatible con Teams, Zoom y Meet</h4>
+              <div class="stars">★★★★★ <span>128 reseñas</span></div>
+              <div class="price"><small>US$</small>899<em>Incluye 12 meses de software Laberint Cloud. Renovación: US$149 al año.</em></div>
+              <ul class="bul"><li>Funciona sobre cualquier acrílico</li><li>Graba voz, presentación y notas en la nube</li><li>Código QR para compartir con los asistentes</li></ul>
+              <div class="btns"><span class="b1">Añadir al carrito</span><span class="b2">Comprar ahora</span><span class="b3">Comprar en laberint.co</span></div>
+              <div class="ship">Envío gratis con logística del marketplace · Vendido por Laberint</div>
+            </div>
+          </div>
+          <div class="sub"><span>Licencia Laberint Cloud · <b>renovación automática anual</b></span><span>1.240 licencias activas</span></div>
         </div>
+        <p class="mock-note">Vista de referencia del listing. Precios y textos son supuestos para ilustrar el modelo.</p>
       </div>
     </div>
   </div>
@@ -464,13 +568,13 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
   <div class="inner">
     <div class="flex-grid">
       <div>
-        <div class="lbl rv">La puerta nueva · alquiler</div>
+        <div class="lbl rv">Motor 01 · alquiler</div>
         <h2 class="h2 rv" style="--d:1">Laberint Flex.<br><em>La sala por días, no por años.</em></h2>
-        <p class="lead rv" style="--d:2">Nombre de trabajo para la línea de alquiler. Mismo catálogo, tres formas de entrar: evento, proyecto o sala por suscripción. Y una regla que convierte: lo pagado en alquiler se abona a la compra.</p>
+        <p class="lead rv" style="--d:2">Nombre de trabajo para la línea de alquiler. Mismo catálogo, tres formas de entrar, y una regla que convierte: lo pagado en alquiler se abona a la compra del equipo.</p>
         <div class="modes">
           <div class="mode rv" style="--d:3"><div class="d">1 día<small>Evento</small></div><div><b>Un Hub, un Classmeet o un Note Board para el taller, la junta o el lanzamiento.</b><span>Entrega, instalación y soporte en sitio incluidos.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
           <div class="mode rv" style="--d:4"><div class="d">1 sem<small>Proyecto</small></div><div><b>Capacitaciones, auditorías, consultorías y equipos de proyecto.</b><span>Tarifa semanal con Note Board para que nada se pierda.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
-          <div class="mode rv" style="--d:5"><div class="d">1 mes<small>Sala Flex</small></div><div><b>La sala completa por suscripción, con soporte y reposición.</b><span>Para empresas que no quieren capital en equipos. A los 12 meses, es suya.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
+          <div class="mode rv" style="--d:5"><div class="d">1 año<small>Licencia</small></div><div><b>El cliente compra el equipo; el software se alquila con un fee anual.</b><span>Nube, grabación, QR, portal, soporte y actualizaciones. Se renueva solo y queda registrado en el panel.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
         </div>
       </div>
       <div class="rv-3d" style="--d:4">
@@ -487,154 +591,116 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
             <div class="db-cta"><span>Jueves 18 · 2:00 p. m. · Sala de 12</span><div class="db-cal"><i>L</i><i>M</i><i>M</i><i class="on">J</i><i>V</i></div><b>Reservar</b></div>
           </div>
         </div>
-        <p class="mock-note">Vista de referencia de la landing Laberint Flex. Las tarifas las define Laberint.</p>
+        <p class="mock-note">Vista de referencia. La versión navegable está en la demo (botón de la portada).</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 07 Simulador -->
-<section class="slide lt tex-dots" id="s-sim" data-title="Simulador">
+<!-- 07 Ecommerce por servicio -->
+<section class="slide wh tex-grid glow-bl" id="s-ecom" data-title="Sitio y ecommerce">
+  <div class="inner">
+    <div class="lbl rv">Sitio web y ecommerce, funcional por servicio</div>
+    <h2 class="h2 rv" style="--d:1">Cada línea de negocio <span class="grad">con su propia forma de comprar.</span></h2>
+    <p class="lead rv" style="--d:2">Hoy laberint.co presenta el catálogo. Lo que construimos encima: cuatro frentes dentro del mismo sitio, cada uno con su flujo de compra, pago y seguimiento conectado al panel de gestión y a HalconBot.</p>
+    <div class="fronts">
+      <div class="front rv-3d" style="--d:3"><div class="mini"><div class="bar"></div><div class="blk dk" style="left:10px;top:28px;width:60%;height:34px"></div><div class="blk" style="left:10px;top:70px;width:28%;height:48px"></div><div class="blk" style="left:36%;top:70px;width:28%;height:48px"></div><div class="blk" style="left:62%;top:70px;width:28%;height:48px"></div><div class="blk rd" style="left:10px;top:126px;width:40%;height:14px"></div></div><div class="tx"><div class="who">Flex · alquiler</div><h3>Catálogo con reserva y pago</h3><p>Fechas, equipo, sala y entrega. Cotiza, paga y recibe confirmación con el técnico asignado.</p><div class="pay">Paga: <b>en línea por reserva</b></div></div></div>
+      <div class="front rv-3d" style="--d:4"><div class="mini"><div class="bar"></div><div class="blk" style="left:10px;top:28px;width:44%;height:100px"></div><div class="blk dk" style="left:58%;top:28px;width:32%;height:16px"></div><div class="ln" style="left:58%;top:52px;width:30%"></div><div class="ln" style="left:58%;top:62px;width:22%"></div><div class="blk rd" style="left:58%;top:76px;width:32%;height:14px"></div><div class="blk" style="left:58%;top:96px;width:32%;height:14px;border:1px solid rgba(0,0,0,.1)"></div></div><div class="tx"><div class="who">Note Board · tienda</div><h3>Compra internacional con licencia</h3><p>Pesos o dólares, envío nacional e internacional y activación de Laberint Cloud en el mismo pedido.</p><div class="pay">Paga: <b>equipo + fee anual</b></div></div></div>
+      <div class="front rv-3d" style="--d:5"><div class="mini"><div class="bar"></div><div class="blk" style="left:10px;top:28px;width:80%;height:22px"></div><div class="blk" style="left:10px;top:56px;width:18%;height:40px"></div><div class="blk dk" style="left:31%;top:56px;width:18%;height:40px"></div><div class="blk" style="left:52%;top:56px;width:18%;height:40px"></div><div class="blk" style="left:73%;top:56px;width:17%;height:40px"></div><div class="blk rd" style="left:10px;top:104px;width:34%;height:14px"></div><div class="ln" style="left:48%;top:109px;width:40%"></div></div><div class="tx"><div class="who">Corporativo</div><h3>Configurador de sala y cotización</h3><p>Tamaño de sala, plataforma (Teams, Zoom, Meet) y presupuesto. Entrega una propuesta en PDF y agenda la visita.</p><div class="pay">Paga: <b>proyecto por hitos</b></div></div></div>
+      <div class="front rv-3d" style="--d:6"><div class="mini"><div class="bar"></div><div class="blk" style="left:10px;top:28px;width:38%;height:30px"></div><div class="blk" style="left:52%;top:28px;width:38%;height:30px"></div><div class="blk" style="left:10px;top:64px;width:38%;height:30px"></div><div class="blk" style="left:52%;top:64px;width:38%;height:30px"></div><div class="blk dk" style="left:10px;top:102px;width:80%;height:16px"></div><div class="blk rd" style="left:10px;top:124px;width:26%;height:12px"></div></div><div class="tx"><div class="who">Educación</div><h3>Kits por aula y licitaciones</h3><p>Paquetes por tipo de aula, documentación técnica descargable y seguimiento de cada proceso en el CRM.</p><div class="pay">Paga: <b>orden de compra institucional</b></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 Sistema de gestión -->
+<section class="slide lt tex-dots" id="s-gestion" data-title="Sistema de gestión">
+  <div class="inner">
+    <div class="gest">
+      <div>
+        <div class="lbl rv">Motor 03 · sistema de gestión</div>
+        <h2 class="h2 rv" style="--d:1">Todo el negocio <span class="grad">en un solo panel.</span></h2>
+        <p class="lead rv" style="--d:2">Alquiler, ventas globales y licencias generan datos todos los días. El panel los une: la operación sabe qué entregar, comercial sabe a quién llamar y gerencia sabe qué estrategia está funcionando.</p>
+        <div class="mods">
+          <div class="rv" style="--d:3"><b>Reservas y flota</b><span>Calendario, estado de cada equipo, entregas y mantenimiento.</span></div>
+          <div class="rv" style="--d:4"><b>Pedidos y marketplaces</b><span>Amazon, Mercado Libre y tienda propia en una sola bandeja.</span></div>
+          <div class="rv" style="--d:5"><b>Licencias y renovaciones</b><span>Quién tiene software activo, cuándo vence y cobro automático.</span></div>
+          <div class="rv" style="--d:6"><b>CRM con HalconBot</b><span>Cada cotización, cada QR escaneado y cada aliado, por etapa.</span></div>
+          <div class="rv" style="--d:7"><b>Administración y facturación</b><span>Facturas, comisiones de aliados, cartera y cierre mensual.</span></div>
+          <div class="rv" style="--d:8"><b>Control de estrategias</b><span>Tablero semanal: campañas, canales y aliados con su resultado real.</span></div>
+        </div>
+      </div>
+      <div class="rv-3d tilt" style="--d:4">
+        <div class="dash">
+          <div class="hd"><div><b>Laberint · Panel de gestión</b><br><span>Lunes 14 de diciembre · semana 50</span></div><div class="tabs"><i class="on">Hoy</i><i>Flota</i><i>Pedidos</i><i>Licencias</i><i>Estrategias</i></div></div>
+          <div class="kp"><div><span>Reservas del mes</span><b>42</b><em>+18 % vs. nov.</em></div><div><span>Pedidos marketplaces</span><b>63</b><em>US$56.700</em></div><div><span>Licencias activas</span><b>1.240</b><em>97 % renovación</em></div><div><span>Ventas nacidas de alquiler</span><b>6</b><em>$84 M</em></div></div>
+          <div class="g2">
+            <div class="pnl"><h5>Ingresos por motor · últimas 12 semanas</h5><div class="bars"><i style="--h:40%;--i:1"></i><i style="--h:48%;--i:2"></i><i style="--h:44%;--i:3"></i><i style="--h:58%;--i:4"></i><i style="--h:62%;--i:5"></i><i style="--h:55%;--i:6"></i><i style="--h:70%;--i:7"></i><i style="--h:74%;--i:8"></i><i style="--h:68%;--i:9"></i><i style="--h:82%;--i:10"></i><i style="--h:88%;--i:11"></i><i class="r" style="--h:100%;--i:12"></i></div></div>
+            <div class="pnl"><h5>Estrategias · estado</h5><div class="row"><span>Google Ads Flex</span><b class="st ok">Rinde</b></div><div class="row"><span>Amazon Ads US</span><b class="st ok">Rinde</b></div><div class="row"><span>LinkedIn decisores</span><b class="st w">Ajustar</b></div><div class="row"><span>Aliados hoteles</span><b class="st ok">5 activos</b></div><div class="row"><span>Embajadores Note Board</span><b class="st w">En reclutamiento</b></div></div>
+          </div>
+          <div class="pnl" style="margin-top:8px"><h5>Hoy · entregas y renovaciones</h5><div class="row"><span>Hub 75" · Compensar · 8:00 a. m.</span><b class="st ok">Instalado</b></div><div class="row"><span>Note Board ×2 · Universidad de La Sabana</span><b class="st w">En ruta</b></div><div class="row"><span>Renovación licencia · Mazda · 12 equipos</span><b class="st ok">Cobrada</b></div></div>
+        </div>
+        <p class="mock-note">Vista de referencia del panel. Navegable en la demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 Simulador -->
+<section class="slide wh tex-lines" id="s-sim" data-title="Simulador">
   <div class="inner">
     <div class="sim">
       <div>
-        <div class="lbl rv">Simulador · la flota en números</div>
-        <h2 class="h2 rv" style="--d:1">Mueva los controles. <span class="grad">Esa es su nueva línea.</span></h2>
-        <p class="lead rv" style="--d:2">Una simulación para dimensionar el negocio de alquiler con equipos que ya tienen en inventario o en consignación de sus socios. Las tarifas son supuestos; ustedes las ajustan.</p>
+        <div class="lbl rv">Simulador · los tres motores en números</div>
+        <h2 class="h2 rv" style="--d:1">Mueva los controles. <span class="grad">Ese es el negocio nuevo.</span></h2>
+        <p class="lead rv" style="--d:2">Simulación para dimensionar el alquiler y la recurrencia por licencias con equipos que ya tienen o en consignación de sus socios. Las tarifas son supuestos; ustedes las ajustan.</p>
         <div class="ctrl rv" style="--d:3">
           <label><div class="lr"><span>Equipos en la flota Flex</span><b><span id="oA">10</span> equipos</b></div><input type="range" id="cA" min="3" max="40" value="10"></label>
           <label><div class="lr"><span>Días alquilados al mes por equipo</span><b><span id="oB">6</span> días</b></div><input type="range" id="cB" min="1" max="22" value="6"></label>
           <label><div class="lr"><span>Tarifa promedio por día</span><b id="oC">$700.000</b></div><input type="range" id="cC" min="250000" max="1500000" step="50000" value="700000"></label>
-          <label><div class="lr"><span>Clientes de alquiler que terminan comprando</span><b><span id="oD">15</span> %</b></div><input type="range" id="cD" min="0" max="40" value="15"></label>
+          <label><div class="lr"><span>Licencias de software activas (Note Board y Hub)</span><b><span id="oL">80</span> licencias</b></div><input type="range" id="cL" min="0" max="2000" step="10" value="80"></label>
+          <label><div class="lr"><span>Fee anual por licencia</span><b id="oF">$600.000</b></div><input type="range" id="cF" min="200000" max="3000000" step="50000" value="600000"></label>
         </div>
       </div>
       <div class="result rv-3d" style="--d:4">
-        <div class="k">Ingreso mensual por alquiler</div>
-        <div class="v" id="outV">$42.000.000</div>
-        <div class="v2"><span id="outY">$504.000.000</span> al año, sin contar la venta de equipos</div>
+        <div class="k">Ingreso mensual · alquiler + licencias</div>
+        <div class="v" id="outV">$46.000.000</div>
+        <div class="v2"><span id="outY">$552.000.000</span> al año, sin contar la venta de equipos</div>
         <div class="row">
-          <div><b id="outR">60</b><span>reservas al mes que entran por web, WhatsApp y aliados</span></div>
-          <div><b id="outS">9</b><span>ventas de sala al mes nacidas de un alquiler</span></div>
+          <div><b id="outR">$42.000.000</b><span>al mes por alquiler (<span id="outN">60</span> reservas)</span></div>
+          <div><b id="outS">$4.000.000</b><span>al mes por licencias de software, recurrente</span></div>
         </div>
-        <div class="note">Simulación. El ingreso es equipos × días × tarifa. Las ventas son reservas × porcentaje de conversión. No incluye costos de logística ni depreciación.</div>
+        <div class="note">Simulación. Alquiler: equipos × días × tarifa. Licencias: licencias activas × fee anual ÷ 12. No incluye costos de logística, comisiones de marketplace ni depreciación.</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 08 El sistema -->
-<section class="slide wh tex-lines" id="s-sistema" data-title="El sistema">
+<!-- 13 Demo -->
+<section class="slide wh tex-lines glow-tr" id="s-demo" data-title="Demo navegable">
   <div class="inner">
-    <div class="lbl rv">Cómo funciona el sistema completo</div>
-    <h2 class="h2 rv" style="--d:1">De la búsqueda en Google <em>a la sala instalada.</em> Un sistema que trabaja para ustedes.</h2>
-    <div class="sys">
-      <i class="ln"></i>
-      <div class="step rv" style="--d:2"><div class="dot"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><b>Atraer</b><span>Google Ads por intención, LinkedIn a decisores, reels de demo.</span></div>
-      <div class="step rv" style="--d:3"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8"/></svg></div><b>Convencer</b><span>Landing Flex con catálogo, cotizador y reserva. Página Note Board con demo.</span></div>
-      <div class="step rv" style="--d:4"><div class="dot"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><b>Cotizar 24/7</b><span>HalconBot en WhatsApp cotiza, agenda y califica. Es también el CRM.</span></div>
-      <div class="step rv" style="--d:5"><div class="dot"><svg viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><b>Entregar</b><span>Logística, instalación y soporte de Laberint: la parte que ya dominan.</span></div>
-      <div class="step rv" style="--d:6"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7"/></svg></div><b>Multiplicar</b><span>Cada QR del Note Board lleva a una página Laberint. Cada asistente, un contacto nuevo.</span></div>
-      <div class="step rv" style="--d:7"><div class="dot"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div><b>Vender</b><span>El alquiler se abona a la compra. Su asesor cierra con la conversación ya abierta.</span></div>
-    </div>
-    <div class="insight rv" style="--d:8"><div class="n">×20</div><p><b>El Note Board se demuestra solo.</b> Cada taller con veinte asistentes son veinte personas que vieron funcionar la tecnología y escanearon un QR de Laberint. We Rock convierte cada uno de esos escaneos en un contacto comercial.</p></div>
-  </div>
-</section>
-
-<!-- 09 Aliados -->
-<section class="slide wh tex-grid glow-bl" id="s-aliados" data-title="Aliados">
-  <div class="inner">
-    <div class="lbl rv">Programa de aliados</div>
-    <h2 class="h2 rv" style="--d:1">Quien ya tiene la sala, <span class="grad">vende la tecnología.</span></h2>
-    <p class="lead rv" style="--d:2">Los equipos de Laberint se usan en espacios de otros, y esos espacios pueden convertirse en su fuerza de ventas: una comisión por reserva referida, un kit de aliado y una página propia para cada uno. We Rock diseña el programa, recluta a los aliados y hace el seguimiento semana a semana.</p>
-    <div class="allies">
-      <div class="card rv" style="--d:3"><div class="who">Espacios</div><h3>Hoteles, centros de convenciones y coworkings</h3><p>Ya alquilan la sala. Con Laberint Flex alquilan la sala equipada y ganan por cada reserva.</p><div class="pct">10 %<small>comisión sugerida por reserva referida</small></div></div>
-      <div class="card rv" style="--d:4"><div class="who">Eventos</div><h3>Productoras BTL, organizadores y agencias de eventos</h3><p>Necesitan pantallas, cámaras y audio en cada evento y valoran un proveedor confiable que llegue instalado.</p><div class="pct">10 %<small>comisión o tarifa de aliado preferente</small></div></div>
-      <div class="card rv" style="--d:5"><div class="who">Educación y consultoría</div><h3>Universidades, facilitadores y consultores</h3><p>Dan talleres todos los días. El Note Board les resuelve la memoria de cada sesión.</p><div class="pct">Note Board<small>programa de embajadores con equipo en comodato</small></div></div>
-    </div>
-    <p class="src rv" style="--d:6">Los porcentajes son una propuesta de arranque; se definen con Laberint según su margen por línea.</p>
-  </div>
-</section>
-
-<!-- 10 Benchmark -->
-<section class="slide lt noise-lt" id="s-bench" data-title="Referentes">
-  <div class="inner">
-    <div class="lbl rv">Referentes reales</div>
-    <h2 class="h2 rv" style="--d:1">Quién ya lo hace, <span class="grad">y quién lo hizo mal.</span></h2>
-    <div class="bench">
-      <div class="card rv" style="--d:2"><div class="where">Estados Unidos</div><h3>Rentacomputer</h3><p>Alquiler a corto plazo de equipos AV, pantallas y salas de reunión para empresas. Vende "pilotos" para que el cliente pruebe antes de estandarizar.</p><a href="https://www.rentacomputer.com/industries/enterprise" target="_blank" rel="noopener">Ver sitio <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
-      <div class="card rv" style="--d:3"><div class="where">Reino Unido · Australia</div><h3>Hire Intelligence</h3><p>Líder en alquiler de tecnología a corto plazo. Su promesa: cotización en 20 minutos; entrega, instalación, prueba y soporte en sitio.</p><a href="https://hire-intelligence.co.uk" target="_blank" rel="noopener">Ver sitio <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
-      <div class="card rv" style="--d:4"><div class="where">Bogotá</div><h3>Corferias</h3><p>Publica un catálogo de servicios de alquiler para expositores, con equipos audiovisuales. La demanda existe; Laberint puede ser la oferta especializada en salas.</p><a href="https://corferias.com/pdf/catalogo-servicios-alquiler-2026.pdf" target="_blank" rel="noopener">Ver catálogo <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
-      <div class="card rv" style="--d:5"><div class="where">Global</div><h3>Logitech Scribe</h3><p>Cámara que transmite un tablero a la videollamada por US$1.299. Solo transmite: no genera QR ni graba la charla. El Note Board hace más por el mismo dolor.</p><a href="https://www.logitech.com/en-us/business/shop/p/scribe.960-001332" target="_blank" rel="noopener">Ver producto <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
-      <div class="card fail rv" style="--d:6"><div class="where">El que falló · Reino Unido</div><h3>Kaptivo</h3><p>Pionero de la cámara de tablero. Fue comprado por Lifesize, descontinuado en 2022 y su nube apagada. La lección que aplicamos con Laberint: un buen producto necesita canal, servicio y marca para durar.</p><a href="https://sharetheboard.com/kaptivo-fix" target="_blank" rel="noopener">Leer el caso <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
-    </div>
-    <p class="src rv" style="--d:7">Fuentes: sitios de cada empresa; <a href="https://www.techtarget.com/searchunifiedcommunications/news/252501035/Logitech-launches-video-conferencing-whiteboard-camera" target="_blank" rel="noopener">TechTarget</a> sobre Scribe y Kaptivo; <a href="https://www.cdw.com/product/lifesize-kaptivo-whiteboard-camera-system/5959924" target="_blank" rel="noopener">CDW</a> (descontinuado el 15 de julio de 2022).</p>
-  </div>
-</section>
-
-<!-- 11 Canales -->
-<section class="slide lt tex-dots" id="s-canales" data-title="Canales">
-  <div class="inner">
-    <div class="lbl rv">Marketing por canal</div>
-    <h2 class="h2 rv" style="--d:1">Cada canal con un trabajo. <em>Ninguno de adorno.</em></h2>
-    <div class="chan">
-      <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>Google Ads</h3><p>Captura a quien ya busca: "alquiler pantalla interactiva Bogotá", "equipos para evento corporativo", "sala de videoconferencia". Intención pura.</p><div class="meta"><span>Búsqueda</span><span>Bogotá y Sabana</span><span>Landing Flex</span></div></div>
-      <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7v.5M12 17v-4a2 2 0 0 1 4 0v4"/></svg></div><h3>LinkedIn Ads</h3><p>Llega a gerentes de TI, compras, talento humano y gerentes generales de empresas de 50 a 1.000 empleados. Mensaje: la sala sin capital.</p><div class="meta"><span>Decisores</span><span>Sala Flex</span><span>Note Board</span></div></div>
-      <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></div><h3>Contenido y reels de demo</h3><p>El Note Board en acción, 30 segundos. Instagram y LinkedIn con la marca en modo producto, no en modo catálogo.</p><div class="meta"><span>8 piezas al mes</span><span>Reels</span><span>Carruseles</span></div></div>
-      <div class="card rv" style="--d:5"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>HalconBot, el CRM incluido</h3><p>Cotiza alquileres 24/7, agenda demos, etiqueta cada contacto por etapa y avisa al asesor. Prueba real en Vanity: 74 % de los mensajes resueltos por IA.</p><div class="meta"><span>WhatsApp con IA</span><span>Base de datos</span><span>Envíos por segmento</span></div></div>
-      <div class="card rv" style="--d:6"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Visibilidad en IA (AEO)</h3><p>Cuando alguien le pregunte a ChatGPT o Gemini dónde alquilar una pantalla interactiva en Bogotá, la respuesta debe ser Laberint. Opcional.</p><div class="meta"><span>ChatGPT</span><span>Gemini</span><span>Opcional</span></div></div>
-      <div class="card rv" style="--d:7"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM4 20h16"/><path d="M9 9l3 3 3-3"/></svg></div><h3>Motor comercial y aliados</h3><p>Prospección directa a los 200 espacios y productoras que más alquilan en Bogotá, comité semanal con su equipo y seguimiento de cada oportunidad en el CRM.</p><div class="meta"><span>Prospección</span><span>Comité semanal</span><span>Aliados</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 12 Mockups -->
-<section class="slide lt tex-lines glow-tr" id="s-mocks" data-title="Así se ve">
-  <div class="inner">
-    <div class="lbl rv">Así se ve en la mano del cliente</div>
-    <h2 class="h2 rv" style="--d:1">Cotizar una sala <span class="grad">debería ser así de fácil.</span></h2>
-    <div class="mocks">
-      <div class="rv-3d tilt" style="--d:2"><div class="wa"><div class="hd"><div class="av">L</div><div><b>Laberint Flex</b><span>HalconBot · responde en segundos</span></div></div><div class="msgs">
-        <div class="m out" style="--d:0">Hola, necesito una pantalla táctil grande para un taller el jueves, somos 14.<small>9:02</small></div>
-        <div class="m in" style="--d:1">¡Hola! Para 14 personas te recomiendo el Laberint Hub de 75" con cámara y micrófonos. ¿El taller es presencial o híbrido?<small>9:02</small></div>
-        <div class="m out" style="--d:2">Híbrido, hay 4 en Medellín.<small>9:03</small></div>
-        <div class="m in" style="--d:3">Perfecto. Te propongo el Hub 75" + Note Board para que los de Medellín vean el tablero en vivo y todos se lleven las notas con un QR. Jueves 18, entrega 8 a. m. ¿Te envío la cotización y el enlace de pago?<small>9:03</small></div>
-        <div class="m out" style="--d:4">Sí, por favor 🙌<small>9:04</small></div>
-      </div></div><p class="mock-note">HalconBot cotiza, agenda y guarda el contacto en el CRM.</p></div>
-      <div class="rv-3d tilt" style="--d:3"><div class="phone"><div class="notch"></div><div class="scr">
-        <div class="hero"><small>Note Board</small><b>Lo que escribas, se queda con todos.</b><span>Transmite, graba y comparte por QR.</span></div>
-        <div class="mini"><i></i><i></i><i></i></div>
-        <div class="list"><div><b>Ver demo de 40 segundos</b><span>▶</span></div><div><b>Alquilar por un día</b><span>→</span></div><div><b>Comprar para mi sala</b><span>→</span></div></div>
-        <div class="cta">Hablar con un asesor</div>
-      </div></div><p class="mock-note">Página del Note Board, a donde llega cada QR.</p></div>
-      <div class="rv" style="--d:4">
-        <div class="card" style="padding:26px"><div class="lbl" style="margin-bottom:10px">Lo que se construye</div><ul style="list-style:none;display:grid;gap:10px;font-size:14px;color:var(--ink2)">
-          <li><b>Landing Laberint Flex</b> con catálogo, cotizador y reserva, dentro de laberint.co.</li>
-          <li><b>Página Note Board</b> con demo interactiva y la página de notas con marca para cada QR.</li>
-          <li><b>HalconBot</b> configurado con el catálogo, tarifas y agenda de Laberint.</li>
-          <li><b>Video demo</b> del Note Board y dos reels de lanzamiento.</li>
-          <li><b>Submarca Flex</b>: nombre, identidad de la línea y piezas comerciales.</li>
-          <li><b>Kit de aliados</b>: presentación, acuerdo y página de referidos.</li>
-        </ul></div>
+    <div class="demo-hero">
+      <div>
+        <div class="lbl rv">Así se vería · demo navegable</div>
+        <h2 class="h2 rv" style="--d:1">No se lo contamos. <span class="grad">Se lo mostramos.</span></h2>
+        <p class="lead rv" style="--d:2">Construimos una demo navegable de su nuevo negocio: el sitio con los cuatro frentes, la reserva Flex, la tienda del Note Board con licencia y el panel de gestión. Ábrala en el computador o en el celular.</p>
+        <div class="demo-list rv" style="--d:3">
+          <a href="demo/" target="_blank" rel="noopener"><i>1</i><div><b>Home de Laberint</b><span>Tres motores, cuatro frentes, un solo sitio</span></div><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+          <a href="demo/flex.html" target="_blank" rel="noopener"><i>2</i><div><b>Laberint Flex</b><span>Catálogo con tarifas por día, semana y licencia; reserva en 3 pasos</span></div><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+          <a href="demo/noteboard.html" target="_blank" rel="noopener"><i>3</i><div><b>Tienda Note Board</b><span>Compra en pesos o dólares con licencia anual y botón a marketplaces</span></div><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+          <a href="demo/gestion.html" target="_blank" rel="noopener"><i>4</i><div><b>Panel de gestión</b><span>Reservas, flota, pedidos, licencias, CRM y control de estrategias</span></div><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a>
+        </div>
+        <div class="rv" style="--d:4;margin-top:22px"><a class="btn" href="demo/" target="_blank" rel="noopener">Abrir la demo <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+      </div>
+      <div class="devs rv-3d" style="--d:3">
+        <div class="device-browser tilt"><div class="db-bar"><div class="db-dots"><span class="r"></span><span class="y"></span><span class="g"></span></div><div class="db-url">laberint.co</div></div>
+          <div class="db-home"><div class="nv"><span>LABERINT</span><span>Corporativo · Educación · <b style="color:var(--red)">Flex</b> · Note Board</span></div><div class="hr">Reuniones que funcionan.<small>Equipos para comprar, alquilar o llevarse al mundo.</small></div><div class="tri"><div><i></i>Alquila por días</div><div><i></i>Note Board global</div><div><i></i>Equipa tu sala</div></div></div></div>
+        <div class="phone tilt"><div class="notch"></div><div class="scr"><div class="hero"><small>Note Board</small><b>US$899</b><span>+ licencia anual Laberint Cloud</span></div><div class="mini"><i></i><i></i><i></i></div><div class="cta">Comprar</div></div></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 13 Ruta -->
-<section class="slide wh tex-grid" id="s-ruta" data-title="Hoja de ruta">
-  <div class="inner">
-    <div class="lbl rv">Hoja de ruta · 4 meses</div>
-    <h2 class="h2 rv" style="--d:1">Del acuerdo a la primera sala alquilada <span class="grad">en seis semanas.</span></h2>
-    <div class="phases">
-      <div class="phase rv" style="--d:2"><div class="ph-n">01</div><div class="ph-t">Mes 1 · Cimientos</div><h3>Construir la puerta</h3><ul><li>Submarca Laberint Flex y tarifas por modalidad</li><li>Landing Flex con cotizador y reserva</li><li>Página y video demo del Note Board</li><li>HalconBot con catálogo y agenda</li><li>Kit de aliados</li></ul><div class="goal"><b>Meta:</b> todo en línea el día 30.</div></div>
-      <div class="phase rv" style="--d:3"><div class="ph-n">02</div><div class="ph-t">Mes 2 · Lanzamiento</div><h3>Encender los canales</h3><ul><li>Google Ads y LinkedIn Ads al aire</li><li>Primeros 8 contenidos y reels de demo</li><li>Prospección a 50 espacios y productoras</li><li>Primeros 5 aliados firmados</li></ul><div class="goal"><b>Meta:</b> 20 cotizaciones y las primeras reservas.</div></div>
-      <div class="phase rv" style="--d:4"><div class="ph-n">03</div><div class="ph-t">Mes 3 · Tracción</div><h3>Demostrar con datos</h3><ul><li>Optimización de campañas con datos reales</li><li>Programa de embajadores Note Board</li><li>Primer evento propio: "La sala del futuro" para 40 decisores</li><li>Casos de los primeros clientes</li></ul><div class="goal"><b>Meta:</b> 40 reservas al mes y la primera venta nacida de un alquiler.</div></div>
-      <div class="phase rv" style="--d:5"><div class="ph-n">04</div><div class="ph-t">Mes 4 · Escala</div><h3>Repetir lo que funciona</h3><ul><li>Sala Flex por suscripción a cartera actual</li><li>AEO: Laberint como respuesta en la IA</li><li>Alianzas con hoteles y centros de convenciones</li><li>Tablero mensual de resultados</li></ul><div class="goal"><b>Meta:</b> el sistema paga su propio costo.</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 14 Casos -->
+<!-- 15 Casos -->
 <section class="slide wh noise-lt aurora aurora-l" id="s-casos" data-title="Casos">
   <svg class="brand-mark" style="bottom:-80px;left:-60px;transform:rotate(-8deg)" viewBox="0 0 100 140" aria-hidden="true"><polygon points="55,0 10,60 40,60 25,140 90,50 55,50"/></svg>
   <div class="inner">
@@ -643,76 +709,51 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     <div class="cases">
       <div class="case lead-case rv" style="--d:2"><div class="who">David Higuera · We Rock</div><div class="n">+15 <small>años</small></div><p>Más de 15 años en estrategia digital, dirigiendo marcas, comercio electrónico y marketing. We Rock, fundada en 2018, diseña y opera sistemas de crecimiento para empresas.</p></div>
       <div class="case rv" style="--d:3"><div class="who">Vanity · Bogotá</div><div class="n">$7 M <small>→</small> $24 M</div><p>Ventas mensuales con HalconBot. En una semana, 1.954 mensajes y solo 682 con intervención humana: 74 % resueltos por IA.</p><div class="s">Datos del cliente, 2026</div></div>
-      <div class="case rv" style="--d:4"><div class="who">Boxi Sleep · Colombia</div><div class="n">~200 <small>unidades/mes</small></div><p>Como director de marketing, desarrollo y comercial: ~$320 millones al mes, finalista eCommerce Awards Colombia 2017 e inversión de Axon Partners.</p><div class="s">Revista P&amp;M, abril 2017</div></div>
+      <div class="case rv" style="--d:4"><div class="who">Boxi Sleep · Colombia</div><div class="n">~200 <small>unidades/mes</small></div><p>Como director de marketing, desarrollo y comercial: ~$320 millones al mes en ecommerce, finalista eCommerce Awards Colombia 2017 e inversión de Axon Partners.</p><div class="s">Revista P&amp;M, abril 2017</div></div>
       <div class="case rv" style="--d:5"><div class="who">Remarkable · Australia</div><div class="n">Oro <small>MUSE</small></div><p>Oro MUSE Creative Awards en diseño y desarrollo web accesible, nivel WCAG AAA, con Think Creative Agency.</p><div class="s">MUSE Creative Awards 2025</div></div>
     </div>
   </div>
 </section>
 
-<!-- 15 Inversión -->
+<!-- 16 Inversión -->
 <section class="slide lt tex-dots" id="s-inversion" data-title="Inversión">
   <div class="inner">
-    <div class="lbl rv">Inversión · plan de 4 meses</div>
+    <div class="lbl rv">Inversión · arranque de 4 meses, resultados desde la semana 6</div>
     <h2 class="h2 rv" style="--d:1">Todo desglosado. <span class="grad">Nada escondido.</span></h2>
     <div class="inv-wrap rv-3d" style="--d:3"><table class="inv" id="inv"></table>
-      <p class="inv-foot">Implementación de pago único por hitos 50 / 30 / 20 y servicios mensuales desde el mes 2, cuando ya hay qué promocionar. Valores en pesos colombianos, antes de IVA. Configuración de <b>HalconBot y el CRM</b> incluida sin costo, aporte de We Rock. El plan de HalconBot (Growth, US$89 al mes) y la pauta se pagan directo. <b>AEO</b> opcional: $1.200.000 al mes. El <b>modelo aliado</b> de la siguiente diapositiva cambia los servicios mensuales; la implementación es igual en ambos.</p>
+      <p class="inv-foot">Implementación de pago único por hitos 50 / 30 / 20 y servicios mensuales desde el mes 2, cuando ya hay qué promocionar. Valores en pesos colombianos, antes de IVA. Configuración de <b>HalconBot y el CRM</b> incluida sin costo, aporte de We Rock. Plan de HalconBot (Growth, US$89 al mes), plan de vendedor de Amazon (US$39,99 al mes) y pauta se pagan directo. <b>AEO</b> opcional: $1.200.000 al mes. Los servicios mensuales se pagan por <b>modelo fee</b> (esta tabla) o por <b>modelo aliado</b> (siguiente diapositiva); la implementación es igual en ambos.</p>
     </div>
   </div>
 </section>
 
-<!-- 16 Modelo aliado -->
-<section class="slide wh tex-grid glow-bl" id="s-aliado" data-title="Modelo aliado">
+<!-- Dos modelos -->
+<section class="slide wh tex-grid glow-bl" id="s-modelo" data-title="Dos modelos">
   <div class="inner">
-    <div class="model">
-      <div>
-        <div class="lbl rv">El modelo que propusimos ayer</div>
-        <h2 class="h2 rv" style="--d:1">Aliados de verdad: <span class="grad">un fee que cubre costos y ganamos cuando venden.</span></h2>
-        <p class="lead rv" style="--d:2">En vez de los $5.000.000 mensuales del plan clásico, We Rock cobra un fee base de $3.000.000 que cubre el equipo y los costos, más un 8 % de las ventas de alquiler y Note Board que entren por el sistema (web, HalconBot, campañas y aliados, todo registrado en el CRM).</p>
-        <div class="model-list rv" style="--d:3">
-          <div><i>1</i><span><b>Mismo alcance.</b> Los cuatro servicios mensuales completos, sin recortes.</span></div>
-          <div><i>2</i><span><b>Punto de equilibrio en $25.000.000 de ventas al mes.</b> Por debajo, el modelo aliado les cuesta menos; por encima, crecemos juntos.</span></div>
-          <div><i>3</i><span><b>Compromiso de 4 meses</b> y revisión del porcentaje al sexto, con los datos sobre la mesa.</span></div>
-        </div>
-      </div>
-      <div class="rv-3d" style="--d:4">
-        <div class="seg" role="tablist"><button class="act" data-v="10000000">Ventas: $10 M</button><button data-v="25000000">$25 M</button><button data-v="60000000">$60 M</button></div>
-        <label style="display:block;margin-bottom:6px"><div class="lr" style="display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:8px"><span>Ventas mensuales que entran por el sistema</span><b id="oV" style="color:var(--red)">$10.000.000</b></div><input type="range" id="cV" min="0" max="100000000" step="1000000" value="10000000"></label>
-        <div class="cmp">
-          <div class="card" id="cardC"><span class="tag">Conviene</span><div class="t">Plan clásico</div><div class="v">$5.000.000<small> / mes</small></div><p>Fee fijo por los cuatro servicios. Sin participación en ventas.</p></div>
-          <div class="card" id="cardA"><span class="tag">Conviene</span><div class="t">Modelo aliado</div><div class="v" id="vA">$3.800.000<small> / mes</small></div><p>$3.000.000 de base + 8 % de <span id="vS">$10.000.000</span> en ventas.</p></div>
-        </div>
-        <p class="src">Las ventas se miden sobre el valor facturado antes de IVA de cada reserva o venta registrada en el CRM. La implementación es igual en ambos modelos.</p>
-      </div>
+    <div class="lbl rv">Dos formas de trabajar juntos · Laberint elige una</div>
+    <h2 class="h2 rv" style="--d:1">Modelo fee <span class="grad">o modelo aliado.</span></h2>
+    <p class="lead rv" style="--d:2">La implementación es igual en los dos. Lo que cambia es cómo se paga el equipo de We Rock cada mes: un fee fijo, o una base que cubre costos más un porcentaje de todo lo que venda el sistema, sin techo.</p>
+    <div class="two">
+      <div class="card rv-3d" style="--d:3"><div class="t">Modelo fee</div><div class="v">$6.100.000<small> / mes</small></div><p>Los cinco servicios mensuales por un valor fijo: dirección y motor comercial, Google Ads, LinkedIn y Meta Ads, marketplaces y Amazon Ads, contenido. Sin participación en ventas.</p><div class="pay">Para quien prefiere <b>un costo cerrado</b>.</div></div>
+      <div class="card rv-3d win" style="--d:4"><span class="tag">El que propusimos</span><div class="t">Modelo aliado</div><div class="v">$3.700.000<small> / mes</small> <em>+ 8 % de ventas</em></div><p>Mismos cinco servicios. La base cubre el equipo y los costos; el 8 % se calcula sobre todas las ventas de alquiler, Note Board y licencias que entren por el sistema (web, marketplaces, HalconBot, campañas y aliados), registradas en el panel. Sin techo: crecemos juntos.</p><div class="pay">Para quien quiere <b>un socio con piel en el juego</b>.</div></div>
     </div>
+    <div class="calc2 rv" style="--d:5"><div class="lr"><span>Ejemplo: con <b id="oV">$10.000.000</b> de ventas al mes, el modelo aliado paga <b id="vA">$4.500.000</b> ese mes</span></div><input type="range" id="cV" min="0" max="150000000" step="1000000" value="10000000"></div>
+    <p class="src rv" style="--d:6">Ventas medidas sobre el valor facturado antes de IVA. Acompañamiento inicial de 4 meses, con resultados medibles desde la semana 6 y revisión conjunta con los datos del panel.</p>
   </div>
 </section>
 
-<!-- 17 Por qué We Rock -->
-<section class="slide lt tex-lines" id="s-why" data-title="Por qué We Rock">
-  <div class="inner">
-    <div class="lbl rv">Por qué We Rock</div>
-    <h2 class="h2 rv" style="--d:1">No somos una agencia. <em>Operamos el sistema con ustedes.</em></h2>
-    <div class="why">
-      <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div><h3>Pensamos en negocio</h3><p>Antes que en piezas. Un simulador de flota y un modelo aliado dicen más de cómo trabajamos que cualquier portafolio.</p></div>
-      <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8M7 9h6M7 13h10"/></svg></div><h3>Construimos y operamos</h3><p>Marca, web, HalconBot, campañas, contenido y motor comercial, con un solo equipo que trabaja junto al suyo en un comité semanal.</p></div>
-      <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Tecnología propia</h3><p>HalconBot es nuestro. Lo configuramos, lo entrenamos con su catálogo y lo mejoramos cada semana.</p></div>
-      <div class="card rv" style="--d:5"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Piel en el juego</h3><p>El modelo aliado existe porque creemos en el negocio: We Rock gana cuando Laberint gana.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- 18 Cierre -->
+<!-- Cierre -->
 <section class="slide lt tex-dots aurora" id="s-cierre" data-title="Siguiente paso">
   <div class="inner">
-    <div class="lbl rv">Siguiente paso</div>
-    <h2 class="h2 rv" style="--d:1">Tres pasos y la primera sala <em>sale alquilada.</em></h2>
-    <div class="steps">
-      <div class="card rv" style="--d:2"><div class="num">01</div><h3>Elegir el modelo</h3><p>Clásico o aliado. Una llamada de 30 minutos para ajustar tarifas de alquiler y porcentajes.</p></div>
-      <div class="card rv" style="--d:3"><div class="num">02</div><h3>Firmar y arrancar</h3><p>Acuerdo de 4 meses, primer hito de implementación y sesión de arranque con el equipo de Laberint.</p></div>
-      <div class="card rv" style="--d:4"><div class="num">03</div><h3>Día 30: todo en línea</h3><p>Landing Flex, Note Board, HalconBot y video listos. Día 45: primeras reservas.</p></div>
+    <div class="lbl rv">Siguiente paso · agilidad</div>
+    <h2 class="h2 rv" style="--d:1">Día 30 todo en línea. <em>Semana 6, primeras reservas.</em></h2>
+    <div class="steps steps4">
+      <div class="card rv" style="--d:2"><div class="num">00</div><h3>Esta semana · decidir</h3><p>Fee o aliado. Una llamada de 30 minutos para fijar tarifas de alquiler, fee de licencia y porcentajes, y arrancamos al día siguiente.</p></div>
+      <div class="card rv" style="--d:3"><div class="num">01</div><h3>Días 1 a 30 · plataforma</h3><p>Submarca Flex, sitio por servicio, tienda Note Board con licencia, panel de gestión, HalconBot, video y kit de aliados. Entregas semanales, no una sola al final.</p></div>
+      <div class="card rv" style="--d:4"><div class="num">02</div><h3>Semanas 5 y 6 · ventas</h3><p>Google y LinkedIn Ads al aire, alta en Amazon y Mercado Libre, primeros contenidos y cinco aliados firmados. Primeras reservas y primer listing activo.</p></div>
+      <div class="card rv" style="--d:5"><div class="num">03</div><h3>Desde la semana 7 · escala</h3><p>Amazon Ads, embajadores Note Board, licencias a la cartera instalada y tablero de control en gerencia. Lo que funciona se repite; lo que no, se ajusta esa misma semana.</p></div>
     </div>
-    <div class="rv" style="--d:5"><a class="btn" href="https://wa.me/573125766056?text=Hola%20David,%20vimos%20la%20propuesta%20para%20Laberint%20y%20queremos%20avanzar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Hablar con David</a></div>
-    <div class="contact rv" style="--d:6"><div><b>David Higuera</b>Director · We Rock</div><div><b>+57 312 576 6056</b>WhatsApp</div><div><b>davidh@werock.space</b>werock.space · Bogotá</div></div>
+    <div class="rv" style="--d:6;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://wa.me/573125766056?text=Hola%20David,%20vimos%20la%20propuesta%20para%20Laberint%20y%20queremos%20avanzar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Hablar con David</a><a class="btn btn-ghost" href="demo/" target="_blank" rel="noopener">Volver a ver la demo</a></div>
+    <div class="contact rv" style="--d:7"><div><b>David Higuera</b>Director · We Rock</div><div><b>+57 312 576 6056</b>WhatsApp</div><div><b>davidh@werock.space</b>werock.space · Bogotá</div></div>
   </div>
   <div class="foot">We Rock · Firma de crecimiento estratégico · Propuesta válida por 30 días · Diciembre 2026</div>
 </section>
@@ -724,14 +765,11 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cop=v=>'$'+Math.round(v).toLocaleString('es-CO');
 
-  // QR decorativo
-  (function(){const q=$('qr');if(!q)return;const seed=[1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1];q.innerHTML=seed.map(b=>'<i class="'+(b?'':'o')+'"></i>').join('');})();
-
   // Tabla de inversión: las sumas se calculan aquí para que nunca se descuadren
   const split=v=>[v*.5,v*.3,v*.2,0];
-  const G1=[['Submarca Laberint Flex y Note Board','nombre de línea, identidad y piezas de venta',split(1800000)],['Landing Laberint Flex','catálogo, cotizador y reserva en laberint.co',split(4200000)],['Página y demo Note Board','demo interactiva, página de notas con marca para el QR',split(1600000)],['Video demo Note Board y 2 reels','1 jornada de producción, edición y versiones',[1600000,0,0,0]],['Kit de aliados','presentación, acuerdo y página de referidos',[700000,0,0,0]],['HalconBot y CRM','configuración y entrenamiento · aporte de We Rock',null]];
-  const G2=[['Dirección estratégica y motor comercial','comité semanal, prospección, aliados y seguimiento',[0,1600000,1600000,1600000]],['Google Ads','gestión y optimización de campañas',[0,1100000,1100000,1100000]],['LinkedIn Ads y Meta Ads','gestión de ambas plataformas',[0,1000000,1000000,1000000]],['Contenido','8 piezas al mes: reels de demo, LinkedIn, carruseles',[0,1300000,1300000,1300000]]];
-  const G3=[['Pauta Google Ads','sugerida · pago directo a Google',[0,1500000,1500000,1500000]],['Pauta LinkedIn Ads','sugerida · pago directo a LinkedIn',[0,1200000,1200000,1200000]],['Pauta Meta Ads','sugerida · pago directo a Meta',[0,600000,600000,600000]],['HalconBot plan Growth','US$89 al mes · TRM de referencia $4.200',[0,374000,374000,374000]]];
+  const G1=[['Submarca Laberint Flex y Note Board','nombre de línea, identidad y piezas de venta',split(1800000)],['Sitio por servicio: Flex y corporativo','catálogo con reserva y pago, configurador de sala, kits educativos',split(4200000)],['Tienda Note Board internacional','compra en pesos o dólares, licencia anual, envíos, página de notas del QR',split(3800000)],['Alta y listings en marketplaces','Amazon y Mercado Libre: cuenta, listings, contenido A+, catálogo',split(1600000)],['Sistema de gestión (panel)','reservas y flota, pedidos, licencias, facturación, control de estrategias',split(4600000)],['Video demo Note Board y 2 reels','1 jornada de producción, edición y versiones',[1600000,0,0,0]],['Kit de aliados','presentación, acuerdo y página de referidos',[700000,0,0,0]],['HalconBot y CRM','configuración y entrenamiento · aporte de We Rock',null]];
+  const G2=[['Dirección estratégica y motor comercial','comité semanal, prospección, aliados y control de estrategias',[0,1600000,1600000,1600000]],['Google Ads','gestión y optimización de campañas',[0,1100000,1100000,1100000]],['LinkedIn Ads y Meta Ads','gestión de ambas plataformas',[0,1000000,1000000,1000000]],['Marketplaces y Amazon Ads','gestión de cuenta, listings, reseñas y pauta en Amazon',[0,1100000,1100000,1100000]],['Contenido','8 piezas al mes: reels de demo, LinkedIn, carruseles',[0,1300000,1300000,1300000]]];
+  const G3=[['Pauta Google Ads','sugerida · pago directo a Google',[0,1500000,1500000,1500000]],['Pauta LinkedIn Ads','sugerida · pago directo a LinkedIn',[0,1200000,1200000,1200000]],['Pauta Amazon Ads','sugerida · US$300 al mes · pago directo a Amazon',[0,1260000,1260000,1260000]],['Pauta Meta Ads','sugerida · pago directo a Meta',[0,600000,600000,600000]],['HalconBot plan Growth','US$89 al mes · TRM de referencia $4.200',[0,374000,374000,374000]],['Plan vendedor Amazon','US$39,99 al mes · pago directo',[0,168000,168000,168000]]];
   const sum=g=>[0,1,2,3].map(i=>g.reduce((a,r)=>a+(r[2]?r[2][i]:0),0));
   const add=(...a)=>[0,1,2,3].map(i=>a.reduce((s,x)=>s+x[i],0));
   const tot=a=>a.reduce((x,y)=>x+y,0);
@@ -772,20 +810,19 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 
   // Carruseles en celular
   (function(){const arrow='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
-    document.querySelectorAll('.stats,.allies,.bench,.chan,.phases,.cases,.why,.steps').forEach(g=>{const n=g.children.length;if(n<3)return;g.classList.add('m-swipe');const h=document.createElement('div');h.className='swipe-hint';h.setAttribute('aria-hidden','true');h.innerHTML='<span>Desliza</span>'+arrow+'<span class="bar2"><i></i></span><b>1 / '+n+'</b>';g.parentNode.insertBefore(h,g);const bar=h.querySelector('i'),num=h.querySelector('b');bar.style.setProperty('--w',(100/n)+'%');g.addEventListener('scroll',()=>{const max=g.scrollWidth-g.clientWidth,p=max>0?g.scrollLeft/max:0,i=Math.round(p*(n-1));num.textContent=(i+1)+' / '+n;bar.style.setProperty('--x',(p*(n-1)*100)+'%');},{passive:true});});
+    document.querySelectorAll('.ctx-r,.sol,.fronts,.cases,.steps').forEach(g=>{const n=g.children.length;if(n<3)return;g.classList.add('m-swipe');const h=document.createElement('div');h.className='swipe-hint';h.setAttribute('aria-hidden','true');h.innerHTML='<span>Desliza</span>'+arrow+'<span class="bar2"><i></i></span><b>1 / '+n+'</b>';g.parentNode.insertBefore(h,g);const bar=h.querySelector('i'),num=h.querySelector('b');bar.style.setProperty('--w',(100/n)+'%');g.addEventListener('scroll',()=>{const max=g.scrollWidth-g.clientWidth,p=max>0?g.scrollLeft/max:0,i=Math.round(p*(n-1));num.textContent=(i+1)+' / '+n;bar.style.setProperty('--x',(p*(n-1)*100)+'%');},{passive:true});});
   })();
 
-  // Simulador de flota
+  // Simulador de los tres motores
   const rng=[...document.querySelectorAll('input[type=range]')];
   const paint=r=>r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%');
-  function sim(){const A=+$('cA').value,B=+$('cB').value,C=+$('cC').value,D=+$('cD').value;$('oA').textContent=A;$('oB').textContent=B;$('oC').textContent=cop(C);$('oD').textContent=D;const v=A*B*C;$('outV').textContent=cop(v);$('outY').textContent=cop(v*12);const res=A*B;$('outR').textContent=res;$('outS').textContent=Math.round(res*D/100);}
-  ['cA','cB','cC','cD'].forEach(id=>$(id).addEventListener('input',()=>{paint($(id));sim();}));sim();
+  function sim(){const A=+$('cA').value,B=+$('cB').value,C=+$('cC').value,L=+$('cL').value,F=+$('cF').value;$('oA').textContent=A;$('oB').textContent=B;$('oC').textContent=cop(C);$('oL').textContent=L.toLocaleString('es-CO');$('oF').textContent=cop(F);const rent=A*B*C,lic=L*F/12,v=rent+lic;$('outV').textContent=cop(v);$('outY').textContent=cop(v*12);$('outR').textContent=cop(rent);$('outN').textContent=A*B;$('outS').textContent=cop(lic);}
+  ['cA','cB','cC','cL','cF'].forEach(id=>$(id).addEventListener('input',()=>{paint($(id));sim();}));sim();
 
   // Modelo aliado
-  const BASE=3000000,PCT=.08,CLASICO=5000000;
-  function model(){const V=+$('cV').value;$('oV').textContent=cop(V);$('vS').textContent=cop(V);const a=BASE+V*PCT;$('vA').innerHTML=cop(a)+'<small> / mes</small>';$('cardA').classList.toggle('win',a<=CLASICO);$('cardC').classList.toggle('win',a>CLASICO);document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('act',+b.dataset.v===V));}
+  const BASE=3700000,PCT=.08;
+  function model(){const V=+$('cV').value;$('oV').textContent=cop(V);$('vA').textContent=cop(BASE+V*PCT);}
   $('cV').addEventListener('input',()=>{paint($('cV'));model();});
-  document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{$('cV').value=b.dataset.v;paint($('cV'));model();}));
   rng.forEach(paint);model();
 
   // Partículas flotantes sobre las diapositivas claras
@@ -804,7 +841,6 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
       const lim=M?Math.max(document.querySelector('#s-portada .inner').offsetTop-20,250):H;
       const x0=M?W*.06:W*.5,x1=M?W*.94:W*.95,cy=M?Math.min(lim,280)*.5+40:H*.5;
       const w=x1-x0,h=M?Math.min(lim,280)*.42:Math.min(H*.4,w*.5);
-      // tablero a la izquierda del área, pantalla a la derecha, mesa ovalada en medio
       const board={x:x0+w*.08,y:cy-h*.12,bw:w*.17,bh:h*.95},screen={x:x1-w*.07,y:cy-h*.12,bw:w*.13,bh:h*.8};
       const rect=(cx,cyy,bw,bh,n)=>{const p=[];for(let i=0;i<n;i++){const u=i/n*4,k=Math.floor(u),f=u-k;let x,y;if(k===0){x=cx-bw/2+bw*f;y=cyy-bh/2;}else if(k===1){x=cx+bw/2;y=cyy-bh/2+bh*f;}else if(k===2){x=cx+bw/2-bw*f;y=cyy+bh/2;}else{x=cx-bw/2;y=cyy+bh/2-bh*f;}p.push({x,y,b:rnd(i+n)*6.3});}return p;};
       const bNodes=rect(board.x,board.y,board.bw,board.bh,M?12:20),sNodes=rect(screen.x,screen.y,screen.bw,screen.bh,M?12:16);
@@ -822,20 +858,16 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     function frame(now){
       const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
       s.dust.forEach(d=>{d.y+=d.vy;if(d.y<0)d.y=H;ctx.fillStyle='rgba(255,255,255,'+d.a+')';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,7);ctx.fill();});
-      // tablero
       const bn=s.bNodes.map(p=>({x:p.x+Math.sin(t*.6+p.b)*1.2,y:p.y+Math.cos(t*.5+p.b)*1.2}));
       for(let i=0;i<bn.length;i++){link(bn[i],bn[(i+1)%bn.length],.45);node(bn[i].x,bn[i].y,1.4,false);}
-      // trazos dentro del tablero
       const bx=s.board.x,by=s.board.y,bw=s.board.bw,bh=s.board.bh;ctx.strokeStyle='rgba(255,255,255,.55)';ctx.lineWidth=1.2;ctx.lineCap='round';
       const prog=Math.min(1,(t%6)/2.2);ctx.beginPath();for(let i=0;i<=20;i++){const u=i/20;if(u>prog)break;const x=bx-bw*.35+bw*.7*u,y=by-bh*.25+Math.sin(u*9+1)*bh*.08;i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();
       [[.05,.5],[.2,.7],[.35,.4]].forEach(([dy,len],k)=>{const p2=Math.min(1,Math.max(0,((t%6)-1.2-k*.5)/.9));if(p2<=0)return;ctx.beginPath();ctx.moveTo(bx-bw*.35,by+bh*dy);ctx.lineTo(bx-bw*.35+bw*.7*len*p2,by+bh*dy);ctx.stroke();});
       label('TABLERO',s.board.x,s.board.y+s.board.bh/2+16,true);
-      // pantalla
       const sn=s.sNodes.map(p=>({x:p.x+Math.sin(t*.6+p.b)*1.2,y:p.y+Math.cos(t*.5+p.b)*1.2}));
       for(let i=0;i<sn.length;i++){link(sn[i],sn[(i+1)%sn.length],.45);node(sn[i].x,sn[i].y,1.4,false);}
       const lit=s.lit/s.seats.length;ctx.fillStyle='rgba(232,0,10,'+(.04+lit*.22)+')';ctx.fillRect(s.screen.x-s.screen.bw/2+3,s.screen.y-s.screen.bh/2+3,s.screen.bw-6,s.screen.bh-6);
       label('PANTALLA · REMOTO',s.screen.x,s.screen.y+s.screen.bh/2+16,true);
-      // mesa
       ctx.strokeStyle='rgba(255,255,255,.08)';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(s.ex,s.ey,s.rx*.8,s.ry*.72,0,0,7);ctx.stroke();
       s.seats.forEach((q,i)=>{const n2=s.seats[(i+1)%s.seats.length];link(q,n2,q.on&&n2.on?.3:.07);});
       if(reduce){s.seats.forEach(q=>{q.on=true;});s.lit=s.seats.length;}
