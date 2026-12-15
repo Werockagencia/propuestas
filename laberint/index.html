@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laberint · Lo que pasa en la sala ya no se queda en la sala · Propuesta We Rock</title>
+<meta name="description" content="Propuesta de We Rock para Laberint: línea de alquiler Laberint Flex, lanzamiento comercial del Note Board, programa de aliados y sistema de ventas con fee de aliado.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#E8000A;--red-h:#FF1A22;--dk:#0A0A0A;--dk2:#111;--dk3:#161616;--lt:#F5F2EB;--lt2:#EDE9DF;--lt3:#E4DFD4;--wh:#fff;--ink:#0A0A0A;--ink2:#3a3a3a;--ink3:#6e6e73;--text-dk:#E8E4DC;--text-dk2:#A1A1A6;--ease:cubic-bezier(.16,1,.3,1);--bounce:cubic-bezier(.34,1.56,.64,1);--r:28px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth;background:var(--dk);color-scheme:dark}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:var(--dk);color:var(--text-dk);-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:15px;line-height:1.5}
+@media(max-width:900px),(max-height:680px){html{scroll-snap-type:y proximity}}
+h1,h2,h3,.disp{font-family:'Barlow',sans-serif;text-wrap:balance}p{text-wrap:pretty}a{color:inherit}button{font-family:inherit;cursor:pointer;touch-action:manipulation}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--red);z-index:100;transition:width .5s var(--ease)}
+.deck-top{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:14px 34px;pointer-events:none}
+.deck-top>*{pointer-events:auto}.deck-top .logo{height:28px;display:block}.deck-top .logo-c{display:none;mix-blend-mode:multiply}
+body.on-light .deck-top .logo-w{display:none}body.on-light .deck-top .logo-c{display:block}
+.deck-meta{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--text-dk2);transition:color .4s;background:rgba(20,20,20,.5);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.08);border-radius:980px;padding:6px 8px 6px 18px}
+body.on-light .deck-meta{color:var(--ink2);background:rgba(255,255,255,.55);border-color:rgba(0,0,0,.06)}
+.fs-btn{background:none;border:1px solid rgba(255,255,255,.18);color:inherit;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;transition:border-color .3s,transform .3s var(--bounce)}
+.fs-btn:hover{border-color:var(--red);transform:scale(1.08)}body.on-light .fs-btn{border-color:rgba(0,0,0,.14)}.fs-btn svg{width:14px;height:14px}
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:9px}
+.dots button{width:8px;height:8px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);background:transparent;padding:0;position:relative;transition:transform .35s var(--ease),background-color .35s,border-color .35s}
+body.on-light .dots button{border-color:rgba(0,0,0,.25)}.dots button.act{background:var(--red);border-color:var(--red);transform:scale(1.4)}
+.dots button span{position:absolute;right:22px;top:50%;transform:translate(8px,-50%);white-space:nowrap;font-size:10.5px;font-weight:600;color:#fff;background:var(--dk);padding:5px 11px;border-radius:980px;opacity:0;pointer-events:none;transition:opacity .3s var(--ease),transform .3s var(--ease)}
+.dots button:hover span,.dots button:focus-visible span{opacity:1;transform:translate(0,-50%)}
+.counter{position:fixed;left:34px;bottom:26px;z-index:90;font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--text-dk2);font-variant-numeric:tabular-nums;transition:color .4s}
+.counter b{color:var(--red);font-size:15px;font-family:'Barlow',sans-serif;font-weight:800}body.on-light .counter{color:var(--ink3)}
+.nav-arrows{position:fixed;right:30px;bottom:24px;z-index:90;display:flex;gap:8px}
+.nav-arrows button{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;backdrop-filter:blur(8px);transition:background .3s,transform .3s var(--bounce)}
+.nav-arrows button:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+body.on-light .nav-arrows button{background:rgba(255,255,255,.6);border-color:rgba(0,0,0,.1);color:var(--ink)}body.on-light .nav-arrows button:hover{background:var(--red);color:#fff}
+.nav-arrows svg{width:16px;height:16px}
+#cur,#cur2{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;border-radius:50%;mix-blend-mode:difference;display:none}
+#cur{width:6px;height:6px;background:#fff;margin:-3px 0 0 -3px}#cur2{width:32px;height:32px;border:1px solid rgba(255,255,255,.6);margin:-16px 0 0 -16px;transition:width .25s,height .25s,margin .25s}#cur2.big{width:54px;height:54px;margin:-27px 0 0 -27px}
+
+.slide{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;overflow:hidden;padding:88px 90px 84px}
+.slide.dk{background:var(--dk);color:var(--text-dk)}.slide.dk2{background:var(--dk2);color:var(--text-dk)}.slide.lt{background:var(--lt);color:var(--ink)}.slide.wh{background:var(--wh);color:var(--ink)}
+.inner{width:100%;max-width:1200px;margin:0 auto;position:relative;z-index:2}
+.lbl{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+.h2{font-size:clamp(30px,min(4.4vw,7vh),64px);font-weight:800;line-height:1;letter-spacing:-.03em;margin-bottom:16px}.h2 em{font-style:normal;color:var(--red)}
+.grad{background:linear-gradient(180deg,#fff 20%,#8a8a8e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lt .grad,.wh .grad{background:linear-gradient(180deg,#0a0a0a 30%,#6e6e73);-webkit-background-clip:text;background-clip:text}
+.lead{font-size:clamp(16px,1.3vw,19px);line-height:1.5;max-width:680px;color:var(--ink3)}.dk .lead,.dk2 .lead{color:var(--text-dk2)}
+.src{font-size:10.5px;color:var(--ink3);margin-top:16px;line-height:1.5}.dk .src,.dk2 .src{color:rgba(255,255,255,.36)}.src a{text-underline-offset:2px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--d,0)*90ms)}.slide.on .rv{opacity:1;transform:none}
+.rv-3d{opacity:0;transform:perspective(1200px) rotateX(9deg) translateY(50px) scale(.94);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*90ms)}.slide.on .rv-3d{opacity:1;transform:none}
+.glow-tr::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 55% at 100% 0%,rgba(232,0,10,.08),transparent 62%);pointer-events:none}
+.glow-bl::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 55% at 0% 100%,rgba(232,0,10,.07),transparent 62%);pointer-events:none}
+.tex-grid-dk{background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:72px 72px}
+.tex-dots{background-image:radial-gradient(rgba(0,0,0,.055) 1px,transparent 1.6px);background-size:26px 26px}
+.tex-grid{background-image:linear-gradient(rgba(0,0,0,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.035) 1px,transparent 1px);background-size:64px 64px}
+.tex-lines{background-image:repeating-linear-gradient(135deg,rgba(0,0,0,.03) 0 1px,transparent 1px 14px)}
+.noise-lt::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.aurora::before{content:'';position:absolute;width:56vw;height:56vw;right:-18vw;top:-26vw;border-radius:50%;background:radial-gradient(circle,rgba(232,0,10,.13),rgba(232,0,10,.04) 40%,rgba(232,0,10,0) 68%);filter:blur(30px);animation:aur 16s ease-in-out infinite alternate;pointer-events:none}
+.aurora-l::before{right:auto;left:-20vw;top:auto;bottom:-30vw;animation-duration:20s}
+@keyframes aur{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vw,5vw) scale(1.12)}}
+#dust{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:0;transition:opacity .8s}body.on-light #dust{opacity:1}
+.noise::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.045;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.brand-mark{position:absolute;z-index:1;pointer-events:none;fill:var(--red);opacity:.05;width:320px;height:450px;transform:rotate(9deg)}
+.pill{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:980px;background:rgba(232,0,10,.1);color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 26px;border-radius:980px;transition:transform .3s var(--bounce),background .3s;border:none}
+.btn:hover{background:var(--red-h);transform:translateY(-2px)}.btn svg{width:18px;height:18px}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.25);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.lt .btn-ghost,.wh .btn-ghost{border-color:rgba(0,0,0,.18);color:var(--ink)}.lt .btn-ghost:hover,.wh .btn-ghost:hover{background:rgba(0,0,0,.05)}
+.card{border-radius:var(--r);padding:28px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 30px 60px -36px rgba(0,0,0,.25);position:relative;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(0,0,0,.03),0 40px 70px -36px rgba(0,0,0,.35)}
+.dk .card,.dk2 .card{background:var(--dk3);border:1px solid rgba(255,255,255,.07);box-shadow:none}
+.card h3{font-size:20px;font-weight:700;letter-spacing:-.015em;margin-bottom:8px;line-height:1.15}
+.card p{font-size:14px;color:var(--ink3);line-height:1.5}.dk .card p,.dk2 .card p{color:var(--text-dk2)}
+.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(232,0,10,.08);margin-bottom:18px;transition:transform .5s var(--bounce)}
+.card:hover .ico{transform:scale(1.08) rotate(-5deg)}.ico svg{width:20px;height:20px;stroke:var(--red);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.big{font-family:'Barlow',sans-serif;font-weight:800;letter-spacing:-.03em;line-height:.95}
+.src a{color:inherit}
+
+/* Portada */
+.cover{padding-top:120px}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.cover .inner{display:grid;grid-template-columns:minmax(0,560px) 1fr;align-items:center;gap:40px}
+.cover-tag{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.cover-tag img{height:26px;filter:brightness(0) invert(1);opacity:.9}.cover-tag .sep{width:1px;height:22px;background:rgba(255,255,255,.2)}
+.cover-tag span{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dk2)}
+.cover h1{font-size:clamp(42px,min(6vw,9.5vh),92px);font-weight:800;line-height:.96;letter-spacing:-.035em}
+.cover h1 em{font-style:normal;color:var(--red)}
+.cover .sub{font-size:clamp(16px,1.4vw,20px);color:var(--text-dk2);max-width:520px;margin:26px 0 32px;line-height:1.5}
+.cover-who{margin-top:34px;font-size:12.5px;color:rgba(255,255,255,.5)}.cover-who b{color:#fff;font-weight:600}
+.cover-hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.4)}
+.cover-hint i{width:1px;height:34px;background:linear-gradient(var(--red),transparent);animation:drop 1.8s var(--ease) infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto);gap:12px;margin-top:26px}
+.bento .card{padding:24px}.bento .span2{grid-column:span 2}.bento .tall{grid-row:span 2}
+.bento .n{font-family:'Barlow',sans-serif;font-size:clamp(40px,4.4vw,62px);font-weight:800;letter-spacing:-.04em;line-height:.9}
+.bento .n small{font-size:.45em;font-weight:700;letter-spacing:-.01em;color:var(--red);vertical-align:top}
+.bento .k{font-size:12.5px;color:var(--ink3);margin-top:8px;line-height:1.4}
+.bento .prods{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.bento .prods span{font-size:12px;font-weight:600;padding:7px 12px;border-radius:980px;background:var(--lt2);color:var(--ink2)}
+.bento .partners{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.quote{font-family:'Barlow',sans-serif;font-size:clamp(20px,1.9vw,26px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+
+/* Datos */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.stat{border-radius:var(--r);padding:28px 26px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 30px 60px -36px rgba(0,0,0,.22);position:relative;overflow:hidden}
+.stat::after{content:'';position:absolute;inset:auto -30% -40% auto;width:60%;aspect-ratio:1;border-radius:50%;background:radial-gradient(rgba(232,0,10,.18),transparent 70%);pointer-events:none}
+.stat .n{font-family:'Barlow',sans-serif;font-size:clamp(40px,4.6vw,66px);font-weight:800;letter-spacing:-.04em;line-height:.9}
+.stat .n small{font-size:.42em;color:var(--red);vertical-align:top;font-weight:700}
+.stat .k{font-size:13px;color:var(--ink3);margin-top:12px;line-height:1.45}
+.stat .s{font-size:10.5px;color:rgba(0,0,0,.4);margin-top:12px}
+
+/* Imagina */
+.dream{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:10px}
+.scenes{position:relative;padding-left:34px}
+.scenes::before{content:'';position:absolute;left:9px;top:12px;bottom:12px;width:1px;background:rgba(0,0,0,.1)}
+.scenes .ln{position:absolute;left:9px;top:12px;width:1px;background:var(--red);height:0;transition:height 3s var(--ease)}.slide.on .scenes .ln{height:calc(100% - 24px)}
+.scene{position:relative;padding:10px 0 16px}
+.scene::before{content:'';position:absolute;left:-30px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--lt);border:2px solid var(--red);transition:background .4s;transition-delay:calc(var(--d,0)*600ms)}
+.slide.on .scene::before{background:var(--red)}
+.scene time{font-family:'Barlow',sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.scene h3{font-size:21px;font-weight:700;letter-spacing:-.02em;margin:6px 0 4px}.scene p{font-size:14px;color:var(--ink3);max-width:460px}
+.dream-art{position:relative;height:min(460px,54vh);border-radius:var(--r);background:#0A0A0A;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.dream-art .glass{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 30% 20%,rgba(232,0,10,.25),transparent 60%),radial-gradient(ellipse 60% 50% at 90% 100%,rgba(255,255,255,.08),transparent 60%)}
+.dream-art .word{position:absolute;left:34px;bottom:34px;right:34px;color:#fff}
+.dream-art .word b{display:block;font-family:'Barlow',sans-serif;font-size:clamp(28px,3vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.dream-art .word span{display:block;font-size:13px;color:var(--text-dk2);margin-top:10px}
+.dream-art .ring{position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.12);animation:ring 6s linear infinite}
+@keyframes ring{from{transform:scale(.6);opacity:0}30%{opacity:.6}to{transform:scale(1.6);opacity:0}}
+
+/* Note Board scene */
+.nb-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;margin-top:10px}
+.nb-scene{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:22px;align-items:end}
+.board{position:relative;background:linear-gradient(160deg,#ffffff,#f0eee8);border-radius:18px;aspect-ratio:4/3;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 1px 2px rgba(0,0,0,.05),0 30px 60px -30px rgba(0,0,0,.3)}
+.board::after{content:'';position:absolute;inset:0;border-radius:18px;background:linear-gradient(115deg,rgba(255,255,255,.7) 0%,transparent 35%,transparent 70%,rgba(255,255,255,.4));pointer-events:none}
+.board svg,.tv svg{position:absolute;inset:12% 10%;width:80%;height:76%;overflow:visible}
+.board path,.tv path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1000;stroke-dashoffset:1000}
+.board path{stroke:#1d1d1f;stroke-width:3}.tv path{stroke:#fff;stroke-width:2.4}
+.slide.on .board path,.slide.on .tv path{animation:draw 2.6s var(--ease) forwards}.slide.on .tv path{animation-delay:.35s}
+.board path:nth-child(2),.tv path:nth-child(2){animation-delay:1.2s!important}.board path:nth-child(3),.tv path:nth-child(3){animation-delay:2.2s!important}
+.board path.red{stroke:var(--red)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.board .tag{position:absolute;left:14px;bottom:12px;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.marker{position:absolute;right:-8px;bottom:-14px;width:84px;height:12px;border-radius:6px;background:linear-gradient(90deg,#1d1d1f 70%,#555 70%);box-shadow:0 10px 20px -10px rgba(0,0,0,.5);transform:rotate(-18deg)}
+.tvcol{display:flex;flex-direction:column;gap:16px}
+.tv{position:relative;background:#0a0a0a;border-radius:12px;padding:8px;aspect-ratio:16/10;box-shadow:0 1px 2px rgba(0,0,0,.4),0 30px 50px -28px rgba(0,0,0,.6)}
+.tv .scr{position:absolute;inset:8px;border-radius:6px;background:radial-gradient(ellipse at 40% 30%,#1c1c1e,#0a0a0a)}
+.tv .rec{position:absolute;top:16px;right:18px;display:flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:.08em;color:#fff;font-variant-numeric:tabular-nums}
+.tv .rec i{width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.tv .live{position:absolute;left:18px;top:16px;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-dk2);font-weight:700}
+.phone-s{position:relative;width:min(100%,180px);margin-left:auto;background:linear-gradient(155deg,#2b2b2b,#0a0a0a);border-radius:30px;padding:8px;box-shadow:0 30px 50px -22px rgba(0,0,0,.6)}
+.phone-s .ps{background:#fff;border-radius:23px;padding:30px 14px 16px;min-height:200px;position:relative;color:var(--ink)}
+.phone-s .notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:60px;height:16px;background:#0a0a0a;border-radius:10px}
+.qr{width:84px;height:84px;margin:4px auto 10px;display:grid;grid-template-columns:repeat(7,1fr);gap:2px;opacity:0;transform:scale(.8);transition:opacity .6s var(--ease) 2.8s,transform .6s var(--bounce) 2.8s}
+.slide.on .qr{opacity:1;transform:none}.qr i{background:#0a0a0a;border-radius:1px}.qr i.o{background:transparent}
+.phone-s .t1{font-size:11px;font-weight:700;text-align:center;letter-spacing:-.01em}.phone-s .t2{font-size:9.5px;color:var(--ink3);text-align:center;margin-top:3px}
+.phone-s .ok{display:block;margin:10px auto 0;font-size:9.5px;font-weight:700;color:#fff;background:var(--red);border-radius:980px;padding:6px 12px;width:max-content;opacity:0;transition:opacity .5s 3.4s}.slide.on .phone-s .ok{opacity:1}
+.flow{position:absolute;left:calc(57% - 10px);top:38%;width:50px;height:2px;pointer-events:none}
+.flow::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--red),transparent);animation:flow 1.4s linear infinite}
+@keyframes flow{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.feat{display:grid;gap:10px;margin-top:22px}
+.feat>div{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.6);border:1px solid rgba(0,0,0,.05)}
+.feat svg{width:20px;height:20px;flex:none;stroke:var(--red);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.feat b{display:block;font-size:14.5px;font-weight:700;letter-spacing:-.01em}.feat span{font-size:13px;color:var(--ink3)}
+
+/* Flex */
+.flex-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;margin-top:8px}
+.modes{display:grid;gap:10px;margin-top:22px}
+.mode{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid rgba(0,0,0,.06);box-shadow:0 1px 2px rgba(0,0,0,.03),0 24px 50px -36px rgba(0,0,0,.2);transition:border-color .3s,transform .4s var(--ease)}
+.mode:hover{border-color:rgba(232,0,10,.5);transform:translateX(4px)}
+.mode .d{font-family:'Barlow',sans-serif;font-weight:800;font-size:26px;letter-spacing:-.03em;color:var(--red);min-width:76px;line-height:1}.mode .d small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);font-weight:700;margin-top:3px}
+.mode b{display:block;font-size:15px;font-weight:600;letter-spacing:-.01em}.mode span{font-size:13px;color:var(--ink3)}
+.mode .arrow{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.12);display:grid;place-items:center}.mode .arrow svg{width:13px;stroke:var(--ink);fill:none;stroke-width:1.8}
+.device-browser{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.2),0 40px 80px -30px rgba(0,0,0,.7);color:var(--ink);transform-style:preserve-3d}
+.db-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:linear-gradient(#f7f7f5,#ebeae6);border-bottom:1px solid rgba(0,0,0,.08)}
+.db-dots{display:flex;gap:6px}.db-dots span{width:10px;height:10px;border-radius:50%}.db-dots .r{background:#FF5F57}.db-dots .y{background:#FFBD2E}.db-dots .g{background:#28C840}
+.db-url{flex:1;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:4px 12px;font-size:10.5px;color:var(--ink3);text-align:center}
+.db-body{padding:18px 20px 20px;background:#fafaf8}
+.db-nav{display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:700;letter-spacing:.06em;margin-bottom:14px}.db-nav span{color:var(--ink3)}.db-nav b{color:var(--red)}
+.db-hero{font-family:'Barlow',sans-serif;font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1}.db-hero small{display:block;font-family:'Inter',sans-serif;font-size:10.5px;color:var(--ink3);font-weight:400;letter-spacing:0;margin-top:5px}
+.db-cat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.db-item{background:#fff;border-radius:12px;padding:10px;border:1px solid rgba(0,0,0,.05)}
+.db-item .ph{height:46px;border-radius:8px;background:linear-gradient(145deg,#1d1d1f,#3a3a3c);margin-bottom:8px;position:relative;overflow:hidden}.db-item .ph::after{content:'';position:absolute;inset:4px;border-radius:4px;background:radial-gradient(ellipse at 30% 30%,#2c2c2e,#0a0a0a)}
+.db-item .ph.w{background:#f0eee8;border:1px solid rgba(0,0,0,.06)}.db-item .ph.w::after{background:linear-gradient(115deg,transparent 40%,rgba(0,0,0,.05));inset:0}
+.db-item b{display:block;font-size:10.5px;font-weight:700;letter-spacing:-.01em}.db-item span{display:block;font-size:9.5px;color:var(--ink3)}.db-item em{display:block;font-style:normal;font-size:10.5px;font-weight:700;color:var(--red);margin-top:4px}
+.db-cta{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding:10px 12px;background:#0a0a0a;border-radius:10px;color:#fff;font-size:10.5px}
+.db-cta b{background:var(--red);padding:6px 11px;border-radius:980px;font-size:10px}
+.db-cal{display:flex;gap:4px}.db-cal i{width:16px;height:16px;border-radius:4px;background:rgba(255,255,255,.1);font-style:normal;font-size:8px;display:grid;place-items:center}.db-cal i.on{background:var(--red)}
+
+/* Simulador */
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:8px}
+.ctrl{display:grid;gap:18px;margin-top:22px}
+.ctrl label{display:block}.ctrl .lr{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:8px}.ctrl .lr b{color:var(--red);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--red) var(--p,50%),rgba(0,0,0,.12) var(--p,50%));outline:none}
+.dk input[type=range],.dk2 input[type=range]{background:linear-gradient(90deg,var(--red) var(--p,50%),rgba(255,255,255,.14) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.1);box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.1);box-shadow:0 2px 8px rgba(0,0,0,.25);cursor:pointer}
+.result{border-radius:var(--r);padding:34px;background:#0a0a0a;color:#fff;position:relative;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.result::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 100% 0%,rgba(232,0,10,.3),transparent 60%);pointer-events:none}
+.result .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-dk2);font-weight:700}
+.result .v{font-family:'Barlow',sans-serif;font-size:clamp(38px,4.2vw,62px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:8px 0 4px;font-variant-numeric:tabular-nums}
+.result .v2{font-size:14px;color:var(--text-dk2)}
+.result .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1)}
+.result .row b{display:block;font-family:'Barlow',sans-serif;font-size:26px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.result .row span{font-size:12px;color:var(--text-dk2)}
+.result .note{font-size:11px;color:rgba(255,255,255,.4);margin-top:18px}
+
+/* Sistema */
+.sys{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:30px;position:relative}
+.sys::before{content:'';position:absolute;left:8%;right:8%;top:30px;height:1px;background:rgba(0,0,0,.1)}
+.sys .ln{position:absolute;left:8%;top:30px;height:1px;background:var(--red);width:0;transition:width 2.4s var(--ease) .3s}.slide.on .sys .ln{width:84%}
+.step{text-align:center;padding:0 10px;position:relative}
+.step .dot{width:60px;height:60px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:#fff;border:1px solid rgba(0,0,0,.08);box-shadow:0 10px 24px -14px rgba(0,0,0,.25);position:relative;z-index:1;transition:transform .5s var(--bounce),border-color .4s}
+.step:hover .dot{transform:scale(1.1);border-color:var(--red)}.step .dot svg{width:24px;height:24px;stroke:var(--red);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.step b{display:block;font-size:14.5px;font-weight:700;letter-spacing:-.01em;margin-bottom:5px}.step span{font-size:12.5px;color:var(--ink3);line-height:1.4;display:block}
+.insight{margin-top:30px;border-radius:var(--r);padding:26px 30px;background:#0a0a0a;color:#fff;box-shadow:0 40px 70px -40px rgba(0,0,0,.5);display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.insight .n{font-family:'Barlow',sans-serif;font-size:56px;font-weight:800;letter-spacing:-.04em;line-height:.9;color:var(--red)}
+.insight p{font-size:15.5px;line-height:1.45}.insight p b{color:#fff}
+
+/* Aliados */
+.allies{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.allies .card{padding:24px}
+.allies .who{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.allies .pct{font-family:'Barlow',sans-serif;font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:14px}.allies .pct small{font-size:12px;font-family:'Inter',sans-serif;font-weight:500;letter-spacing:0;color:var(--ink3);display:block;margin-top:4px}
+
+/* Benchmark */
+.bench{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:26px}
+.bench .card{padding:22px;display:flex;flex-direction:column}
+.bench .where{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);margin-bottom:8px}
+.bench h3{font-size:18px}.bench p{flex:1;font-size:13px}
+.bench a{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:12.5px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid rgba(0,0,0,.14);padding:8px 14px;border-radius:980px;width:max-content;transition:background .3s,color .3s}
+.bench a:hover{background:var(--ink);color:#fff}.bench a svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.8}
+.bench .card.fail{background:#0a0a0a;color:#fff}.bench .card.fail p{color:var(--text-dk2)}.bench .card.fail .where{color:var(--red)}.bench .card.fail a{color:#fff;border-color:rgba(255,255,255,.2)}.bench .card.fail a:hover{background:#fff;color:#0a0a0a}
+
+/* Canales */
+.chan{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.chan .card{padding:20px 22px}.chan .card h3{font-size:17px}.chan .card p{font-size:13px}.chan .ico{margin-bottom:12px;width:36px;height:36px}#s-canales .h2{margin-bottom:6px}
+.chan .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.chan .meta span{font-size:11px;font-weight:600;padding:5px 10px;border-radius:980px;background:var(--lt2);color:var(--ink2)}
+
+/* Mockups */
+.mocks{display:grid;grid-template-columns:1fr auto 1fr;gap:34px;align-items:center;margin-top:20px}
+.wa{width:min(100%,300px);border-radius:26px;background:#0b141a;padding:14px;color:#fff;box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.wa .hd{display:flex;align-items:center;gap:10px;padding:4px 4px 12px;border-bottom:1px solid rgba(255,255,255,.08)}
+.wa .av{width:34px;height:34px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-family:'Barlow',sans-serif;font-weight:800;font-size:12px}
+.wa .hd b{display:block;font-size:13px}.wa .hd span{font-size:10.5px;color:#8696a0}
+.wa .msgs{display:grid;gap:7px;padding:12px 2px 2px}
+.wa .m{max-width:86%;padding:8px 11px;border-radius:12px;font-size:11.5px;line-height:1.4;opacity:0;transform:translateY(8px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(var(--d,0)*500ms + .6s)}
+.slide.on .wa .m{opacity:1;transform:none}
+.wa .in{background:#202c33;border-top-left-radius:3px;justify-self:start}.wa .out{background:#005c4b;border-top-right-radius:3px;justify-self:end}
+.wa .m small{display:block;text-align:right;font-size:9px;color:#8696a0;margin-top:3px}
+.phone{width:min(100%,230px);margin:0 auto;background:linear-gradient(155deg,#2b2b2b,#0a0a0a);border-radius:40px;padding:9px;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);position:relative}
+.phone .scr{background:#fff;border-radius:32px;overflow:hidden;min-height:430px;position:relative;color:var(--ink)}
+.phone .notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:76px;height:20px;background:#0a0a0a;border-radius:12px;z-index:3}
+.phone .hero{background:#0a0a0a;color:#fff;padding:44px 18px 22px}
+.phone .hero small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:700}
+.phone .hero b{display:block;font-family:'Barlow',sans-serif;font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1;margin-top:6px}
+.phone .hero span{display:block;font-size:10.5px;color:var(--text-dk2);margin-top:8px}
+.phone .mini{margin:14px 16px 0;border-radius:14px;background:#f5f2eb;aspect-ratio:16/10;position:relative;overflow:hidden}
+.phone .mini i{position:absolute;left:14%;top:22%;width:40%;height:3px;border-radius:2px;background:#1d1d1f}.phone .mini i:nth-child(2){top:40%;width:55%}.phone .mini i:nth-child(3){top:58%;width:30%;background:var(--red)}
+.phone .list{padding:14px 16px}.phone .list div{display:flex;justify-content:space-between;font-size:10.5px;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.06)}.phone .list div b{font-weight:600}.phone .list div span{color:var(--red);font-weight:700}
+.phone .cta{margin:10px 16px 0;background:var(--red);color:#fff;border-radius:980px;padding:10px;text-align:center;font-size:11px;font-weight:700}
+.mock-note{text-align:center;font-size:11.5px;color:var(--ink3);margin-top:14px;letter-spacing:.04em}
+
+/* Ruta */
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.phase{border-radius:var(--r);padding:26px 24px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 30px 60px -36px rgba(0,0,0,.2);position:relative}
+.phase .ph-n{font-family:'Barlow',sans-serif;font-size:44px;font-weight:800;letter-spacing:-.04em;color:var(--red);line-height:1}
+.phase .ph-t{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin:6px 0 14px}
+.phase h3{font-size:19px;font-weight:700;letter-spacing:-.02em;margin-bottom:12px}
+.phase ul{list-style:none;display:grid;gap:7px}.phase li{font-size:13px;color:var(--ink2);padding-left:16px;position:relative;line-height:1.4}.phase li::before{content:'';position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--red)}
+.phase .goal{margin-top:16px;padding-top:14px;border-top:1px solid rgba(0,0,0,.08);font-size:12.5px}.phase .goal b{color:var(--red)}
+
+/* Casos */
+.cases{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:12px;margin-top:26px}
+.case{border-radius:var(--r);padding:26px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.03),0 30px 60px -36px rgba(0,0,0,.22);display:flex;flex-direction:column}
+.case .who{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.case .n{font-family:'Barlow',sans-serif;font-size:clamp(34px,3.6vw,52px);font-weight:800;letter-spacing:-.04em;line-height:.95;margin:14px 0 8px}.case .n small{font-size:.4em;color:var(--ink3);font-weight:700}
+.case p{font-size:13px;color:var(--ink3);flex:1}.case .s{font-size:10.5px;color:rgba(0,0,0,.4);margin-top:12px}
+.case.lead-case{background:#0a0a0a;color:#fff}.case.lead-case p{color:var(--text-dk2)}.case.lead-case .n{font-size:clamp(30px,3vw,44px)}
+
+/* Inversión */
+.inv-wrap{margin-top:22px;border-radius:var(--r);background:#fff;color:var(--ink);padding:30px 34px;box-shadow:0 1px 2px rgba(0,0,0,.03),0 40px 80px -40px rgba(0,0,0,.3);position:relative;overflow:hidden}
+.inv{width:100%;border-collapse:collapse;position:relative;font-variant-numeric:tabular-nums}
+#s-inversion{padding-top:70px;padding-bottom:60px}#s-inversion .h2{font-size:clamp(28px,3.4vw,46px);margin-bottom:8px}
+.inv th,.inv td{padding:4px 10px;text-align:right;font-size:12px;white-space:nowrap;line-height:1.3}
+.inv th:first-child,.inv td:first-child{text-align:left;white-space:normal}
+.inv thead th{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3);border-bottom:1px solid rgba(0,0,0,.14);padding-bottom:12px}
+.inv tbody td{color:var(--ink2);border-bottom:1px solid rgba(0,0,0,.06)}.inv td:first-child{color:var(--ink);font-weight:500}
+.inv .note2{display:inline;font-size:10.5px;color:var(--ink3);font-weight:400;margin-left:6px}
+.inv-wrap{padding:18px 26px;margin-top:14px}.inv thead th{padding-bottom:8px}.inv tr.grp td{padding-top:11px;padding-bottom:3px}.inv tr.tot td{padding-top:10px}
+.inv td.dash{color:rgba(0,0,0,.2)}.inv td.tt{color:var(--ink);font-weight:600}
+.inv tr.grp td{padding-top:16px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red);border-bottom:none}
+.inv tr.sub td{font-weight:700;color:var(--ink);background:rgba(0,0,0,.03)}
+.inv tr.tot td{font-weight:800;color:var(--ink);font-size:14.5px;border-top:2px solid var(--red);border-bottom:none;padding-top:14px}.inv tr.tot td:first-child{color:var(--red)}
+.inv-foot{font-size:11px;color:var(--ink3);margin-top:16px;line-height:1.5;position:relative}
+.inv-foot b{color:var(--ink);font-weight:600}
+
+/* Modelo aliado */
+.model{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:8px}
+.seg{display:inline-flex;background:rgba(0,0,0,.06);border-radius:980px;padding:4px;margin-bottom:22px}
+.seg button{border:none;background:transparent;padding:9px 18px;border-radius:980px;font-size:13px;font-weight:600;color:var(--ink3);transition:background .3s,color .3s}
+.seg button.act{background:#0a0a0a;color:#fff}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.cmp .card{padding:24px}.cmp .card.win{outline:2px solid var(--red)}
+.cmp .t{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.cmp .v{font-family:'Barlow',sans-serif;font-size:clamp(28px,2.8vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:10px 0 6px;font-variant-numeric:tabular-nums}
+.cmp .v small{font-size:13px;font-family:'Inter',sans-serif;font-weight:500;letter-spacing:0;color:var(--ink3)}
+.cmp p{font-size:12.5px}
+.cmp .tag{position:absolute;top:16px;right:16px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px;border-radius:980px;opacity:0;transition:opacity .3s}.cmp .card.win .tag{opacity:1}
+.model-list{display:grid;gap:10px;margin-top:22px}
+.model-list div{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;font-size:14px;color:var(--ink2)}
+.model-list div i{width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-size:12px;font-weight:700;display:grid;place-items:center;margin-top:1px}
+.model-list b{color:var(--ink)}
+
+/* Por qué / cierre */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:30px 0 34px}
+.steps .card{padding:26px}
+.steps .num{font-family:'Barlow',sans-serif;font-size:44px;font-weight:800;letter-spacing:-.04em;color:var(--red);line-height:1;margin-bottom:12px}
+.contact{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:13px;color:var(--ink3)}.contact b{color:var(--ink);font-weight:600;display:block;font-size:14px}
+.foot{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:11px;color:rgba(0,0,0,.4);z-index:2}
+
+.swipe-hint{display:none}
+@media(max-width:1100px){.bento{grid-template-columns:repeat(2,1fr)}.bench{grid-template-columns:repeat(3,1fr)}.sys{grid-template-columns:repeat(3,1fr);gap:20px 0}.sys::before,.sys .ln{display:none}.cases{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.slide{padding:84px 40px 84px}.cover .inner,.dream,.nb-wrap,.flex-grid,.sim,.model,.mocks{grid-template-columns:1fr}.mocks{gap:30px}.dream-art{height:300px}.phases{grid-template-columns:1fr 1fr}.chan{grid-template-columns:1fr 1fr}.allies{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+ html{scroll-snap-type:none}.slide{padding:76px 22px 76px;min-height:auto}.slide.cover{min-height:100svh;padding-top:300px;padding-bottom:110px;align-items:flex-end}
+ .deck-top{padding:12px 18px}.deck-meta span{display:none}.deck-meta{padding:4px;border:none;background:none}.dots{display:none}.counter{left:18px}.nav-arrows{right:18px}
+ .cover h1{font-size:clamp(38px,11vw,54px)}.cover-hint{display:none}
+ .bento{grid-template-columns:1fr 1fr}.bento .span2{grid-column:span 2}.bento .tall{grid-row:auto}
+ .stats,.phases,.chan,.allies,.cases,.why,.cmp{grid-template-columns:1fr}
+ .m-swipe{display:grid!important;grid-auto-flow:column;grid-auto-columns:84%;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-right:-22px;padding-right:22px;padding-bottom:6px;scrollbar-width:none}.m-swipe::-webkit-scrollbar{display:none}.m-swipe>*{scroll-snap-align:start}
+ .swipe-hint{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}.dk .swipe-hint,.dk2 .swipe-hint{color:var(--text-dk2)}.swipe-hint svg{width:14px}.swipe-hint .bar2{flex:1;height:2px;background:rgba(128,128,128,.3);position:relative;overflow:hidden}.swipe-hint .bar2 i{position:absolute;left:0;top:0;bottom:0;background:var(--red);width:var(--w,30%);transform:translateX(var(--x,0))}
+ .nb-scene{grid-template-columns:1fr}.tvcol{flex-direction:row;align-items:flex-end}.tv{flex:1}.phone-s{width:120px}.flow{display:none}
+ .sys{grid-template-columns:1fr 1fr}.insight{grid-template-columns:1fr}
+ .inv-wrap{padding:22px 18px}.inv thead{display:none}.inv,.inv tbody,.inv tr,.inv td{display:block;width:100%;text-align:left}
+ .inv tr{padding:12px 0;border-bottom:1px solid rgba(0,0,0,.08);display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:4px 8px}
+ .inv td{padding:0;border:none!important;white-space:normal}.inv td:first-child{grid-column:1/4;font-size:13px}.inv td.tt{grid-column:4;grid-row:1;text-align:right;font-size:13px}
+ .inv td[data-m]{font-size:10.5px;color:var(--ink2)}.inv td[data-m]::before{content:attr(data-m) ' ';color:rgba(0,0,0,.4);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;display:block}
+ .inv tr.grp{display:block;padding:14px 0 4px;border:none}.inv tr.tot{border-top:2px solid var(--red)}.inv tr.tot td:first-child,.inv tr.sub td:first-child{grid-column:1/4}
+ .brand-mark{display:none}.steps{grid-template-columns:1fr}
+}
+@media(max-height:760px) and (min-width:769px){.slide{padding-top:76px;padding-bottom:70px}.card{padding:22px}.h2{margin-bottom:12px}.bento{grid-auto-rows:minmax(120px,auto)}.phase{padding:20px}.dream-art{height:min(420px,56vh)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.rv-3d{opacity:1;transform:none}.board path,.tv path{stroke-dashoffset:0}.qr,.wa .m,.phone-s .ok{opacity:1;transform:none}.scenes .ln{height:calc(100% - 24px)}}
+</style>
+</head>
+<body>
+<div id="cur"></div><div id="cur2"></div><div id="prog"></div><canvas id="dust" aria-hidden="true"></canvas>
+<header class="deck-top">
+  <div><img class="logo logo-w" src="we-rock.png" alt="We Rock"><img class="logo logo-c" src="we-rock-v1.png" alt="We Rock"></div>
+  <div class="deck-meta"><span>Propuesta para Laberint · Diciembre 2026</span>
+    <button class="fs-btn" id="fsBtn" aria-label="Pantalla completa"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"/></svg></button></div>
+</header>
+<nav class="dots" id="dots" aria-label="Diapositivas"></nav>
+<div class="counter" aria-hidden="true"><b id="cNow">01</b> / <span id="cAll">01</span></div>
+<div class="nav-arrows">
+  <button id="prevBtn" aria-label="Anterior"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
+  <button id="nextBtn" aria-label="Siguiente"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></button>
+</div>
+
+<main>
+<!-- 01 Portada -->
+<section class="slide dk cover noise" id="s-portada" data-title="Portada">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="inner"><div class="cover-txt">
+    <div class="cover-tag rv"><img src="https://laberint.co/wp-content/uploads/2025/09/Logo-laberint-final-blanco.png" alt="Laberint" onerror="this.outerHTML='<b style=\'font-family:Barlow;font-weight:800;letter-spacing:.2em;font-size:16px\'>LABERINT</b>'"><i class="sep"></i><span>Grupo Comsulting · Bogotá</span></div>
+    <h1 class="rv" style="--d:1">Lo que pasa en la sala <em>ya no se queda en la sala.</em></h1>
+    <p class="sub rv" style="--d:2">Una línea de alquiler, el lanzamiento del Note Board y un sistema comercial completo para que Laberint deje de vender equipos y empiece a vender reuniones que funcionan.</p>
+    <div class="rv" style="--d:3;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#s-imagina">Ver la idea <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4"/></svg></a><a class="btn btn-ghost" href="#s-inversion">Ir a la inversión</a></div>
+    <div class="cover-who rv" style="--d:4">Preparado para el equipo de <b>Laberint</b> · por <b>We Rock</b>, firma de crecimiento estratégico</div>
+  </div><div></div></div>
+  <div class="cover-hint" aria-hidden="true"><i></i><span>Desliza</span></div>
+</section>
+
+<!-- 02 Lo que vimos -->
+<section class="slide lt tex-dots" id="s-vimos" data-title="Lo que vimos">
+  <div class="inner">
+    <div class="lbl rv">Lo que vimos ayer</div>
+    <h2 class="h2 rv" style="--d:1"><span class="grad">Tienen el producto.</span><br>Falta que el mercado lo viva.</h2>
+    <p class="lead rv" style="--d:2">Doce años integrando salas, aulas y auditorios, socios de primer nivel y un catálogo que hoy se vende casi solo por relación. La oportunidad no es un equipo más: es abrir dos puertas nuevas al mismo negocio.</p>
+    <div class="bento">
+      <div class="card rv" style="--d:3"><div class="n"><span class="cnt" data-to="12">0</span><small>+</small></div><div class="k">años de experiencia en tecnología interactiva</div></div>
+      <div class="card rv" style="--d:4"><div class="n"><span class="cnt" data-to="500">0</span><small>+</small></div><div class="k">clientes, entre ellos Compensar, Mazda, Davivienda y la Universidad de La Sabana</div></div>
+      <div class="card span2 rv" style="--d:5"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Catálogo actual</div><div class="prods"><span>Laberint Hub 55" a 86"</span><span>Classmeet</span><span>ClickScreen</span><span>Note Board</span><span>IPEVO Totem 180 y 360</span><span>Reserva de salas</span><span>Intelliboard</span><span>Lenovo ThinkSmart</span><span>Realidad virtual</span></div></div>
+      <div class="card span2 rv" style="--d:6"><p class="quote">"Creemos en una forma de trabajo más colaborativa para tomar decisiones más ágilmente."</p><div class="k" style="margin-top:12px">Su propia promesa. Hoy vive en el sitio; mañana puede vivir en cada reunión de Bogotá.</div></div>
+      <div class="card rv" style="--d:7"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Socios</div><div class="partners"><span>ViewSonic</span><span>Yealink</span><span>Samsung</span><span>Maxhub</span><span>ScreenBeam</span><span>Kassani</span></div></div>
+      <div class="card rv" style="--d:8;background:#0a0a0a;color:#fff"><div class="who" style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)">Dos puertas nuevas</div><div style="font-family:Barlow;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.1;margin-top:8px">Alquiler<br>+ Note Board</div></div>
+    </div>
+    <p class="src rv" style="--d:9">Fuente: <a href="https://laberint.co" target="_blank" rel="noopener">laberint.co</a>, páginas de portafolio corporativo, educativo y nosotros, consultadas el 15 de diciembre de 2026.</p>
+  </div>
+</section>
+
+<!-- 03 Por qué ahora -->
+<section class="slide wh tex-grid aurora" id="s-ahora" data-title="Por qué ahora">
+  <div class="inner">
+    <div class="lbl rv">Por qué ahora</div>
+    <h2 class="h2 rv" style="--d:1">Las reuniones volvieron. <em>Híbridas, y con más tecnología.</em></h2>
+    <p class="lead rv" style="--d:2">El mercado de dispositivos para salas crece a dos dígitos, Bogotá rompió récord en reuniones internacionales y las empresas prefieren probar antes de comprar. El alquiler es la entrada; la venta, la salida.</p>
+    <div class="stats">
+      <div class="stat rv-3d" style="--d:3"><div class="n"><small>+</small><span class="cnt" data-to="34">0</span><small>%</small></div><div class="k">crecieron las reuniones internacionales en Bogotá en 2025: 63 frente a 47 en 2024.</div><div class="s">Alcaldía de Bogotá, dic. 2026</div></div>
+      <div class="stat rv-3d" style="--d:4"><div class="n"><small>US$</small><span class="cnt" data-to="2451">0</span><small>M</small></div><div class="k">generó la industria de reuniones y eventos en Colombia en 2024, el 22,8 % del turismo internacional.</div><div class="s">Portafolio, con datos de ProColombia</div></div>
+      <div class="stat rv-3d" style="--d:5"><div class="n"><small>+</small><span class="cnt" data-to="10.4" data-dec="1">0</span><small>%</small></div><div class="k">creció en 2024 el mercado mundial de dispositivos de videoconferencia, hasta US$3.800 millones.</div><div class="s">Frost &amp; Sullivan</div></div>
+      <div class="stat rv-3d" style="--d:6"><div class="n"><span class="cnt" data-to="18.7" data-dec="1">0</span><small>%</small></div><div class="k">crecimiento anual previsto para los equipos de sala a cinco años, tres veces el de las cámaras personales.</div><div class="s">Frost &amp; Sullivan, mar. 2025</div></div>
+    </div>
+    <p class="src rv" style="--d:7">Fuentes: <a href="https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/bogota-crecio-34-en-reuniones-internacionales-durante-2025" target="_blank" rel="noopener">bogota.gov.co</a> · <a href="https://www.portafolio.co/negocios/industrias/crecimiento-del-turismo-de-reuniones-en-colombia-record-de-eventos-y-proyeccion-internacional-628636" target="_blank" rel="noopener">portafolio.co</a> · <a href="https://www.frost.com/growth-opportunity-news/ai-and-workspace-modernisation-propel-growth-in-the-global-video-conferencing-devices-sector/" target="_blank" rel="noopener">frost.com</a> · El alquiler de equipos audiovisuales solo en Estados Unidos mueve US$10.600 millones al año (<a href="https://www.ibisworld.com/united-states/market-size/audio-visual-equipment-rental/6234/" target="_blank" rel="noopener">IBISWorld</a>).</p>
+  </div>
+</section>
+
+<!-- 04 Imagina -->
+<section class="slide lt tex-lines" id="s-imagina" data-title="Imagina">
+  <div class="inner">
+    <div class="lbl rv">Imagina un martes cualquiera</div>
+    <h2 class="h2 rv" style="--d:1">Una reunión. <span class="grad">Cuatro momentos.</span> Un cliente nuevo.</h2>
+    <div class="dream">
+      <div class="scenes rv" style="--d:2"><i class="ln"></i>
+        <div class="scene" style="--d:0"><time>9:00 a. m.</time><h3>Una empresa reserva un Hub de 75" para su taller del jueves.</h3><p>Entra desde Google, cotiza por WhatsApp con HalconBot en dos minutos y paga en línea. Nadie de Laberint tuvo que contestar.</p></div>
+        <div class="scene" style="--d:1"><time>Jueves, 2:00 p. m.</time><h3>El taller arranca. El facilitador escribe en el Note Board.</h3><p>Lo que escribe en el acrílico aparece en la pantalla y para los que están conectados desde Medellín. La sesión se está grabando.</p></div>
+        <div class="scene" style="--d:2"><time>Jueves, 4:45 p. m.</time><h3>Veinte personas escanean un código QR y se llevan las notas.</h3><p>Cada una llega a una página con la marca Laberint. Veinte personas acaban de ver, en vivo, lo que Laberint vende.</p></div>
+        <div class="scene" style="--d:3"><time>30 días después</time><h3>La empresa compra la sala completa.</h3><p>Lo que pagó de alquiler se abona a la compra. HalconBot ya tenía la conversación abierta; el asesor solo cerró.</p></div>
+      </div>
+      <div class="dream-art rv-3d" style="--d:3">
+        <div class="glass"></div>
+        <div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%"></div><div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%;animation-delay:2s"></div><div class="ring" style="width:60%;aspect-ratio:1;left:20%;top:-10%;animation-delay:4s"></div>
+        <div class="word"><b>Cada reunión con un Note Board es una demostración frente a veinte personas.</b><span>Esa es la idea. Todo lo demás en esta propuesta existe para que eso pase cien veces al año.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 Note Board -->
+<section class="slide wh noise-lt glow-tr" id="s-noteboard" data-title="Note Board">
+  <div class="inner">
+    <div class="nb-wrap">
+      <div>
+        <div class="lbl rv">La estrella · Note Board</div>
+        <h2 class="h2 rv" style="--d:1">Escribe en acrílico.<br><span class="grad">Llega a todos.</span></h2>
+        <p class="lead rv" style="--d:2">Un tablero normal que se transmite a la pantalla y a los conectados, genera un código QR para que cada asistente se lleve las notas y graba la charla con voz y presentación en la nube. Nadie cambia su forma de dar clase o de reunirse.</p>
+        <div class="feat">
+          <div class="rv" style="--d:3"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><div><b>Del acrílico a la pantalla, en vivo</b><span>Lo que se escribe aparece al instante en la sala y en remoto.</span></div></div>
+          <div class="rv" style="--d:4"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7"/></svg><div><b>Un QR y las notas son de todos</b><span>Cada asistente se va con lo escrito y la grabación. Y con la marca Laberint.</span></div></div>
+          <div class="rv" style="--d:5"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3" fill="#E8000A" stroke="none"/></svg><div><b>Graba la charla completa</b><span>Presentación, voz y notas manuscritas, en la nube, con bajo consumo de datos.</span></div></div>
+        </div>
+        <p class="src rv" style="--d:6">Referencia de precio en el mercado: la cámara Logitech Scribe, que solo transmite el tablero, se vende en US$1.299 (<a href="https://www.logitech.com/en-us/business/shop/p/scribe.960-001332" target="_blank" rel="noopener">logitech.com</a>). Datos del Note Board: <a href="https://laberint.co/servicios-portafolio-corporativo/" target="_blank" rel="noopener">laberint.co</a> y sesión del 14 de diciembre.</p>
+      </div>
+      <div class="nb-scene rv-3d tilt" style="--d:3">
+        <div class="board"><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 40 C60 20, 90 60, 130 35 S180 50, 185 30"/><path d="M25 80 h70 M25 95 h110 M25 110 h50"/><path class="red" d="M140 85 l15 18 l30 -40"/></svg><span class="tag">Acrílico común</span><i class="marker"></i></div>
+        <div class="flow" aria-hidden="true"></div>
+        <div class="tvcol">
+          <div class="tv"><div class="scr"></div><span class="live">En vivo · Sala + remoto</span><span class="rec"><i></i>REC 00:14:32</span><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 40 C60 20, 90 60, 130 35 S180 50, 185 30"/><path d="M25 80 h70 M25 95 h110 M25 110 h50"/><path d="M140 85 l15 18 l30 -40" style="stroke:#FF1A22"/></svg></div>
+          <div class="phone-s"><div class="ps"><div class="notch"></div><div class="qr" id="qr"></div><div class="t1">Tus notas están listas</div><div class="t2">Taller de planeación · 47 min</div><span class="ok">Descargar</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 Laberint Flex -->
+<section class="slide lt tex-grid aurora aurora-l" id="s-flex" data-title="Laberint Flex">
+  <svg class="brand-mark" style="top:-60px;right:-40px" viewBox="0 0 100 140" aria-hidden="true"><polygon points="55,0 10,60 40,60 25,140 90,50 55,50"/></svg>
+  <div class="inner">
+    <div class="flex-grid">
+      <div>
+        <div class="lbl rv">La puerta nueva · alquiler</div>
+        <h2 class="h2 rv" style="--d:1">Laberint Flex.<br><em>La sala por días, no por años.</em></h2>
+        <p class="lead rv" style="--d:2">Nombre de trabajo para la línea de alquiler. Mismo catálogo, tres formas de entrar: evento, proyecto o sala por suscripción. Y una regla que convierte: lo pagado en alquiler se abona a la compra.</p>
+        <div class="modes">
+          <div class="mode rv" style="--d:3"><div class="d">1 día<small>Evento</small></div><div><b>Un Hub, un Classmeet o un Note Board para el taller, la junta o el lanzamiento.</b><span>Entrega, instalación y soporte en sitio incluidos.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
+          <div class="mode rv" style="--d:4"><div class="d">1 sem<small>Proyecto</small></div><div><b>Capacitaciones, auditorías, consultorías y equipos de proyecto.</b><span>Tarifa semanal con Note Board para que nada se pierda.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
+          <div class="mode rv" style="--d:5"><div class="d">1 mes<small>Sala Flex</small></div><div><b>La sala completa por suscripción, con soporte y reposición.</b><span>Para empresas que no quieren capital en equipos. A los 12 meses, es suya.</span></div><div class="arrow"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div></div>
+        </div>
+      </div>
+      <div class="rv-3d" style="--d:4">
+        <div class="device-browser tilt">
+          <div class="db-bar"><div class="db-dots"><span class="r"></span><span class="y"></span><span class="g"></span></div><div class="db-url">laberint.co/flex</div></div>
+          <div class="db-body">
+            <div class="db-nav"><span>LABERINT <b>FLEX</b></span><span>Catálogo · Cómo funciona · Aliados</span></div>
+            <div class="db-hero">Reserva tu sala para el jueves.<small>Entrega e instalación en Bogotá en 24 horas. Lo que pagues se abona si compras.</small></div>
+            <div class="db-cat">
+              <div class="db-item"><div class="ph"></div><b>Laberint Hub 75"</b><span>Pantalla táctil + cámara + 6 mics</span><em>Desde $ · día</em></div>
+              <div class="db-item"><div class="ph w"></div><b>Note Board</b><span>Tablero que transmite, graba y comparte</span><em>Desde $ · día</em></div>
+              <div class="db-item"><div class="ph"></div><b>Classmeet</b><span>Barra de videoconferencia 120º</span><em>Desde $ · día</em></div>
+            </div>
+            <div class="db-cta"><span>Jueves 18 · 2:00 p. m. · Sala de 12</span><div class="db-cal"><i>L</i><i>M</i><i>M</i><i class="on">J</i><i>V</i></div><b>Reservar</b></div>
+          </div>
+        </div>
+        <p class="mock-note">Vista de referencia de la landing Laberint Flex. Las tarifas las define Laberint.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 Simulador -->
+<section class="slide lt tex-dots" id="s-sim" data-title="Simulador">
+  <div class="inner">
+    <div class="sim">
+      <div>
+        <div class="lbl rv">Simulador · la flota en números</div>
+        <h2 class="h2 rv" style="--d:1">Mueva los controles. <span class="grad">Esa es su nueva línea.</span></h2>
+        <p class="lead rv" style="--d:2">Una simulación para dimensionar el negocio de alquiler con equipos que ya tienen en inventario o en consignación de sus socios. Las tarifas son supuestos; ustedes las ajustan.</p>
+        <div class="ctrl rv" style="--d:3">
+          <label><div class="lr"><span>Equipos en la flota Flex</span><b><span id="oA">10</span> equipos</b></div><input type="range" id="cA" min="3" max="40" value="10"></label>
+          <label><div class="lr"><span>Días alquilados al mes por equipo</span><b><span id="oB">6</span> días</b></div><input type="range" id="cB" min="1" max="22" value="6"></label>
+          <label><div class="lr"><span>Tarifa promedio por día</span><b id="oC">$700.000</b></div><input type="range" id="cC" min="250000" max="1500000" step="50000" value="700000"></label>
+          <label><div class="lr"><span>Clientes de alquiler que terminan comprando</span><b><span id="oD">15</span> %</b></div><input type="range" id="cD" min="0" max="40" value="15"></label>
+        </div>
+      </div>
+      <div class="result rv-3d" style="--d:4">
+        <div class="k">Ingreso mensual por alquiler</div>
+        <div class="v" id="outV">$42.000.000</div>
+        <div class="v2"><span id="outY">$504.000.000</span> al año, sin contar la venta de equipos</div>
+        <div class="row">
+          <div><b id="outR">60</b><span>reservas al mes que entran por web, WhatsApp y aliados</span></div>
+          <div><b id="outS">9</b><span>ventas de sala al mes nacidas de un alquiler</span></div>
+        </div>
+        <div class="note">Simulación. El ingreso es equipos × días × tarifa. Las ventas son reservas × porcentaje de conversión. No incluye costos de logística ni depreciación.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 El sistema -->
+<section class="slide wh tex-lines" id="s-sistema" data-title="El sistema">
+  <div class="inner">
+    <div class="lbl rv">Cómo funciona el sistema completo</div>
+    <h2 class="h2 rv" style="--d:1">De la búsqueda en Google <em>a la sala instalada.</em> Sin que nadie persiga a nadie.</h2>
+    <div class="sys">
+      <i class="ln"></i>
+      <div class="step rv" style="--d:2"><div class="dot"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><b>Atraer</b><span>Google Ads por intención, LinkedIn a decisores, reels de demo.</span></div>
+      <div class="step rv" style="--d:3"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8"/></svg></div><b>Convencer</b><span>Landing Flex con catálogo, cotizador y reserva. Página Note Board con demo.</span></div>
+      <div class="step rv" style="--d:4"><div class="dot"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><b>Cotizar 24/7</b><span>HalconBot en WhatsApp cotiza, agenda y califica. Es también el CRM.</span></div>
+      <div class="step rv" style="--d:5"><div class="dot"><svg viewBox="0 0 24 24"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><b>Entregar</b><span>Logística, instalación y soporte de Laberint. Lo que ya hacen bien.</span></div>
+      <div class="step rv" style="--d:6"><div class="dot"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v7h-7"/></svg></div><b>Multiplicar</b><span>Cada QR del Note Board lleva a una página Laberint. Cada asistente, un contacto nuevo.</span></div>
+      <div class="step rv" style="--d:7"><div class="dot"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div><b>Vender</b><span>El alquiler se abona a la compra. El asesor cierra con la conversación ya abierta.</span></div>
+    </div>
+    <div class="insight rv" style="--d:8"><div class="n">×20</div><p><b>El Note Board es el único producto del catálogo que se demuestra solo.</b> Cada taller con veinte asistentes son veinte personas que vieron funcionar la tecnología y escanearon un QR de Laberint. Ningún anuncio hace eso.</p></div>
+  </div>
+</section>
+
+<!-- 09 Aliados -->
+<section class="slide wh tex-grid glow-bl" id="s-aliados" data-title="Aliados">
+  <div class="inner">
+    <div class="lbl rv">Programa de aliados</div>
+    <h2 class="h2 rv" style="--d:1">Quien ya tiene la sala, <span class="grad">vende la tecnología.</span></h2>
+    <p class="lead rv" style="--d:2">Los equipos de Laberint se usan en espacios de otros. Esos otros pueden ser su fuerza de ventas: una comisión por reserva referida, un kit de aliado y una página propia para cada uno. We Rock diseña el programa, recluta y hace el seguimiento.</p>
+    <div class="allies">
+      <div class="card rv" style="--d:3"><div class="who">Espacios</div><h3>Hoteles, centros de convenciones y coworkings</h3><p>Ya alquilan la sala. Con Laberint Flex alquilan la sala equipada y ganan por cada reserva.</p><div class="pct">10 %<small>comisión sugerida por reserva referida</small></div></div>
+      <div class="card rv" style="--d:4"><div class="who">Eventos</div><h3>Productoras BTL, organizadores y agencias de eventos</h3><p>Necesitan pantallas, cámaras y audio en cada evento. Hoy improvisan proveedores.</p><div class="pct">10 %<small>comisión o tarifa de aliado preferente</small></div></div>
+      <div class="card rv" style="--d:5"><div class="who">Educación y consultoría</div><h3>Universidades, facilitadores y consultores</h3><p>Dan talleres todos los días. El Note Board les resuelve la memoria de cada sesión.</p><div class="pct">Note Board<small>programa de embajadores con equipo en comodato</small></div></div>
+    </div>
+    <p class="src rv" style="--d:6">Los porcentajes son una propuesta de arranque; se definen con Laberint según su margen por línea.</p>
+  </div>
+</section>
+
+<!-- 10 Benchmark -->
+<section class="slide lt noise-lt" id="s-bench" data-title="Referentes">
+  <div class="inner">
+    <div class="lbl rv">Referentes reales</div>
+    <h2 class="h2 rv" style="--d:1">Quién ya lo hace, <span class="grad">y quién lo hizo mal.</span></h2>
+    <div class="bench">
+      <div class="card rv" style="--d:2"><div class="where">Estados Unidos</div><h3>Rentacomputer</h3><p>Alquiler a corto plazo de equipos AV, pantallas y salas de reunión para empresas. Vende "pilotos" para que el cliente pruebe antes de estandarizar.</p><a href="https://www.rentacomputer.com/industries/enterprise" target="_blank" rel="noopener">Ver sitio <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+      <div class="card rv" style="--d:3"><div class="where">Reino Unido · Australia</div><h3>Hire Intelligence</h3><p>Líder en alquiler de tecnología a corto plazo. Su promesa: cotización en 20 minutos; entrega, instalación, prueba y soporte en sitio.</p><a href="https://hire-intelligence.co.uk" target="_blank" rel="noopener">Ver sitio <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+      <div class="card rv" style="--d:4"><div class="where">Bogotá</div><h3>Corferias</h3><p>Publica un catálogo de servicios de alquiler para expositores, con equipos audiovisuales. La demanda existe; la oferta especializada en salas, no.</p><a href="https://corferias.com/pdf/catalogo-servicios-alquiler-2026.pdf" target="_blank" rel="noopener">Ver catálogo <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+      <div class="card rv" style="--d:5"><div class="where">Global</div><h3>Logitech Scribe</h3><p>Cámara que transmite un tablero a la videollamada por US$1.299. Solo transmite: no genera QR ni graba la charla. El Note Board hace más por el mismo dolor.</p><a href="https://www.logitech.com/en-us/business/shop/p/scribe.960-001332" target="_blank" rel="noopener">Ver producto <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+      <div class="card fail rv" style="--d:6"><div class="where">El que falló · Reino Unido</div><h3>Kaptivo</h3><p>Pionero de la cámara de tablero. Fue comprado por Lifesize, descontinuado en 2022 y su nube apagada: miles de equipos quedaron inútiles. Buen hardware sin canal ni servicio no sobrevive.</p><a href="https://sharetheboard.com/kaptivo-fix" target="_blank" rel="noopener">Leer el caso <svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></a></div>
+    </div>
+    <p class="src rv" style="--d:7">Fuentes: sitios de cada empresa; <a href="https://www.techtarget.com/searchunifiedcommunications/news/252501035/Logitech-launches-video-conferencing-whiteboard-camera" target="_blank" rel="noopener">TechTarget</a> sobre Scribe y Kaptivo; <a href="https://www.cdw.com/product/lifesize-kaptivo-whiteboard-camera-system/5959924" target="_blank" rel="noopener">CDW</a> (descontinuado el 15 de julio de 2022).</p>
+  </div>
+</section>
+
+<!-- 11 Canales -->
+<section class="slide lt tex-dots" id="s-canales" data-title="Canales">
+  <div class="inner">
+    <div class="lbl rv">Marketing por canal</div>
+    <h2 class="h2 rv" style="--d:1">Cada canal con un trabajo. <em>Ninguno de adorno.</em></h2>
+    <div class="chan">
+      <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div><h3>Google Ads</h3><p>Captura a quien ya busca: "alquiler pantalla interactiva Bogotá", "equipos para evento corporativo", "sala de videoconferencia". Intención pura.</p><div class="meta"><span>Búsqueda</span><span>Bogotá y Sabana</span><span>Landing Flex</span></div></div>
+      <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v6M8 7v.5M12 17v-4a2 2 0 0 1 4 0v4"/></svg></div><h3>LinkedIn Ads</h3><p>Llega a gerentes de TI, compras, talento humano y gerentes generales de empresas de 50 a 1.000 empleados. Mensaje: la sala sin capital.</p><div class="meta"><span>Decisores</span><span>Sala Flex</span><span>Note Board</span></div></div>
+      <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></div><h3>Contenido y reels de demo</h3><p>El Note Board en acción, 30 segundos. Instagram y LinkedIn con la marca en modo producto, no en modo catálogo.</p><div class="meta"><span>8 piezas al mes</span><span>Reels</span><span>Carruseles</span></div></div>
+      <div class="card rv" style="--d:5"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>HalconBot, el CRM incluido</h3><p>Cotiza alquileres 24/7, agenda demos, etiqueta cada contacto por etapa y avisa al asesor. Prueba real en Vanity: 74 % de los mensajes resueltos por IA.</p><div class="meta"><span>WhatsApp con IA</span><span>Base de datos</span><span>Envíos por segmento</span></div></div>
+      <div class="card rv" style="--d:6"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Visibilidad en IA (AEO)</h3><p>Cuando alguien le pregunte a ChatGPT o Gemini dónde alquilar una pantalla interactiva en Bogotá, la respuesta debe ser Laberint. Opcional.</p><div class="meta"><span>ChatGPT</span><span>Gemini</span><span>Opcional</span></div></div>
+      <div class="card rv" style="--d:7"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM4 20h16"/><path d="M9 9l3 3 3-3"/></svg></div><h3>Motor comercial y aliados</h3><p>Prospección directa a los 200 espacios y productoras que más alquilan en Bogotá, comité semanal y seguimiento de cada oportunidad en el CRM.</p><div class="meta"><span>Prospección</span><span>Comité semanal</span><span>Aliados</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 Mockups -->
+<section class="slide lt tex-lines glow-tr" id="s-mocks" data-title="Así se ve">
+  <div class="inner">
+    <div class="lbl rv">Así se ve en la mano del cliente</div>
+    <h2 class="h2 rv" style="--d:1">Cotizar una sala <span class="grad">debería ser así de fácil.</span></h2>
+    <div class="mocks">
+      <div class="rv-3d tilt" style="--d:2"><div class="wa"><div class="hd"><div class="av">L</div><div><b>Laberint Flex</b><span>HalconBot · responde en segundos</span></div></div><div class="msgs">
+        <div class="m out" style="--d:0">Hola, necesito una pantalla táctil grande para un taller el jueves, somos 14.<small>9:02</small></div>
+        <div class="m in" style="--d:1">¡Hola! Para 14 personas te recomiendo el Laberint Hub de 75" con cámara y micrófonos. ¿El taller es presencial o híbrido?<small>9:02</small></div>
+        <div class="m out" style="--d:2">Híbrido, hay 4 en Medellín.<small>9:03</small></div>
+        <div class="m in" style="--d:3">Perfecto. Te propongo el Hub 75" + Note Board para que los de Medellín vean el tablero en vivo y todos se lleven las notas con un QR. Jueves 18, entrega 8 a. m. ¿Te envío la cotización y el enlace de pago?<small>9:03</small></div>
+        <div class="m out" style="--d:4">Sí, por favor 🙌<small>9:04</small></div>
+      </div></div><p class="mock-note">HalconBot cotiza, agenda y guarda el contacto en el CRM.</p></div>
+      <div class="rv-3d tilt" style="--d:3"><div class="phone"><div class="notch"></div><div class="scr">
+        <div class="hero"><small>Note Board</small><b>Lo que escribas, se queda con todos.</b><span>Transmite, graba y comparte por QR.</span></div>
+        <div class="mini"><i></i><i></i><i></i></div>
+        <div class="list"><div><b>Ver demo de 40 segundos</b><span>▶</span></div><div><b>Alquilar por un día</b><span>→</span></div><div><b>Comprar para mi sala</b><span>→</span></div></div>
+        <div class="cta">Hablar con un asesor</div>
+      </div></div><p class="mock-note">Página del Note Board, a donde llega cada QR.</p></div>
+      <div class="rv" style="--d:4">
+        <div class="card" style="padding:26px"><div class="lbl" style="margin-bottom:10px">Lo que se construye</div><ul style="list-style:none;display:grid;gap:10px;font-size:14px;color:var(--ink2)">
+          <li><b>Landing Laberint Flex</b> con catálogo, cotizador y reserva, dentro de laberint.co.</li>
+          <li><b>Página Note Board</b> con demo interactiva y la página de notas con marca para cada QR.</li>
+          <li><b>HalconBot</b> configurado con el catálogo, tarifas y agenda de Laberint.</li>
+          <li><b>Video demo</b> del Note Board y dos reels de lanzamiento.</li>
+          <li><b>Submarca Flex</b>: nombre, identidad de la línea y piezas comerciales.</li>
+          <li><b>Kit de aliados</b>: presentación, acuerdo y página de referidos.</li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 Ruta -->
+<section class="slide wh tex-grid" id="s-ruta" data-title="Hoja de ruta">
+  <div class="inner">
+    <div class="lbl rv">Hoja de ruta · 4 meses</div>
+    <h2 class="h2 rv" style="--d:1">Del acuerdo a la primera sala alquilada <span class="grad">en seis semanas.</span></h2>
+    <div class="phases">
+      <div class="phase rv" style="--d:2"><div class="ph-n">01</div><div class="ph-t">Mes 1 · Cimientos</div><h3>Construir la puerta</h3><ul><li>Submarca Laberint Flex y tarifas por modalidad</li><li>Landing Flex con cotizador y reserva</li><li>Página y video demo del Note Board</li><li>HalconBot con catálogo y agenda</li><li>Kit de aliados</li></ul><div class="goal"><b>Meta:</b> todo en línea el día 30.</div></div>
+      <div class="phase rv" style="--d:3"><div class="ph-n">02</div><div class="ph-t">Mes 2 · Lanzamiento</div><h3>Encender los canales</h3><ul><li>Google Ads y LinkedIn Ads al aire</li><li>Primeros 8 contenidos y reels de demo</li><li>Prospección a 50 espacios y productoras</li><li>Primeros 5 aliados firmados</li></ul><div class="goal"><b>Meta:</b> 20 cotizaciones y las primeras reservas.</div></div>
+      <div class="phase rv" style="--d:4"><div class="ph-n">03</div><div class="ph-t">Mes 3 · Tracción</div><h3>Demostrar con datos</h3><ul><li>Optimización de campañas con datos reales</li><li>Programa de embajadores Note Board</li><li>Primer evento propio: "La sala del futuro" para 40 decisores</li><li>Casos de los primeros clientes</li></ul><div class="goal"><b>Meta:</b> 40 reservas al mes y la primera venta nacida de un alquiler.</div></div>
+      <div class="phase rv" style="--d:5"><div class="ph-n">04</div><div class="ph-t">Mes 4 · Escala</div><h3>Repetir lo que funciona</h3><ul><li>Sala Flex por suscripción a cartera actual</li><li>AEO: Laberint como respuesta en la IA</li><li>Alianzas con hoteles y centros de convenciones</li><li>Tablero mensual de resultados</li></ul><div class="goal"><b>Meta:</b> el sistema paga su propio costo.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 Casos -->
+<section class="slide wh noise-lt aurora aurora-l" id="s-casos" data-title="Casos">
+  <svg class="brand-mark" style="bottom:-80px;left:-60px;transform:rotate(-8deg)" viewBox="0 0 100 140" aria-hidden="true"><polygon points="55,0 10,60 40,60 25,140 90,50 55,50"/></svg>
+  <div class="inner">
+    <div class="lbl rv">Casos y trayectoria</div>
+    <h2 class="h2 rv" style="--d:1">Ya construimos sistemas <em>que venden solos.</em></h2>
+    <div class="cases">
+      <div class="case lead-case rv" style="--d:2"><div class="who">David Higuera · We Rock</div><div class="n">+15 <small>años</small></div><p>Más de 15 años en estrategia digital, dirigiendo marcas, comercio electrónico y marketing. We Rock, fundada en 2018, diseña y opera sistemas de crecimiento para empresas.</p></div>
+      <div class="case rv" style="--d:3"><div class="who">Vanity · Bogotá</div><div class="n">$7 M <small>→</small> $24 M</div><p>Ventas mensuales con HalconBot. En una semana, 1.954 mensajes y solo 682 con intervención humana: 74 % resueltos por IA.</p><div class="s">Datos del cliente, 2026</div></div>
+      <div class="case rv" style="--d:4"><div class="who">Boxi Sleep · Colombia</div><div class="n">~200 <small>unidades/mes</small></div><p>Como director de marketing, desarrollo y comercial: ~$320 millones al mes, finalista eCommerce Awards Colombia 2017 e inversión de Axon Partners.</p><div class="s">Revista P&amp;M, abril 2017</div></div>
+      <div class="case rv" style="--d:5"><div class="who">Remarkable · Australia</div><div class="n">Oro <small>MUSE</small></div><p>Oro MUSE Creative Awards en diseño y desarrollo web accesible, nivel WCAG AAA, con Think Creative Agency.</p><div class="s">MUSE Creative Awards 2025</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 Inversión -->
+<section class="slide lt tex-dots" id="s-inversion" data-title="Inversión">
+  <div class="inner">
+    <div class="lbl rv">Inversión · plan de 4 meses</div>
+    <h2 class="h2 rv" style="--d:1">Todo desglosado. <span class="grad">Nada escondido.</span></h2>
+    <div class="inv-wrap rv-3d" style="--d:3"><table class="inv" id="inv"></table>
+      <p class="inv-foot">Implementación de pago único por hitos 50 / 30 / 20 y servicios mensuales desde el mes 2, cuando ya hay qué promocionar. Valores en pesos colombianos, antes de IVA. Configuración de <b>HalconBot y el CRM</b> incluida sin costo, aporte de We Rock. El plan de HalconBot (Growth, US$89 al mes) y la pauta se pagan directo. <b>AEO</b> opcional: $1.200.000 al mes. El <b>modelo aliado</b> de la siguiente diapositiva cambia los servicios mensuales; la implementación es igual en ambos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 16 Modelo aliado -->
+<section class="slide wh tex-grid glow-bl" id="s-aliado" data-title="Modelo aliado">
+  <div class="inner">
+    <div class="model">
+      <div>
+        <div class="lbl rv">El modelo que propusimos ayer</div>
+        <h2 class="h2 rv" style="--d:1">Aliados de verdad: <span class="grad">un fee que cubre costos y ganamos cuando venden.</span></h2>
+        <p class="lead rv" style="--d:2">En vez de los $5.000.000 mensuales del plan clásico, We Rock cobra un fee base de $3.000.000 que cubre el equipo y los costos, más un 8 % de las ventas de alquiler y Note Board que entren por el sistema (web, HalconBot, campañas y aliados, todo registrado en el CRM).</p>
+        <div class="model-list rv" style="--d:3">
+          <div><i>1</i><span><b>Mismo alcance.</b> Los cuatro servicios mensuales completos, sin recortes.</span></div>
+          <div><i>2</i><span><b>Punto de equilibrio en $25.000.000 de ventas al mes.</b> Por debajo, el modelo aliado les cuesta menos; por encima, We Rock gana junto con Laberint.</span></div>
+          <div><i>3</i><span><b>Compromiso de 4 meses</b> y revisión del porcentaje al sexto, con los datos sobre la mesa.</span></div>
+        </div>
+      </div>
+      <div class="rv-3d" style="--d:4">
+        <div class="seg" role="tablist"><button class="act" data-v="10000000">Ventas: $10 M</button><button data-v="25000000">$25 M</button><button data-v="60000000">$60 M</button></div>
+        <label style="display:block;margin-bottom:6px"><div class="lr" style="display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:8px"><span>Ventas mensuales que entran por el sistema</span><b id="oV" style="color:var(--red)">$10.000.000</b></div><input type="range" id="cV" min="0" max="100000000" step="1000000" value="10000000"></label>
+        <div class="cmp">
+          <div class="card" id="cardC"><span class="tag">Conviene</span><div class="t">Plan clásico</div><div class="v">$5.000.000<small> / mes</small></div><p>Fee fijo por los cuatro servicios. Sin participación en ventas.</p></div>
+          <div class="card" id="cardA"><span class="tag">Conviene</span><div class="t">Modelo aliado</div><div class="v" id="vA">$3.800.000<small> / mes</small></div><p>$3.000.000 de base + 8 % de <span id="vS">$10.000.000</span> en ventas.</p></div>
+        </div>
+        <p class="src">Las ventas se miden sobre el valor facturado antes de IVA de cada reserva o venta registrada en el CRM. La implementación es igual en ambos modelos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 17 Por qué We Rock -->
+<section class="slide lt tex-lines" id="s-why" data-title="Por qué We Rock">
+  <div class="inner">
+    <div class="lbl rv">Por qué We Rock</div>
+    <h2 class="h2 rv" style="--d:1">No somos una agencia. <em>Operamos el sistema con ustedes.</em></h2>
+    <div class="why">
+      <div class="card rv" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 4 7-8"/><path d="M15 8h5v5"/></svg></div><h3>Pensamos en negocio</h3><p>Antes que en piezas. Un simulador de flota y un modelo aliado dicen más de cómo trabajamos que cualquier portafolio.</p></div>
+      <div class="card rv" style="--d:3"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8M7 9h6M7 13h10"/></svg></div><h3>Construimos y operamos</h3><p>Marca, web, HalconBot, campañas, contenido y motor comercial, con un solo equipo y un comité semanal.</p></div>
+      <div class="card rv" style="--d:4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Tecnología propia</h3><p>HalconBot es nuestro. Lo configuramos, lo entrenamos con su catálogo y lo mejoramos cada semana.</p></div>
+      <div class="card rv" style="--d:5"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg></div><h3>Piel en el juego</h3><p>El modelo aliado existe porque creemos en el negocio. Si Laberint no vende, We Rock tampoco gana.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 Cierre -->
+<section class="slide lt tex-dots aurora" id="s-cierre" data-title="Siguiente paso">
+  <div class="inner">
+    <div class="lbl rv">Siguiente paso</div>
+    <h2 class="h2 rv" style="--d:1">Tres pasos y la primera sala <em>sale alquilada.</em></h2>
+    <div class="steps">
+      <div class="card rv" style="--d:2"><div class="num">01</div><h3>Elegir el modelo</h3><p>Clásico o aliado. Una llamada de 30 minutos para ajustar tarifas de alquiler y porcentajes.</p></div>
+      <div class="card rv" style="--d:3"><div class="num">02</div><h3>Firmar y arrancar</h3><p>Acuerdo de 4 meses, primer hito de implementación y sesión de arranque con el equipo de Laberint.</p></div>
+      <div class="card rv" style="--d:4"><div class="num">03</div><h3>Día 30: todo en línea</h3><p>Landing Flex, Note Board, HalconBot y video listos. Día 45: primeras reservas.</p></div>
+    </div>
+    <div class="rv" style="--d:5"><a class="btn" href="https://wa.me/573125766056?text=Hola%20David,%20vimos%20la%20propuesta%20para%20Laberint%20y%20queremos%20avanzar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Hablar con David</a></div>
+    <div class="contact rv" style="--d:6"><div><b>David Higuera</b>Director · We Rock</div><div><b>+57 312 576 6056</b>WhatsApp</div><div><b>davidh@werock.space</b>werock.space · Bogotá</div></div>
+  </div>
+  <div class="foot">We Rock · Firma de crecimiento estratégico · Propuesta válida por 30 días · Diciembre 2026</div>
+</section>
+</main>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cop=v=>'$'+Math.round(v).toLocaleString('es-CO');
+
+  // QR decorativo
+  (function(){const q=$('qr');if(!q)return;const seed=[1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1,0,0,0,1,0,0,0,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0,1,1,1];q.innerHTML=seed.map(b=>'<i class="'+(b?'':'o')+'"></i>').join('');})();
+
+  // Tabla de inversión: las sumas se calculan aquí para que nunca se descuadren
+  const split=v=>[v*.5,v*.3,v*.2,0];
+  const G1=[['Submarca Laberint Flex y Note Board','nombre de línea, identidad y piezas de venta',split(1800000)],['Landing Laberint Flex','catálogo, cotizador y reserva en laberint.co',split(4200000)],['Página y demo Note Board','demo interactiva, página de notas con marca para el QR',split(1600000)],['Video demo Note Board y 2 reels','1 jornada de producción, edición y versiones',[1600000,0,0,0]],['Kit de aliados','presentación, acuerdo y página de referidos',[700000,0,0,0]],['HalconBot y CRM','configuración y entrenamiento · aporte de We Rock',null]];
+  const G2=[['Dirección estratégica y motor comercial','comité semanal, prospección, aliados y seguimiento',[0,1600000,1600000,1600000]],['Google Ads','gestión y optimización de campañas',[0,1100000,1100000,1100000]],['LinkedIn Ads y Meta Ads','gestión de ambas plataformas',[0,1000000,1000000,1000000]],['Contenido','8 piezas al mes: reels de demo, LinkedIn, carruseles',[0,1300000,1300000,1300000]]];
+  const G3=[['Pauta Google Ads','sugerida · pago directo a Google',[0,1500000,1500000,1500000]],['Pauta LinkedIn Ads','sugerida · pago directo a LinkedIn',[0,1200000,1200000,1200000]],['Pauta Meta Ads','sugerida · pago directo a Meta',[0,600000,600000,600000]],['HalconBot plan Growth','US$89 al mes · TRM de referencia $4.200',[0,374000,374000,374000]]];
+  const sum=g=>[0,1,2,3].map(i=>g.reduce((a,r)=>a+(r[2]?r[2][i]:0),0));
+  const add=(...a)=>[0,1,2,3].map(i=>a.reduce((s,x)=>s+x[i],0));
+  const tot=a=>a.reduce((x,y)=>x+y,0);
+  const cell=(v,i)=>v?`<td data-m="Mes ${i+1}">${cop(v)}</td>`:`<td class="dash" data-m="Mes ${i+1}">—</td>`;
+  const row=r=>r[2]?`<tr><td>${r[0]}<span class="note2">${r[1]}</span></td>${r[2].map(cell).join('')}<td class="tt">${cop(tot(r[2]))}</td></tr>`:`<tr><td>${r[0]}<span class="note2">${r[1]}</span></td>${[0,1,2,3].map(i=>cell(0,i)).join('')}<td class="tt">Incluido</td></tr>`;
+  const sub=(t,a,c)=>`<tr class="${c||'sub'}"><td>${t}</td>${a.map(cell).join('')}<td class="tt">${cop(tot(a))}</td></tr>`;
+  const grp=t=>`<tr class="grp"><td colspan="6">${t}</td></tr>`;
+  const wr=add(sum(G1),sum(G2));
+  $('inv').innerHTML=`<thead><tr><th>Rubro</th><th>Mes 1</th><th>Mes 2</th><th>Mes 3</th><th>Mes 4</th><th>Total</th></tr></thead><tbody>`+
+    grp('We Rock · implementación, pago único por hitos 50 / 30 / 20')+G1.map(row).join('')+sub('Subtotal implementación',sum(G1))+
+    grp('We Rock · servicios mensuales')+G2.map(row).join('')+sub('Subtotal We Rock · implementación + mensual',wr)+
+    grp('Proveedores y pauta · pago directo de Laberint')+G3.map(row).join('')+
+    sub('Total mes a mes',add(wr,sum(G3)),'tot')+'</tbody>';
+
+  // Motor del deck
+  const slides=[...document.querySelectorAll('.slide')],dotsEl=$('dots'),cNow=$('cNow');
+  $('cAll').textContent=String(slides.length).padStart(2,'0');
+  let cur=0;
+  slides.forEach((s,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',(i+1)+'. '+s.dataset.title);b.innerHTML='<span>'+String(i+1).padStart(2,'0')+' · '+s.dataset.title+'</span>';b.addEventListener('click',()=>go(i));dotsEl.appendChild(b);});
+  const dots=[...dotsEl.children];
+  function go(i){i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+  function setActive(i){cur=i;dots.forEach((d,k)=>d.classList.toggle('act',k===i));cNow.textContent=String(i+1).padStart(2,'0');$('prog').style.width=((i+1)/slides.length*100)+'%';const s=slides[i];document.body.classList.toggle('on-light',s.classList.contains('lt')||s.classList.contains('wh'));}
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.intersectionRatio>=.5||e.target.offsetHeight>innerHeight)setActive(slides.indexOf(e.target));e.target.querySelectorAll('.cnt:not(.done)').forEach(countUp);}});},{threshold:[.15,.5]});
+  slides.forEach(s=>io.observe(s));
+  addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key;if(['ArrowDown','ArrowRight','PageDown',' '].includes(k)){e.preventDefault();go(cur+1);}else if(['ArrowUp','ArrowLeft','PageUp'].includes(k)){e.preventDefault();go(cur-1);}else if(k==='Home'){e.preventDefault();go(0);}else if(k==='End'){e.preventDefault();go(slides.length-1);}else if(k==='f'||k==='F'){toggleFs();}});
+  $('nextBtn').addEventListener('click',()=>go(cur+1));$('prevBtn').addEventListener('click',()=>go(cur-1));
+  function toggleFs(){if(!document.fullscreenElement){document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{});}else{document.exitFullscreen&&document.exitFullscreen();}}
+  $('fsBtn').addEventListener('click',toggleFs);
+  function countUp(el){el.classList.add('done');const to=+el.dataset.to,dec=+(el.dataset.dec||0);const out=v=>v.toLocaleString('es-CO',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(reduce){el.textContent=out(to);return;}const t0=performance.now(),dur=1600;(function tick(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=out(to*e);if(p<1)requestAnimationFrame(tick);})(t0);}
+
+  if(!reduce&&matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.tilt').forEach(el=>{let raf=null;el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;if(raf)cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{el.style.transform=`perspective(1200px) rotateX(${(-py*6).toFixed(2)}deg) rotateY(${(px*8).toFixed(2)}deg)`;});});el.addEventListener('mouseleave',()=>{if(raf)cancelAnimationFrame(raf);el.style.transform='none';});});
+    const c1=$('cur'),c2=$('cur2');c1.style.display=c2.style.display='block';let x=0,y=0,x2=0,y2=0;
+    addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY;c1.style.transform=`translate(${x}px,${y}px)`;});
+    (function loop(){x2+=(x-x2)*.18;y2+=(y-y2)*.18;c2.style.transform=`translate(${x2}px,${y2}px)`;requestAnimationFrame(loop);})();
+    document.querySelectorAll('a,button,input').forEach(el=>{el.addEventListener('mouseenter',()=>c2.classList.add('big'));el.addEventListener('mouseleave',()=>c2.classList.remove('big'));});
+  }
+
+  // Carruseles en celular
+  (function(){const arrow='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+    document.querySelectorAll('.stats,.allies,.bench,.chan,.phases,.cases,.why,.steps').forEach(g=>{const n=g.children.length;if(n<3)return;g.classList.add('m-swipe');const h=document.createElement('div');h.className='swipe-hint';h.setAttribute('aria-hidden','true');h.innerHTML='<span>Desliza</span>'+arrow+'<span class="bar2"><i></i></span><b>1 / '+n+'</b>';g.parentNode.insertBefore(h,g);const bar=h.querySelector('i'),num=h.querySelector('b');bar.style.setProperty('--w',(100/n)+'%');g.addEventListener('scroll',()=>{const max=g.scrollWidth-g.clientWidth,p=max>0?g.scrollLeft/max:0,i=Math.round(p*(n-1));num.textContent=(i+1)+' / '+n;bar.style.setProperty('--x',(p*(n-1)*100)+'%');},{passive:true});});
+  })();
+
+  // Simulador de flota
+  const rng=[...document.querySelectorAll('input[type=range]')];
+  const paint=r=>r.style.setProperty('--p',((r.value-r.min)/(r.max-r.min)*100)+'%');
+  function sim(){const A=+$('cA').value,B=+$('cB').value,C=+$('cC').value,D=+$('cD').value;$('oA').textContent=A;$('oB').textContent=B;$('oC').textContent=cop(C);$('oD').textContent=D;const v=A*B*C;$('outV').textContent=cop(v);$('outY').textContent=cop(v*12);const res=A*B;$('outR').textContent=res;$('outS').textContent=Math.round(res*D/100);}
+  ['cA','cB','cC','cD'].forEach(id=>$(id).addEventListener('input',()=>{paint($(id));sim();}));sim();
+
+  // Modelo aliado
+  const BASE=3000000,PCT=.08,CLASICO=5000000;
+  function model(){const V=+$('cV').value;$('oV').textContent=cop(V);$('vS').textContent=cop(V);const a=BASE+V*PCT;$('vA').innerHTML=cop(a)+'<small> / mes</small>';$('cardA').classList.toggle('win',a<=CLASICO);$('cardC').classList.toggle('win',a>CLASICO);document.querySelectorAll('.seg button').forEach(b=>b.classList.toggle('act',+b.dataset.v===V));}
+  $('cV').addEventListener('input',()=>{paint($('cV'));model();});
+  document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{$('cV').value=b.dataset.v;paint($('cV'));model();}));
+  rng.forEach(paint);model();
+
+  // Partículas flotantes sobre las diapositivas claras
+  (function(){
+    const cv=$('dust');if(!cv||reduce)return;const ctx=cv.getContext('2d');let W=0,H=0,P=[];const mouse={x:-999,y:-999};
+    function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);const n=W<769?28:70;P=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.5,vx:(Math.random()-.5)*.12,vy:-(Math.random()*.16+.04),a:Math.random()*.3+.12,red:i%6===0,ph:Math.random()*6.3}));}
+    size();addEventListener('resize',size);addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY;},{passive:true});
+    let t=0;(function loop(){t+=.016;if(document.body.classList.contains('on-light')){ctx.clearRect(0,0,W,H);P.forEach(p=>{p.x+=p.vx+Math.sin(t*.6+p.ph)*.08;p.y+=p.vy;if(p.y<-10){p.y=H+10;p.x=Math.random()*W;}if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;const d=Math.hypot(p.x-mouse.x,p.y-mouse.y),m=d<140?(1-d/140):0;const r=p.r+m*2.2,al=p.a+m*.5;if(p.red){const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,r*5);g.addColorStop(0,'rgba(232,0,10,'+(al*.7)+')');g.addColorStop(1,'rgba(232,0,10,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,r*5,0,7);ctx.fill();ctx.fillStyle='rgba(232,0,10,'+Math.min(1,al+.2)+')';}else ctx.fillStyle='rgba(10,10,10,'+al*.55+')';ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fill();});}requestAnimationFrame(loop);})();
+  })();
+
+  // Portada: del tablero a cada silla de la sala, y de ahí a la pantalla
+  (function(){
+    const cv=$('net');if(!cv)return;const ctx=cv.getContext('2d');let W=0,H=0,M=false,s=null,t0=performance.now();const mouse={x:-999,y:-999};
+    function rnd(i){const x=Math.sin(i*127.1)*43758.5453;return x-Math.floor(x);}
+    function build(){
+      const lim=M?Math.max(document.querySelector('#s-portada .inner').offsetTop-20,250):H;
+      const x0=M?W*.06:W*.5,x1=M?W*.94:W*.95,cy=M?Math.min(lim,280)*.5+40:H*.5;
+      const w=x1-x0,h=M?Math.min(lim,280)*.42:Math.min(H*.4,w*.5);
+      // tablero a la izquierda del área, pantalla a la derecha, mesa ovalada en medio
+      const board={x:x0+w*.08,y:cy-h*.12,bw:w*.17,bh:h*.95},screen={x:x1-w*.07,y:cy-h*.12,bw:w*.13,bh:h*.8};
+      const rect=(cx,cyy,bw,bh,n)=>{const p=[];for(let i=0;i<n;i++){const u=i/n*4,k=Math.floor(u),f=u-k;let x,y;if(k===0){x=cx-bw/2+bw*f;y=cyy-bh/2;}else if(k===1){x=cx+bw/2;y=cyy-bh/2+bh*f;}else if(k===2){x=cx+bw/2-bw*f;y=cyy+bh/2;}else{x=cx-bw/2;y=cyy+bh/2-bh*f;}p.push({x,y,b:rnd(i+n)*6.3});}return p;};
+      const bNodes=rect(board.x,board.y,board.bw,board.bh,M?12:20),sNodes=rect(screen.x,screen.y,screen.bw,screen.bh,M?12:16);
+      const seats=[],N=M?12:18,ex=x0+w*.5,ey=cy+h*.1,rx=w*.26,ry=h*.42;
+      for(let i=0;i<N;i++){const a=i/N*Math.PI*2;seats.push({x:ex+Math.cos(a)*rx,y:ey+Math.sin(a)*ry,on:false,busy:false,b:rnd(i)*6.3});}
+      const dust=Array.from({length:M?40:90},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.1+.3,vy:-(Math.random()*.18+.04),a:Math.random()*.2+.05}));
+      return{board,screen,bNodes,sNodes,seats,dust,pulses:[],next:1.2,lit:0,hold:0,toScreen:[],ex,ey,rx,ry,h};
+    }
+    function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.offsetWidth;H=cv.offsetHeight;M=innerWidth<769;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);s=build();}
+    size();addEventListener('resize',size);document.fonts&&document.fonts.ready.then(size);
+    cv.parentElement.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
+    function link(a,b,al){const nm=Math.min(Math.hypot(a.x-mouse.x,a.y-mouse.y),Math.hypot(b.x-mouse.x,b.y-mouse.y)),m=nm<180?(1-nm/180)*.5:0;ctx.strokeStyle='rgba(232,0,10,'+Math.min(al+m,1)+')';ctx.lineWidth=.7+m;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}
+    function node(x,y,r,hot){const g=ctx.createRadialGradient(x,y,r*.4,x,y,r*(hot?8:5));g.addColorStop(0,'rgba(232,0,10,'+(hot?.5:.2)+')');g.addColorStop(1,'rgba(232,0,10,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r*(hot?8:5),0,7);ctx.fill();ctx.fillStyle=hot?'#ff2a31':'#E8000A';ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();}
+    function label(t,x,y,hot){ctx.font=(hot?'700 ':'600 ')+'10px Inter, sans-serif';ctx.textBaseline='middle';ctx.textAlign='center';ctx.fillStyle=hot?'#fff':'rgba(255,255,255,.45)';ctx.fillText(t.split('').join(String.fromCharCode(8202)),x,y);}
+    function frame(now){
+      const t=(now-t0)/1000;ctx.clearRect(0,0,W,H);
+      s.dust.forEach(d=>{d.y+=d.vy;if(d.y<0)d.y=H;ctx.fillStyle='rgba(255,255,255,'+d.a+')';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,7);ctx.fill();});
+      // tablero
+      const bn=s.bNodes.map(p=>({x:p.x+Math.sin(t*.6+p.b)*1.2,y:p.y+Math.cos(t*.5+p.b)*1.2}));
+      for(let i=0;i<bn.length;i++){link(bn[i],bn[(i+1)%bn.length],.45);node(bn[i].x,bn[i].y,1.4,false);}
+      // trazos dentro del tablero
+      const bx=s.board.x,by=s.board.y,bw=s.board.bw,bh=s.board.bh;ctx.strokeStyle='rgba(255,255,255,.55)';ctx.lineWidth=1.2;ctx.lineCap='round';
+      const prog=Math.min(1,(t%6)/2.2);ctx.beginPath();for(let i=0;i<=20;i++){const u=i/20;if(u>prog)break;const x=bx-bw*.35+bw*.7*u,y=by-bh*.25+Math.sin(u*9+1)*bh*.08;i?ctx.lineTo(x,y):ctx.moveTo(x,y);}ctx.stroke();
+      [[.05,.5],[.2,.7],[.35,.4]].forEach(([dy,len],k)=>{const p2=Math.min(1,Math.max(0,((t%6)-1.2-k*.5)/.9));if(p2<=0)return;ctx.beginPath();ctx.moveTo(bx-bw*.35,by+bh*dy);ctx.lineTo(bx-bw*.35+bw*.7*len*p2,by+bh*dy);ctx.stroke();});
+      label('TABLERO',s.board.x,s.board.y+s.board.bh/2+16,true);
+      // pantalla
+      const sn=s.sNodes.map(p=>({x:p.x+Math.sin(t*.6+p.b)*1.2,y:p.y+Math.cos(t*.5+p.b)*1.2}));
+      for(let i=0;i<sn.length;i++){link(sn[i],sn[(i+1)%sn.length],.45);node(sn[i].x,sn[i].y,1.4,false);}
+      const lit=s.lit/s.seats.length;ctx.fillStyle='rgba(232,0,10,'+(.04+lit*.22)+')';ctx.fillRect(s.screen.x-s.screen.bw/2+3,s.screen.y-s.screen.bh/2+3,s.screen.bw-6,s.screen.bh-6);
+      label('PANTALLA · REMOTO',s.screen.x,s.screen.y+s.screen.bh/2+16,true);
+      // mesa
+      ctx.strokeStyle='rgba(255,255,255,.08)';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(s.ex,s.ey,s.rx*.8,s.ry*.72,0,0,7);ctx.stroke();
+      s.seats.forEach((q,i)=>{const n2=s.seats[(i+1)%s.seats.length];link(q,n2,q.on&&n2.on?.3:.07);});
+      if(reduce){s.seats.forEach(q=>{q.on=true;});s.lit=s.seats.length;}
+      else if(t>s.next&&s.lit+s.pulses.length<s.seats.length){const free=s.seats.filter(q=>!q.on&&!q.busy);if(free.length){const q=free[Math.floor(Math.random()*free.length)];q.busy=true;const o={x:s.board.x+s.board.bw/2,y:s.board.y};s.pulses.push({q,o,p:0,cx:(o.x+q.x)/2+(Math.random()-.5)*60,cy:(o.y+q.y)/2-40});s.next=t+.22;}}
+      s.pulses=s.pulses.filter(u=>{u.p+=.014;const k=Math.min(u.p,1),a=1-k,x=a*a*u.o.x+2*a*k*u.cx+k*k*u.q.x,y=a*a*u.o.y+2*a*k*u.cy+k*k*u.q.y;ctx.strokeStyle='rgba(232,0,10,.14)';ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(u.o.x,u.o.y);ctx.quadraticCurveTo(u.cx,u.cy,x,y);ctx.stroke();const g=ctx.createRadialGradient(x,y,0,x,y,9);g.addColorStop(0,'rgba(255,240,230,.95)');g.addColorStop(.4,'rgba(255,90,60,.35)');g.addColorStop(1,'rgba(232,0,10,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,9,0,7);ctx.fill();if(k>=1){u.q.on=true;u.q.busy=false;s.lit++;s.toScreen.push({o:u.q,p:0});return false;}return true;});
+      s.toScreen=s.toScreen.filter(u=>{u.p+=.02;const k=Math.min(u.p,1),tx=s.screen.x-s.screen.bw/2,ty=s.screen.y,x=u.o.x+(tx-u.o.x)*k,y=u.o.y+(ty-u.o.y)*k;ctx.fillStyle='rgba(255,255,255,'+(.8*(1-k)+.1)+')';ctx.beginPath();ctx.arc(x,y,1.6,0,7);ctx.fill();return k<1;});
+      s.seats.forEach(q=>{if(q.on)node(q.x,q.y,2.4,true);else{ctx.fillStyle='rgba(255,255,255,.25)';ctx.beginPath();ctx.arc(q.x,q.y,1.7,0,7);ctx.fill();}});
+      label(s.lit+' / '+s.seats.length+' EN LA SALA',s.ex,s.ey+s.ry+22,false);
+      if(s.lit>=s.seats.length&&!reduce){if(!s.hold)s.hold=t+3;if(t>s.hold){s.seats.forEach(q=>{q.on=false;});s.lit=0;s.hold=0;s.next=t+.6;}}
+      if(!reduce)requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  })();
+})();
+</script>
+</body>
+</html>
